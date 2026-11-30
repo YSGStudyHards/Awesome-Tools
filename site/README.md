@@ -19,11 +19,13 @@
 
 工作流位于 `.github/workflows/pages.yml`。仓库 Settings → Pages → Build and deployment 的 Source 选择 **GitHub Actions**，然后将网站文件推送到 `main`。也可在 Actions 中手动运行 **Deploy documentation to GitHub Pages**。
 
-默认地址：`https://YyUpDaily.github.io/Awesome-Tools/`。
+默认地址：`https://ysgstudyhards.github.io/Awesome-Tools/`。
 
 每次推送到 `main` 自动构建并部署，拉取请求仅执行测试和构建、不部署。构建产物不提交回仓库，也不会产生自动提交循环。更新在 Actions 完成且 Pages 缓存刷新后可见，并非推送后即时生效。
 
 若创建/配置 Pages 或推送工作流时出现 `Resource not accessible by integration`，需要使用拥有 Pages、Actions/Workflows 相应权限的凭据，或由仓库管理员手动配置；仓库管理权限不代表当前会话令牌拥有这些 API 权限。
+
+若 `Configure GitHub Pages` 报告 `Get Pages site failed` 和 `Not Found`，请由仓库管理员确认 Pages 已启用，且 Source 选择 **GitHub Actions**，然后在 Actions 中重新运行失败的工作流。
 
 ## 本地开发
 
