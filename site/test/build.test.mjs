@@ -30,7 +30,7 @@ test('build discovers document additions, renames and deletions without editing 
   git('-c', 'user.name=Docs Test', '-c', 'user.email=docs-test@example.invalid', 'commit', '-qm',
     'Fixture\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>');
   const runBuild = () => execFileSync(process.execPath, [path.join(site, 'build.mjs')], {
-    cwd: root, stdio: 'pipe', env: { ...process.env, GITHUB_REPOSITORY: 'YyUpDaily/Awesome-Tools' },
+    cwd: root, stdio: 'pipe', env: { ...process.env, GITHUB_REPOSITORY: 'YSGStudyHards/Awesome-Tools' },
   });
   runBuild();
   const manifest = JSON.parse(await readFile(path.join(site, 'dist/site.json'), 'utf8'));

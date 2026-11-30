@@ -11,7 +11,7 @@ import { searchOptions } from './shared.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.dirname(here);
 const out = path.join(here, 'dist');
-const repository = process.env.GITHUB_REPOSITORY || 'YyUpDaily/Awesome-Tools';
+const repository = process.env.GITHUB_REPOSITORY || 'YSGStudyHards/Awesome-Tools';
 const branch = process.env.DOCS_BRANCH || 'main';
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const files = git('ls-files', '-z').split('\0').filter(Boolean);

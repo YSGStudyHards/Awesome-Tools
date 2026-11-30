@@ -5,7 +5,7 @@ import MiniSearch from 'minisearch';
 import { parseDocument, renderDocument, rewriteUrl, searchEntries } from '../content.mjs';
 import { route, searchOptions } from '../shared.mjs';
 
-const repository = 'YyUpDaily/Awesome-Tools';
+const repository = 'YSGStudyHards/Awesome-Tools';
 const fixture = `# Tools
 
 Intro with [guide](guides/中文.md#安装) and [download](assets/example.zip).
