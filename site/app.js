@@ -17,6 +17,30 @@ let routeVersion = 0;
 let selectedResult = -1;
 let searchTimer;
 
+const settingDefaults = { theme: 'system', accent: 'emerald', font: 'md', view: 'cards' };
+
+function preference(key, fallback) {
+  try { return localStorage.getItem(`awesome-tools-${key}`) || fallback; }
+  catch { return fallback; }
+}
+
+function applySetting(key, value, save = true) {
+  const root = document.documentElement;
+  if (key === 'theme') {
+    root.dataset.theme = value === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : value;
+  } else {
+    root.dataset[key] = value;
+  }
+  if (save) {
+    try { localStorage.setItem(`awesome-tools-${key}`, value); }
+    catch (error) { console.warn('无法保存外观偏好', error); }
+  }
+  document.querySelectorAll(`[data-setting="${key}"] button`).forEach((button) =>
+    button.setAttribute('aria-pressed', String(button.dataset.value === value)));
+  const brand = getComputedStyle(root).getPropertyValue('--brand').trim();
+  if (brand) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', brand);
+}
+
 async function loadJSON(url) {
   const response = await fetch(url, { cache: 'no-cache' });
   if (!response.ok) throw new Error(`加载 ${url} 失败（HTTP ${response.status}）`);
@@ -112,7 +136,11 @@ function attachToolFilter(section) {
   if (!heading || !section.entries.length) return;
   const bar = document.createElement('div');
   bar.className = 'tool-filter';
-  bar.innerHTML = `<span aria-hidden="true">⌕</span><input type="search" placeholder="在「${escape(cleanTitle(section.title))}」中筛选 ${section.entries.length} 款工具…" aria-label="筛选本分类工具"><span class="tool-filter-count" role="status"></span>`;
+  bar.innerHTML = `<span aria-hidden="true">⌕</span><input type="search" placeholder="在「${escape(cleanTitle(section.title))}」中筛选 ${section.entries.length} 款工具…" aria-label="筛选本分类工具"><span class="tool-filter-count" role="status"></span><span class="view-switch" data-setting="view" role="group" aria-label="工具展示方式"><button data-value="cards" title="卡片视图">▦ 卡片</button><button data-value="table" title="表格视图">☰ 表格</button></span>`;
+  bar.querySelectorAll('[data-setting] button').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.value === document.documentElement.dataset.view));
+    button.addEventListener('click', () => applySetting('view', button.dataset.value));
+  });
   heading.after(bar);
   const rows = [...main.querySelectorAll('.markdown-body tbody tr')];
   const input = bar.querySelector('input');
@@ -217,7 +245,7 @@ async function reader(file, sectionId, version) {
     ${footer()}</div><aside class="outline" aria-label="本页目录"><p>${sectionId && section.entries.length ? '本页工具' : '本页目录'} <span>${outlines.length}</span></p><nav>${outlines.map((item) => `<a href="#${encodeURIComponent(item.id)}">${escape(item.title)}</a>`).join('')}</nav><a class="back-top" href="#main">↑ 回到顶部</a></aside></div>`;
   document.querySelectorAll('.markdown-body table').forEach((table) => {
     const wrapper = document.createElement('div');
-    wrapper.className = 'table-scroll';
+    wrapper.className = table.querySelector('tbody tr[id]') ? 'table-scroll tool-cards' : 'table-scroll';
     wrapper.tabIndex = 0;
     wrapper.setAttribute('role', 'region');
     wrapper.setAttribute('aria-label', '工具列表，可横向滚动');
@@ -347,13 +375,20 @@ $('#search-input').addEventListener('keydown', (event) => {
 $('#menu-toggle').addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
 $('#sidebar-backdrop').addEventListener('click', () => setMenu(false));
 $('#nav-filter').addEventListener('input', (event) => renderSidebar(event.target.value));
-$('#theme-toggle').addEventListener('click', () => {
-  const dark = document.documentElement.dataset.theme !== 'dark';
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  $('#theme-toggle').setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
-  try { localStorage.setItem('awesome-tools-theme', dark ? 'dark' : 'light'); }
-  catch (error) { console.warn('无法保存主题偏好', error); }
+document.querySelectorAll('[data-setting] button').forEach((button) => button.addEventListener('click', () =>
+  applySetting(button.parentElement.dataset.setting, button.dataset.value)));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+  if (preference('theme', 'system') === 'system') applySetting('theme', 'system', false);
 });
+let progressFrame;
+window.addEventListener('scroll', () => {
+  if (progressFrame) return;
+  progressFrame = requestAnimationFrame(() => {
+    progressFrame = 0;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    $('#read-progress').style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+  });
+}, { passive: true });
 document.addEventListener('keydown', (event) => {
   const editing = event.target instanceof HTMLElement &&
     (event.target.matches('input, textarea, select') || event.target.isContentEditable);
@@ -394,7 +429,7 @@ window.addEventListener('hashchange', scrollToAnchor);
 
 try {
   manifest = await loadJSON('./site.json');
-  $('#theme-toggle').setAttribute('aria-label', document.documentElement.dataset.theme === 'dark' ? '切换浅色模式' : '切换深色模式');
+  Object.keys(settingDefaults).forEach((key) => applySetting(key, preference(key, settingDefaults[key]), false));
   await renderRoute();
 } catch (error) {
   reportError(main, error);

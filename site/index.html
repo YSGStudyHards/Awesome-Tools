@@ -11,13 +11,18 @@
     <link rel="stylesheet" href="./__STYLE__">
     <script>
       try {
-        document.documentElement.dataset.theme = localStorage.getItem('awesome-tools-theme') ||
-          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        const root = document.documentElement;
+        const pref = localStorage.getItem('awesome-tools-theme') || 'system';
+        root.dataset.theme = pref === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : pref;
+        root.dataset.accent = localStorage.getItem('awesome-tools-accent') || 'emerald';
+        root.dataset.font = localStorage.getItem('awesome-tools-font') || 'md';
+        root.dataset.view = localStorage.getItem('awesome-tools-view') || 'cards';
       } catch (error) { console.warn('无法读取主题偏好', error); }
     </script>
     <script type="module" src="./__APP__"></script>
   </head>
   <body>
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
     <a class="skip-link" href="#main">跳到主要内容</a>
     <header class="header">
       <button class="icon-button menu-button" id="menu-toggle" aria-label="打开分类导航" aria-controls="sidebar" aria-expanded="false">☰</button>
@@ -30,11 +35,23 @@
         <a href="?doc=README.md">阅读文档</a>
       </nav>
       <button class="search-trigger" id="search-open"><span aria-hidden="true">⌕</span><span>搜索工具与文档</span><kbd>Ctrl K</kbd></button>
-      <button class="icon-button" id="theme-toggle" aria-label="切换深色模式">◐</button>
+      <button class="icon-button" id="theme-toggle" popovertarget="theme-panel" aria-label="外观与主题设置" title="外观与主题">◐</button>
       <a class="github-link" href="https://github.com/YyUpDaily/Awesome-Tools" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看仓库">
         <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.08c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.28.93.1-.73.4-1.22.72-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.01-.12-.28-.51-1.43.11-2.97 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.62 1.54.23 2.69.11 2.97.73.78 1.16 1.78 1.16 3.01 0 4.33-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
       </a>
     </header>
+    <div class="theme-panel" id="theme-panel" popover aria-label="外观与主题设置">
+      <p>外观模式</p>
+      <div class="segmented" data-setting="theme"><button data-value="light">☀ 浅色</button><button data-value="dark">☾ 深色</button><button data-value="system">◐ 跟随系统</button></div>
+      <p>主题色</p>
+      <div class="swatches" data-setting="accent">
+        <button data-value="emerald" style="--swatch:#16836a" aria-label="翡翠绿" title="翡翠绿"></button><button data-value="blue" style="--swatch:#2563eb" aria-label="海洋蓝" title="海洋蓝"></button><button data-value="violet" style="--swatch:#7c3aed" aria-label="星空紫" title="星空紫"></button><button data-value="amber" style="--swatch:#d97706" aria-label="琥珀橙" title="琥珀橙"></button><button data-value="rose" style="--swatch:#e11d48" aria-label="玫瑰红" title="玫瑰红"></button><button data-value="slate" style="--swatch:#3f4a5a" aria-label="石墨灰" title="石墨灰"></button>
+      </div>
+      <p>阅读字号</p>
+      <div class="segmented" data-setting="font"><button data-value="sm">小</button><button data-value="md">标准</button><button data-value="lg">大</button></div>
+      <p>工具展示</p>
+      <div class="segmented" data-setting="view"><button data-value="cards">▦ 卡片</button><button data-value="table">☰ 表格</button></div>
+    </div>
     <button class="sidebar-backdrop" id="sidebar-backdrop" aria-label="关闭分类导航" hidden></button>
     <aside class="sidebar" id="sidebar" aria-label="文档与分类导航">
       <a href="?" class="overview-link"><span aria-hidden="true">▦</span> 探索工具库 <span>↗</span></a>
