@@ -1,0 +1,304 @@
+import MiniSearch from 'minisearch';
+import { route, searchOptions } from './shared.mjs';
+
+const $ = (selector) => document.querySelector(selector);
+const escape = (text) => String(text).replace(/[&<>"']/g, (char) =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+const cleanTitle = (title) => title.replace(/^[^\p{L}\p{N}]+/u, '');
+const emoji = (title) => title.match(/^[^\p{L}\p{N}]+/u)?.[0].trim() || '▤';
+const main = $('#main');
+const dialog = $('#search-dialog');
+const documentCache = new Map();
+let manifest;
+let searchIndex;
+let searchPromise;
+let routeVersion = 0;
+let selectedResult = -1;
+let searchTimer;
+
+async function loadJSON(url) {
+  const response = await fetch(url, { cache: 'no-cache' });
+  if (!response.ok) throw new Error(`加载 ${url} 失败（HTTP ${response.status}）`);
+  return response.json();
+}
+
+function reportError(container, error) {
+  console.error(error);
+  container.innerHTML = `<div class="error-state"><h2>内容暂时无法加载</h2><p>${escape(error.message)}</p><button class="primary-button" id="retry-load">重新加载</button></div>`;
+  $('#retry-load')?.addEventListener('click', () => location.reload());
+}
+
+function setMenu(open) {
+  document.body.classList.toggle('menu-open', open);
+  $('#menu-toggle').setAttribute('aria-expanded', String(open));
+  $('#menu-toggle').setAttribute('aria-label', open ? '关闭分类导航' : '打开分类导航');
+  $('#sidebar-backdrop').hidden = !open;
+  if (open) $('#nav-filter').focus();
+}
+
+function renderSidebar(filter = '') {
+  const query = filter.trim().toLowerCase();
+  const params = new URLSearchParams(location.search);
+  const currentDoc = params.get('doc');
+  const currentSection = params.get('section') || '';
+  $('#sidebar-content').innerHTML = manifest.documents.map((doc) => {
+    const items = doc.sections.filter((section) =>
+      `${doc.title} ${doc.file} ${section.title}`.toLowerCase().includes(query));
+    if (!items.length) return '';
+    return `<div class="nav-group"><p class="nav-group-label">${escape(doc.title)} <span>${items.length}</span></p>${items.map((section) =>
+      `<a class="nav-item ${currentDoc === doc.file && currentSection === section.id ? 'active' : ''}" ${currentDoc === doc.file && currentSection === section.id ? 'aria-current="page"' : ''} href="${escape(route(doc.file, section.id))}">
+        <span class="nav-icon">${escape(emoji(section.title))}</span><span>${escape(cleanTitle(section.title))}</span>${section.count ? `<small>${section.count}</small>` : ''}
+      </a>`).join('')}</div>`;
+  }).join('') || '<p class="muted empty-nav">没有匹配的分类。试试全文搜索。</p>';
+}
+
+function footer() {
+  const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'medium' }).format(new Date(manifest.updated));
+  return `<footer class="footer"><span><span class="status-dot"></span> 自动同步仓库 · 文档更新于 ${escape(date)}</span><span>原始文档，原汁原味 <span aria-hidden="true">↗</span></span></footer>`;
+}
+
+function home() {
+  const categories = manifest.documents.flatMap((doc) =>
+    doc.sections.filter((section) => section.count).map((section) => ({ ...section, doc: doc.file })));
+  const tools = categories.reduce((count, category) => count + category.count, 0);
+  main.innerHTML = `<div class="home-page">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> THE DEVELOPER'S TOOLBOX</div>
+        <h1>发现好工具，<br><span>把时间留给创造。</span></h1>
+        <p>为开发者整理的效率工具与实用资源。<br>从灵感到实现，让每一步都更从容。</p>
+        <div class="hero-actions"><a class="primary-button" href="#categories">探索工具库 <span aria-hidden="true">→</span></a><a class="secondary-button" href="${escape(route('README.md'))}">阅读项目文档 <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span>开源精选</span><i></i><span>持续更新</span><i></i><span>无需注册</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-badge badge-code">&lt;/&gt;</div><div class="floating-badge badge-command">⌘</div>
+        <div class="tool-window"><div class="window-bar"><span></span><span></span><span></span><small>your next great idea</small></div>
+          <div class="window-content"><div class="window-prompt"><span>❯</span> awesome find --inspiration</div><div class="window-line"><b>✓</b> 好用的工具 <span>found</span></div><div class="window-line"><b>✓</b> 高效的工作流 <span>ready</span></div><div class="window-line"><b>✓</b> 更多创造的时间 <span>unlocked</span></div><div class="window-bottom"><span>BUILD SOMETHING AWESOME</span><b>▊</b></div></div>
+        </div><div class="art-label"><span>✦</span> Less searching. More creating.</div>
+      </div>
+    </section>
+    <section class="stats" aria-label="工具库统计"><div><strong>${tools}<span>+</span></strong><span>实用工具与资源</span></div><div><strong>${categories.length}</strong><span>工具分类</span></div><div><strong>${manifest.documents.length}</strong><span>原始文档</span></div><div class="sync-stat"><span class="sync-icon">↻</span><div><strong>持续生长</strong><span>随仓库更新自动同步</span></div></div></section>
+    <section id="categories" class="category-section"><div class="section-heading"><div><div class="eyebrow">EXPLORE THE COLLECTION</div><h2>你的下一个效率利器</h2><p>按分类探索，找到恰到好处的工具。</p></div><span class="count-label">${categories.length} 个分类，任你探索</span></div>
+      <div class="category-toolbar"><div class="filter-tabs" aria-label="分类筛选"><button class="selected" data-filter="all" aria-pressed="true">全部分类</button><button data-filter="ai" aria-pressed="false">AI 与智能</button><button data-filter="dev" aria-pressed="false">开发工具</button><button data-filter="office" aria-pressed="false">效率办公</button></div><button class="inline-search" id="home-search">⌕ 搜索所有工具 <span>↗</span></button></div>
+      <div class="category-grid">${categories.map((category, i) => `<a class="category-card" data-title="${escape(category.title)}" href="${escape(route(category.doc, category.id))}"><div class="card-top"><span class="category-icon tone-${i % 5}">${escape(emoji(category.title))}</span><span class="card-count">${category.count} 款工具</span></div><h3>${escape(cleanTitle(category.title))}</h3><p>${escape(category.preview.join(' · '))}</p><div class="card-bottom"><span>浏览分类</span><span aria-hidden="true">↗</span></div></a>`).join('')}</div>
+      <p class="filter-empty" hidden>这个分组暂时没有分类，请浏览全部分类。</p>
+    </section>
+    <section class="source-banner"><div class="source-symbol" aria-hidden="true">⌘</div><div><h2>一份文档，始终保持同步。</h2><p>所有内容直接来自仓库。分类、工具与搜索索引随每次更新自动生成。</p></div><a class="secondary-button" href="${escape(route('README.md'))}">查看原始内容 <span>→</span></a></section>
+    ${footer()}</div>`;
+  $('#home-search').addEventListener('click', openSearch);
+  const matchers = {
+    all: /./,
+    ai: /AI|模型/i,
+    dev: /IDE|代码|开发|Git|数据库|Redis|API|SSH|调试|压测|Nginx|Linux|Docker|网络|内网|Kafka|建站|堡垒/i,
+    office: /文档|知识库|Markdown|文本|项目|文件|原型|截图|录屏|音乐|PDF|OCR|邮件|工具箱|桌面|抢票|报表|图像/i,
+  };
+  document.querySelectorAll('[data-filter]').forEach((button) => button.addEventListener('click', () => {
+    document.querySelectorAll('[data-filter]').forEach((tab) => {
+      tab.classList.toggle('selected', tab === button);
+      tab.setAttribute('aria-pressed', String(tab === button));
+    });
+    let count = 0;
+    document.querySelectorAll('.category-card').forEach((card) => {
+      card.hidden = !matchers[button.dataset.filter].test(card.dataset.title);
+      if (!card.hidden) count++;
+    });
+    $('.filter-empty').hidden = count !== 0;
+  }));
+}
+
+async function reader(file, sectionId, version) {
+  const metadata = manifest.documents.find((doc) => doc.file === file);
+  if (!metadata) {
+    main.innerHTML = '<div class="error-state"><h1>找不到这份文档</h1><p>文档可能已被移动或删除，请从左侧导航重新选择。</p><a class="primary-button" href="?">返回工具库</a></div>';
+    return;
+  }
+  if (!documentCache.has(file)) documentCache.set(file, await loadJSON(metadata.asset));
+  if (version !== routeVersion) return;
+  const doc = documentCache.get(file);
+  const section = doc.sections.find((item) => item.id === sectionId);
+  if (!section) {
+    main.innerHTML = `<div class="error-state"><h1>找不到这个分类</h1><p>分类可能已更名，请从最新目录选择。</p><a class="primary-button" href="${escape(route(file))}">阅读文档</a></div>`;
+    return;
+  }
+  const sections = sectionId ? [section] : doc.sections;
+  const index = doc.sections.indexOf(section);
+  const previous = doc.sections[index - 1];
+  const next = doc.sections[index + 1];
+  const title = sectionId ? cleanTitle(section.title) : doc.title;
+  document.title = `${title} · Awesome Tools`;
+  const outlines = sectionId
+    ? [...section.headings.slice(1), ...section.entries.map((entry) => ({ id: entry.anchor, title: entry.title }))]
+    : doc.sections.filter((item) => item.id).map((item) => ({ id: item.id, title: cleanTitle(item.title) }));
+  const sourceUrl = `https://github.com/${manifest.repository}/blob/${manifest.branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
+  main.innerHTML = `<div class="reader-layout"><div class="reader-column"><div class="breadcrumbs"><a href="?">工具库</a><span>/</span><a href="${escape(route(file))}">${escape(doc.title)}</a>${sectionId ? `<span>/</span><span>${escape(title)}</span>` : ''}</div>
+    <div class="article-meta"><span><span class="status-dot"></span> ${escape(file)}${section.entries.length && sectionId ? ` · ${section.entries.length} 款工具` : ''}</span><a href="${escape(sourceUrl)}" target="_blank" rel="noopener noreferrer">查看仓库原文 ↗</a></div>
+    ${sectionId ? '' : `<h1 class="document-title">${escape(doc.title)}</h1><div class="reading-notice">以下内容直接渲染自原始文档，未改写原文。可使用左侧分类导航或全文搜索快速定位。</div>`}
+    <article class="markdown-body">${sections.map((item) => item.html).join('')}</article>
+    <nav class="article-pagination" aria-label="相邻分类">${previous ? `<a href="${escape(route(file, previous.id))}"><small>← 上一分类</small><strong>${escape(cleanTitle(previous.title))}</strong></a>` : '<span></span>'}${next ? `<a href="${escape(route(file, next.id))}"><small>下一分类 →</small><strong>${escape(cleanTitle(next.title))}</strong></a>` : '<span></span>'}</nav>
+    ${footer()}</div><aside class="outline" aria-label="本页目录"><p>${sectionId && section.entries.length ? '本页工具' : '本页目录'} <span>${outlines.length}</span></p><nav>${outlines.map((item) => `<a href="#${encodeURIComponent(item.id)}">${escape(item.title)}</a>`).join('')}</nav><a class="back-top" href="#main">↑ 回到顶部</a></aside></div>`;
+  document.querySelectorAll('.markdown-body table').forEach((table) => {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'table-scroll';
+    wrapper.tabIndex = 0;
+    wrapper.setAttribute('role', 'region');
+    wrapper.setAttribute('aria-label', '工具列表，可横向滚动');
+    table.before(wrapper);
+    wrapper.append(table);
+  });
+}
+
+function scrollToAnchor() {
+  if (!location.hash) return;
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (target) {
+    target.scrollIntoView({ block: 'start' });
+    target.classList.add('anchor-highlight');
+    setTimeout(() => target.classList.remove('anchor-highlight'), 1800);
+  }
+}
+
+async function renderRoute() {
+  if (!manifest) return;
+  const version = ++routeVersion;
+  setMenu(false);
+  renderSidebar($('#nav-filter').value);
+  const params = new URLSearchParams(location.search);
+  main.setAttribute('aria-busy', 'true');
+  try {
+    if (params.has('doc')) {
+      await reader(params.get('doc'), params.get('section') || '', version);
+    } else {
+      document.title = 'Awesome Tools · 发现好工具，专注创造';
+      home();
+    }
+    if (version === routeVersion) {
+      main.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+      requestAnimationFrame(scrollToAnchor);
+    }
+  } catch (error) {
+    if (version === routeVersion) reportError(main, error);
+  } finally {
+    if (version === routeVersion) main.removeAttribute('aria-busy');
+  }
+}
+
+async function ensureSearch() {
+  if (!searchPromise) {
+    searchPromise = loadJSON(manifest.search).then((data) => {
+      searchIndex = MiniSearch.loadJS(data, searchOptions);
+    }).catch((error) => { searchPromise = null; throw error; });
+  }
+  return searchPromise;
+}
+
+async function openSearch() {
+  if (!manifest) return;
+  if (!dialog.open) dialog.showModal();
+  $('#search-input').focus();
+  $('#search-status').textContent = '正在加载全文索引…';
+  try {
+    await ensureSearch();
+    runSearch();
+  } catch (error) {
+    console.error(error);
+    $('#search-status').textContent = `搜索索引加载失败，请关闭后重试：${error.message}`;
+  }
+}
+
+function excerpt(text, query) {
+  const condensed = text.replace(/\s+/g, ' ');
+  const position = condensed.toLowerCase().indexOf(query.toLowerCase());
+  const start = position > 35 ? position - 35 : 0;
+  return `${start ? '…' : ''}${condensed.slice(start, start + 145)}${condensed.length > start + 145 ? '…' : ''}`;
+}
+
+function runSearch() {
+  if (!searchIndex) return;
+  const query = $('#search-input').value.trim();
+  selectedResult = -1;
+  if (!query) {
+    $('#search-results').innerHTML = '<div class="search-empty"><span>⌕</span><h3>好工具，从一次搜索开始</h3><p>试试「AI」「截图」「数据库」或「Docker」</p></div>';
+    $('#search-status').textContent = '搜索覆盖工具名称、详细介绍和全部文档内容。';
+    return;
+  }
+  const results = searchIndex.search(query);
+  $('#search-status').textContent = results.length ? `找到 ${results.length} 项结果${results.length > 50 ? '，显示前 50 项；输入更多关键词可缩小范围' : ''}` : '没有找到相关内容，请尝试更短的关键词。';
+  $('#search-results').innerHTML = results.slice(0, 50).map((result) =>
+    `<a class="search-result" href="${escape(route(result.doc, result.section, result.anchor))}"><span class="result-category">${escape(result.category)} <span>↗</span></span><strong>${escape(result.title)}</strong><p>${escape(excerpt(result.text, query))}</p></a>`).join('');
+}
+
+$('#search-open').addEventListener('click', openSearch);
+$('#search-close').addEventListener('click', () => dialog.close());
+dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+$('#search-input').addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(runSearch, 100);
+});
+$('#search-input').addEventListener('keydown', (event) => {
+  const results = [...document.querySelectorAll('.search-result')];
+  if (!results.length) return;
+  if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+    event.preventDefault();
+    selectedResult = selectedResult < 0
+      ? (event.key === 'ArrowDown' ? 0 : results.length - 1)
+      : (selectedResult + (event.key === 'ArrowDown' ? 1 : -1) + results.length) % results.length;
+    results.forEach((result, i) => result.classList.toggle('selected', i === selectedResult));
+    results[selectedResult].scrollIntoView({ block: 'nearest' });
+  }
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    results[Math.max(0, selectedResult)].click();
+  }
+});
+$('#menu-toggle').addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+$('#sidebar-backdrop').addEventListener('click', () => setMenu(false));
+$('#nav-filter').addEventListener('input', (event) => renderSidebar(event.target.value));
+$('#theme-toggle').addEventListener('click', () => {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  $('#theme-toggle').setAttribute('aria-label', dark ? '切换浅色模式' : '切换深色模式');
+  try { localStorage.setItem('awesome-tools-theme', dark ? 'dark' : 'light'); }
+  catch (error) { console.warn('无法保存主题偏好', error); }
+});
+document.addEventListener('keydown', (event) => {
+  const editing = event.target instanceof HTMLElement &&
+    (event.target.matches('input, textarea, select') || event.target.isContentEditable);
+  if ((event.key.toLowerCase() === 'k' && (event.ctrlKey || event.metaKey)) || (event.key === '/' && !editing)) {
+    event.preventDefault();
+    openSearch();
+  }
+  if (event.key === 'Escape' && document.body.classList.contains('menu-open')) {
+    setMenu(false);
+    $('#menu-toggle').focus();
+  }
+});
+document.addEventListener('click', (event) => {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const link = event.target.closest('a');
+  if (!link || link.target || link.hasAttribute('download')) return;
+  const url = new URL(link.href);
+  if (url.origin !== location.origin || url.pathname !== location.pathname) return;
+  event.preventDefault();
+  if (dialog.open) dialog.close();
+  const samePage = url.search === location.search;
+  history.pushState(null, '', url);
+  if (samePage) {
+    setMenu(false);
+    if (url.hash) scrollToAnchor(); else window.scrollTo(0, 0);
+  } else {
+    renderRoute();
+  }
+});
+window.addEventListener('popstate', renderRoute);
+window.addEventListener('hashchange', scrollToAnchor);
+
+try {
+  manifest = await loadJSON('./site.json');
+  $('#theme-toggle').setAttribute('aria-label', document.documentElement.dataset.theme === 'dark' ? '切换浅色模式' : '切换深色模式');
+  await renderRoute();
+} catch (error) {
+  reportError(main, error);
+}
