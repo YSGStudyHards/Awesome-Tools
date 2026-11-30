@@ -125,7 +125,7 @@ export function renderDocument(document, documents, repository, branch) {
         ...sanitizeHtml.defaults.allowedAttributes,
         '*': ['id', 'class'],
         a: ['href', 'title', 'name', 'rel', 'target'],
-        img: ['src', 'alt', 'title', 'width', 'height', 'loading', 'align'],
+        img: ['src', 'alt', 'title', 'width', 'height', 'loading', 'align', 'referrerpolicy', 'decoding'],
         th: ['align'], td: ['align'],
       },
       transformTags: {
@@ -144,6 +144,9 @@ export function renderDocument(document, documents, repository, branch) {
             ...attributes,
             src: attributes.src?.startsWith('./raw/') ? attributes.src : rewrite(attributes.src || ''),
             loading: 'lazy',
+            decoding: 'async',
+            // Image hosts such as mdnice and cnblogs reject cross-site referers (hotlink protection).
+            referrerpolicy: 'no-referrer',
           },
         }),
       },
@@ -153,7 +156,18 @@ export function renderDocument(document, documents, repository, branch) {
       entries: section.entries, headings: section.headings,
     };
   });
-  return { file, title: document.title, sections };
+  return { file, title: document.title, summary: summarize(sections), sections };
+}
+
+function summarize(sections) {
+  for (const section of sections) {
+    for (const [, paragraph] of section.html.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
+      const text = sanitizeHtml(paragraph, { allowedTags: [], allowedAttributes: {} })
+        .replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+      if (text.length >= 20) return text.length > 150 ? `${text.slice(0, 150)}…` : text;
+    }
+  }
+  return '';
 }
 
 export function searchEntries(documents) {

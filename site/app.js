@@ -9,6 +9,7 @@ const emoji = (title) => title.match(/^[^\p{L}\p{N}]+/u)?.[0].trim() || '▤';
 const main = $('#main');
 const dialog = $('#search-dialog');
 const documentCache = new Map();
+const hotKeywords = ['AI 编程', 'Docker', '截图', '数据库', 'Markdown', 'PDF', 'Git', 'SSH'];
 let manifest;
 let searchIndex;
 let searchPromise;
@@ -57,6 +58,85 @@ function footer() {
   return `<footer class="footer"><span><span class="status-dot"></span> 自动同步仓库 · 文档更新于 ${escape(date)}</span><span>原始文档，原汁原味 <span aria-hidden="true">↗</span></span></footer>`;
 }
 
+function totals(docs = manifest.documents) {
+  const categories = docs.flatMap((doc) => doc.sections.filter((section) => section.count));
+  return { categories: categories.length, tools: categories.reduce((n, section) => n + section.count, 0) };
+}
+
+function searchPanel(tools) {
+  return `<div class="search-panel"><button class="search-box" data-search-query=""><span class="search-box-icon" aria-hidden="true">⌕</span><span>搜索 ${tools} 款工具、用途或关键词…</span><kbd>Ctrl K</kbd></button>
+    <div class="hot-tags"><span>热门</span>${hotKeywords.map((word) => `<button data-search-query="${escape(word)}">${escape(word)}</button>`).join('')}</div></div>`;
+}
+
+function docHero(doc, metadata) {
+  const { categories, tools } = totals([metadata]);
+  const date = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'medium' }).format(new Date(manifest.updated));
+  const chips = metadata.sections.filter((section) => section.count);
+  return `<section class="doc-hero"><div class="eyebrow"><span class="status-dot"></span> ${escape(doc.file)} · 自动同步</div>
+      <h1>${escape(doc.title)}</h1>${doc.summary ? `<p class="doc-summary">${escape(doc.summary)}</p>` : ''}
+      <div class="doc-stats">${categories ? `<span><b>${categories}</b> 个分类</span>` : ''}${tools ? `<span><b>${tools}</b> 款工具</span>` : ''}<span>更新于 ${escape(date)}</span></div>
+      ${tools ? searchPanel(tools) : ''}</section>
+    ${chips.length ? `<section class="quick-nav" aria-label="快速跳转分类"><p class="quick-title">快速跳转 <span>${chips.length}</span></p><div class="chip-grid">${chips.map((section) =>
+      `<a class="chip" href="${escape(route(doc.file, section.id))}"><span>${escape(emoji(section.title))}</span>${escape(cleanTitle(section.title))}<small>${section.count}</small></a>`).join('')}</div></section>` : ''}
+    <div class="content-divider"><span>原文内容</span></div>`;
+}
+
+function attachImageFallbacks() {
+  main.querySelectorAll('.markdown-body img').forEach((img) => {
+    const original = img.getAttribute('src') || '';
+    const onError = () => {
+      // Hotlink-protected hosts may reject even referer-less requests; retry once through a public image proxy.
+      if (!img.dataset.proxied && /^https?:\/\//i.test(original)) {
+        img.dataset.proxied = 'true';
+        img.src = `https://wsrv.nl/?url=${encodeURIComponent(original)}`;
+        return;
+      }
+      img.removeEventListener('error', onError);
+      const insideLink = img.closest('a');
+      const fallback = document.createElement(insideLink ? 'span' : 'a');
+      fallback.className = 'image-fallback';
+      fallback.textContent = img.alt ? `图片「${img.alt}」暂时无法加载，点击查看原图 ↗` : '图片暂时无法加载，点击查看原图 ↗';
+      if (!insideLink) {
+        fallback.href = original;
+        fallback.target = '_blank';
+        fallback.rel = 'noopener noreferrer';
+      }
+      img.replaceWith(fallback);
+    };
+    img.addEventListener('error', onError);
+  });
+}
+
+function attachToolFilter(section) {
+  const heading = main.querySelector('.markdown-body h2');
+  if (!heading || !section.entries.length) return;
+  const bar = document.createElement('div');
+  bar.className = 'tool-filter';
+  bar.innerHTML = `<span aria-hidden="true">⌕</span><input type="search" placeholder="在「${escape(cleanTitle(section.title))}」中筛选 ${section.entries.length} 款工具…" aria-label="筛选本分类工具"><span class="tool-filter-count" role="status"></span>`;
+  heading.after(bar);
+  const rows = [...main.querySelectorAll('.markdown-body tbody tr')];
+  const input = bar.querySelector('input');
+  const count = bar.querySelector('.tool-filter-count');
+  let empty;
+  input.addEventListener('input', () => {
+    const query = input.value.trim().toLowerCase();
+    let shown = 0;
+    rows.forEach((row) => {
+      const match = row.id && row.textContent.toLowerCase().includes(query);
+      row.hidden = Boolean(query) && !match;
+      if (query && match) shown++;
+    });
+    count.textContent = query ? `${shown} / ${section.entries.length}` : '';
+    if (!empty) {
+      empty = document.createElement('p');
+      empty.className = 'filter-empty-row';
+      main.querySelector('.table-scroll')?.after(empty);
+    }
+    empty.hidden = !query || shown > 0;
+    empty.innerHTML = `本分类没有匹配「${escape(input.value.trim())}」的工具。<button data-search-query="${escape(input.value.trim())}">在全部工具中搜索 →</button>`;
+  });
+}
+
 function home() {
   const categories = manifest.documents.flatMap((doc) =>
     doc.sections.filter((section) => section.count).map((section) => ({ ...section, doc: doc.file })));
@@ -66,8 +146,7 @@ function home() {
       <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> THE DEVELOPER'S TOOLBOX</div>
         <h1>发现好工具，<br><span>把时间留给创造。</span></h1>
         <p>为开发者整理的效率工具与实用资源。<br>从灵感到实现，让每一步都更从容。</p>
-        <div class="hero-actions"><a class="primary-button" href="#categories">探索工具库 <span aria-hidden="true">→</span></a><a class="secondary-button" href="${escape(route('README.md'))}">阅读项目文档 <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-note"><span>开源精选</span><i></i><span>持续更新</span><i></i><span>无需注册</span></div>
+        ${searchPanel(tools)}
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
@@ -85,7 +164,7 @@ function home() {
     </section>
     <section class="source-banner"><div class="source-symbol" aria-hidden="true">⌘</div><div><h2>一份文档，始终保持同步。</h2><p>所有内容直接来自仓库。分类、工具与搜索索引随每次更新自动生成。</p></div><a class="secondary-button" href="${escape(route('README.md'))}">查看原始内容 <span>→</span></a></section>
     ${footer()}</div>`;
-  $('#home-search').addEventListener('click', openSearch);
+  $('#home-search').addEventListener('click', () => openSearch());
   const matchers = {
     all: /./,
     ai: /AI|模型/i,
@@ -125,14 +204,14 @@ async function reader(file, sectionId, version) {
   const previous = doc.sections[index - 1];
   const next = doc.sections[index + 1];
   const title = sectionId ? cleanTitle(section.title) : doc.title;
-  document.title = `${title} · Awesome Tools`;
+  document.title = title === 'Awesome Tools' ? 'Awesome Tools · 文档概览' : `${title} · Awesome Tools`;
   const outlines = sectionId
     ? [...section.headings.slice(1), ...section.entries.map((entry) => ({ id: entry.anchor, title: entry.title }))]
     : doc.sections.filter((item) => item.id).map((item) => ({ id: item.id, title: cleanTitle(item.title) }));
   const sourceUrl = `https://github.com/${manifest.repository}/blob/${manifest.branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
   main.innerHTML = `<div class="reader-layout"><div class="reader-column"><div class="breadcrumbs"><a href="?">工具库</a><span>/</span><a href="${escape(route(file))}">${escape(doc.title)}</a>${sectionId ? `<span>/</span><span>${escape(title)}</span>` : ''}</div>
     <div class="article-meta"><span><span class="status-dot"></span> ${escape(file)}${section.entries.length && sectionId ? ` · ${section.entries.length} 款工具` : ''}</span><a href="${escape(sourceUrl)}" target="_blank" rel="noopener noreferrer">查看仓库原文 ↗</a></div>
-    ${sectionId ? '' : `<h1 class="document-title">${escape(doc.title)}</h1><div class="reading-notice">以下内容直接渲染自原始文档，未改写原文。可使用左侧分类导航或全文搜索快速定位。</div>`}
+    ${sectionId ? '' : docHero(doc, metadata)}
     <article class="markdown-body">${sections.map((item) => item.html).join('')}</article>
     <nav class="article-pagination" aria-label="相邻分类">${previous ? `<a href="${escape(route(file, previous.id))}"><small>← 上一分类</small><strong>${escape(cleanTitle(previous.title))}</strong></a>` : '<span></span>'}${next ? `<a href="${escape(route(file, next.id))}"><small>下一分类 →</small><strong>${escape(cleanTitle(next.title))}</strong></a>` : '<span></span>'}</nav>
     ${footer()}</div><aside class="outline" aria-label="本页目录"><p>${sectionId && section.entries.length ? '本页工具' : '本页目录'} <span>${outlines.length}</span></p><nav>${outlines.map((item) => `<a href="#${encodeURIComponent(item.id)}">${escape(item.title)}</a>`).join('')}</nav><a class="back-top" href="#main">↑ 回到顶部</a></aside></div>`;
@@ -145,6 +224,8 @@ async function reader(file, sectionId, version) {
     table.before(wrapper);
     wrapper.append(table);
   });
+  attachImageFallbacks();
+  if (sectionId) attachToolFilter(section);
 }
 
 function scrollToAnchor() {
@@ -194,9 +275,10 @@ async function ensureSearch() {
   return searchPromise;
 }
 
-async function openSearch() {
+async function openSearch(query) {
   if (!manifest) return;
   if (!dialog.open) dialog.showModal();
+  if (typeof query === 'string') $('#search-input').value = query;
   $('#search-input').focus();
   $('#search-status').textContent = '正在加载全文索引…';
   try {
@@ -208,9 +290,17 @@ async function openSearch() {
   }
 }
 
-function excerpt(text, query) {
+function highlight(text, terms) {
+  const escaped = escape(text);
+  const patterns = terms.map((term) => escape(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).filter(Boolean);
+  return patterns.length ? escaped.replace(new RegExp(patterns.join('|'), 'gi'), (match) => `<mark>${match}</mark>`) : escaped;
+}
+
+function excerpt(text, terms) {
   const condensed = text.replace(/\s+/g, ' ');
-  const position = condensed.toLowerCase().indexOf(query.toLowerCase());
+  const lower = condensed.toLowerCase();
+  const positions = terms.map((term) => lower.indexOf(term.toLowerCase())).filter((index) => index >= 0);
+  const position = positions.length ? Math.min(...positions) : 0;
   const start = position > 35 ? position - 35 : 0;
   return `${start ? '…' : ''}${condensed.slice(start, start + 145)}${condensed.length > start + 145 ? '…' : ''}`;
 }
@@ -220,17 +310,18 @@ function runSearch() {
   const query = $('#search-input').value.trim();
   selectedResult = -1;
   if (!query) {
-    $('#search-results').innerHTML = '<div class="search-empty"><span>⌕</span><h3>好工具，从一次搜索开始</h3><p>试试「AI」「截图」「数据库」或「Docker」</p></div>';
-    $('#search-status').textContent = '搜索覆盖工具名称、详细介绍和全部文档内容。';
+    $('#search-results').innerHTML = `<div class="search-empty"><span>⌕</span><h3>好工具，从一次搜索开始</h3><p>搜索覆盖工具名称、详细介绍和全部文档内容</p><div class="hot-tags centered">${hotKeywords.map((word) => `<button data-search-query="${escape(word)}">${escape(word)}</button>`).join('')}</div></div>`;
+    $('#search-status').textContent = '输入关键词，或从热门搜索开始。';
     return;
   }
+  const terms = query.split(/\s+/).filter(Boolean);
   const results = searchIndex.search(query);
   $('#search-status').textContent = results.length ? `找到 ${results.length} 项结果${results.length > 50 ? '，显示前 50 项；输入更多关键词可缩小范围' : ''}` : '没有找到相关内容，请尝试更短的关键词。';
   $('#search-results').innerHTML = results.slice(0, 50).map((result) =>
-    `<a class="search-result" href="${escape(route(result.doc, result.section, result.anchor))}"><span class="result-category">${escape(result.category)} <span>↗</span></span><strong>${escape(result.title)}</strong><p>${escape(excerpt(result.text, query))}</p></a>`).join('');
+    `<a class="search-result" href="${escape(route(result.doc, result.section, result.anchor))}"><span class="result-category">${escape(result.category)} <span>↗</span></span><strong>${highlight(result.title, terms)}</strong><p>${highlight(excerpt(result.text, terms), terms)}</p></a>`).join('');
 }
 
-$('#search-open').addEventListener('click', openSearch);
+$('#search-open').addEventListener('click', () => openSearch());
 $('#search-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
 $('#search-input').addEventListener('input', () => {
@@ -276,6 +367,12 @@ document.addEventListener('keydown', (event) => {
   }
 });
 document.addEventListener('click', (event) => {
+  const searchButton = event.target.closest('[data-search-query]');
+  if (searchButton) {
+    event.preventDefault();
+    openSearch(searchButton.dataset.searchQuery);
+    return;
+  }
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   const link = event.target.closest('a');
   if (!link || link.target || link.hasAttribute('download')) return;

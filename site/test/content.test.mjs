@@ -65,8 +65,14 @@ test('reference links, inline HTML images and code survive safe rendering withou
   assert.match(html, /href="https:\/\/example.com"/);
   assert.match(html, /src=".\/raw\/assets\/a.png"/);
   assert.match(html, /width="50%"/);
+  assert.match(html, /referrerpolicy="no-referrer"/);
   assert.match(html, /&lt;script&gt;/);
   assert.doesNotMatch(html, /onerror|<script>/);
+});
+
+test('document summary uses the first substantial paragraph', () => {
+  const { result } = render('![](https://example.com/a.png)\n\n## 前言\n\n短句\n\n这是一段足够长的项目介绍文字，用于在概览页中展示项目简介。');
+  assert.equal(result.summary, '这是一段足够长的项目介绍文字，用于在概览页中展示项目简介。');
 });
 
 test('serialized search finds Chinese descriptions and English names with correct deep links', () => {
