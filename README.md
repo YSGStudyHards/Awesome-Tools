@@ -150,6 +150,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| ViralForge | 通过 CLI / MCP 分析本地短视频结构，导出可编辑 VFML 项目与变体脚本。生成模型后端尚未完整集成。 | https://github.com/fendouai/ViralForge |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
