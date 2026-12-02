@@ -938,6 +938,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| MyOnlineImages | 纯浏览器本地运行的免费开源图片与视觉设计工具大全站（收录 195+ 工具，涵盖精确 10KB–1MB 压图、HEIC/AVIF/WebP/PDF 互转、OpenShop 图层修图、像素画、SVG 编辑与描摹、证件照防盗水印、EXIF 擦除及本地 OCR），基于 Canvas/WebGL/WASM 本地处理，图片 0 字节上传、免登录。 | https://myonlineimages.top/zh/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
