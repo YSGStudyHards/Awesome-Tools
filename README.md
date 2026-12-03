@@ -153,6 +153,9 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
+| AudioSmith | 面向 macOS（Apple Silicon）的免费开源本地语音工作室，支持离线文字转语音（TTS）、声音设计、声音克隆、多角色有声书制作、视频配音与语音转文字，无需云端上传。 | [官网](https://actnow.dev/zh/audiosmith) / [GitHub](https://github.com/hehehai/AudioSmith) |
+| VoxtMini | 面向 macOS 的免费开源本地语音输入与改写工具，在任意应用中按快捷键即可进行离线语音转写、翻译与文本改写，也支持接入自定义远程模型。 | [官网](https://actnow.dev/zh/voxtmini) / [GitHub](https://github.com/hehehai/VoxtMini) |
+
 ## ⛳AI模型管理工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
 | :-------------------------------------------: | :----------------------------------------------------------: | :-------------------------------: |
