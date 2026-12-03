@@ -742,6 +742,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 
 ## 🌾Windows实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
