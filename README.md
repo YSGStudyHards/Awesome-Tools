@@ -229,7 +229,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Browser SOP Builder | 免费开源的纯前端 SOP 编写工具，支持步骤、负责人、检查项以及 Markdown 复制和下载。无需注册，内容不上传服务器。 | https://max-agent-hub.github.io/browser-sop-builder/ |
 | Notebook | Notebook 一款界面简洁，使用方便的笔记App。这款在线记事本可记录文字、图片、音频、视频等内容，并同步到云端，随时记录笔记。 | https://www.zoho.com.cn/notebook |
 | Koru | Koru 是一款免费开源（MPL-2.0 协议）、本地优先的桌面笔记、文档与文件工作区，使用 Rust 原生开发，支持 Windows 和 macOS（Apple Silicon）。无需账号，可导入 Evernote、Notion、OneNote、Google Docs、Markdown 和 TextBundle，支持免费的设备间点对点同步，内置本地 MCP 服务器和终端标签页。 | https://github.com/koruworks/mono |
-| Knovum | Knovum 是一款免费开源（MIT 协议）、本地优先的桌面知识库工作区，支持 macOS 和 Windows。把笔记、PDF、网页剪藏、录音和视频收进同一个空间整理，提问时回答会标注来自哪一页、哪一段或哪个时间点，资料改动后相关引用会标为失效，选中的内容还能做成文档、配图和带字幕的视频。无需注册账号，资料全部存在本机。 | https://github.com/madebyzan/knovum |
+| Knovum | Knovum 是一款免费开源（MIT 协议）、以本地数据为核心的 AI 知识工作空间：把零散的笔记、PDF、录音连成知识，再转化为内容与作品，回答会注明来自哪一页、哪一段或哪个时间点。支持 macOS 和 Windows，无需注册账号。 | https://github.com/madebyzan/knovum |
 |  |  |  |
 |  |  |  |
 |  |  |  |
