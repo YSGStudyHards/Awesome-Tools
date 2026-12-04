@@ -145,6 +145,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Earlyfollow | Earlyfollow 是 AI 创业公司发现榜单：每天观察 X 上 500 多位风投、天使投资人和创业运营者的关注关系，把刚开始被关注的新 AI 创业公司整理成可按赛道筛选、按 7 天或 30 天关注数排序的列表，每条信号都能追溯到是谁、在哪天关注的，并附公司简介、官网、关注时间线与相似公司；公开榜单免费看但延后 14 天，Pro 提供无延迟信号、完整关注者名单、自选追踪账号、每日邮件、CSV 导出以及 MCP/CLI/HTTP 接口。 | https://earlyfollow.com |
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
+| wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
 |  |  |  |
 |  |  |  |
 |  |  |  |
