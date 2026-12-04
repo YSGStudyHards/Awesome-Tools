@@ -163,6 +163,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | onomeo | onomeo 是一个兼容 OpenAI 格式的 AI 接口聚合站，一把 API Key 可调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型（免费模型按次数计，每个账号每 5 小时 30 次），网页端也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）。目前是公测阶段，不保证所有功能都能正常使用，正在大量收集用户反馈，欢迎提。 | https://onomeo.com/zh |
 | UberLLM | UberLLM 是一个兼容 OpenAI / Anthropic 格式的 AI 模型 API 市场，一把 API Key 调用 500+ 文本、图像、视频、音乐模型（Claude、GPT、Gemini、DeepSeek、Kling、Veo 等）；请求由第三方推理商执行，按该推理商的实际价格扣费，平台不另收请求费；预付费充值（5 美元起，银行卡充值另收 5.5% + 0.5 美元），无免费额度。另提供 MCP 服务器（https://api.uberllm.dev/mcp）。 | https://uberllm.dev/ |
 | Atlas Cloud | Atlas Cloud 是一个托管的多模型 API 平台：一把 API Key 即可通过统一接口调用大语言模型、图像生成和视频生成模型；文本模型提供 OpenAI 兼容（`https://api.atlascloud.ai/v1`）与 Anthropic 兼容（`/v1/messages`）端点。 | https://www.atlascloud.ai/ |
+| MuAPI | MuAPI 是一个面向开发者的托管生成式媒体 API，提供图像、视频、音频和 3D 内容生成。 | https://muapi.ai |
 |  |  |  |
 |  |  |  |
 |  |  |  |
