@@ -285,6 +285,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Excel to Markdown | 免费的浏览器本地转换工具，可将 XLSX、XLS 和 CSV 转为 Markdown 表格；支持工作表、表头和列对齐设置，无需注册或上传文件。 | https://exceltomd.com/excel-to-markdown |
 | CSV Creator | 免费的浏览器本地 CSV 工具集：创建、查看、编辑 CSV，并在 CSV 与 Excel、JSON、SQL、Markdown 之间转换；无需注册，文件不会上传。 | https://csvcreator.com/en/csv-to-markdown |
 | Mdpresso | Mdpresso 是一款免费的在线 Markdown 转 PDF 工具，粘贴 Markdown 即可实时预览并导出 PDF；直接在浏览器中完成转换，无需安装，支持表格、代码块、链接与图片，中文、日文和 emoji 均可正常保留，导出无水印。 | https://mdpresso.com/md-to-pdf/ |
+| PageToMD | PageToMD 是一款 Edge 浏览器扩展，将当前网页一键转换为干净的 Markdown：微信公众号文章直取正文，其他页面本地 readability 提取；完全本地运行、无账号、不上传内容，免费版每天 3 次转换。 | https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd |
 |  |  |  |
 |  |  |  |
 |  |  |  |
