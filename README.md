@@ -464,6 +464,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | HexHub | HexHub 是一款专为程序员和运维人员设计的一站式开发运维工具，它将数据库管理（Redis、MySQL、ClickHouse、MariaDB、PostgreSQL、SQLite）、SSH、SFTP、Docker 面板管理功能等核心功能无缝集成于统一、高效的桌面 GUI 平台（支持多平台 Windows、Mac、Linux）。它旨在提供一个高效、便捷的开发和运维环境，帮助用户更轻松地管理和操作各种开发和运维任务。 | https://www.hexhub.cn/#download |
 | WindTerm | 一款专业的跨平台 SSH/Sftp/Shell/Telnet/Tmux/串口终端。 | https://github.com/kingToolbox/WindTerm |
 | Nexus Shell | Nexus Shell 是一款面向 Apple Silicon 的原生 macOS SSH 客户端，集成多标签终端、双栏 SFTP、SSH 密钥管理、服务器监控与 Docker 管理，并提供可选的本地 AI Agent 桥接能力。 | https://nexusshell.app/ |
+| Termalin | Termalin 是一款内置 MCP 服务器的 SSH 客户端，适用于 Windows、macOS、Linux、iOS 和 Android：多标签页、SFTP 编辑器、加密同步，以及 MCP 服务器，让 AI 代理无需你的密钥即可操作服务器。 | https://termal.in/zh/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
