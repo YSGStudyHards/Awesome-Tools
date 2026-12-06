@@ -754,6 +754,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | PowerToolbox | PowerToolbox 是一款由 .NET 开源免费（MIT License）、轻量、界面简洁、多功能 Windows 工具箱，包含摸鱼工具、文件工具、资源工具、个性化工具、系统工具等多个功能。 | https://github.com/Gaoyifei1011/PowerToolbox |
 | TFFileExtractor | TFFileExtractor 是一款 Windows 原生 GUI 工具，用于从 FAT32 格式的 TF/存储卡中恢复隐藏或加密的音频文件。直接读取 FAT 表恢复数据，支持 ID3v2 和 MPEG 帧同步双重检测，开源免费（MIT License）。 | https://github.com/niyongsheng/TFFileExtractor |
 | UtiliVera | Free Windows utilities for images, OCR, scans, duplicates, screenshots and ISOs (offline, no account). 免费 Windows 工具集：图片/OCR/扫描/查重/截图/ISO，离线无需账号。 | https://utilivera.com/ |
+| Lidless | Lidless 是一款 Windows 优先的 C#/.NET 10 + Avalonia 桌面小工具：真正关闭笔记本内屏（背光断电，而不是把亮度调到 0），同时让系统保持全速运行，适合整夜跑 AI 推理、编译、渲染等长任务；按任意键即刻点亮，且不会锁屏，退出后自动恢复原来的电源计划设置。 | https://github.com/Yang-YTY123/screen-off-keep-awake |
 |  |  |  |
 |  |  |  |
 |  |  |  |
