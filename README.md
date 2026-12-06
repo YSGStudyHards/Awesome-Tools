@@ -744,7 +744,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
-| Lidnight | 原生 macOS 菜单栏工具（Swift 5，Apple Silicon，macOS 13+，Apple 公证），专为 Claude Code、Codex、Antigravity、Gemini CLI、Kiro 等 AI 编程代理设计：仅在代理运行时保持合盖不休眠（含电量/温度保护与重启自动恢复休眠），在菜单栏查看会话与额度限制，并支持手机端加密审批提示。开盖监控免费，Pro 为买断制（\$9.99 单台 / \$14.99 三台，无订阅）。 | https://lidnight.app/en/?from=awesome |
+| Lidnight | 原生 macOS 菜单栏工具（Swift 5，Apple Silicon，macOS 13+，Apple 公证），专为 Claude Code、Codex、Antigravity、Gemini CLI、Kiro 等 AI 编程代理设计：仅在代理运行时保持合盖不休眠（含电量/温度保护与重启自动恢复休眠），在菜单栏查看会话与额度限制，并支持手机端加密审批提示。开盖监控免费，Pro 为买断制（$9.99 单台 / $14.99 三台，无订阅）。 | https://lidnight.app/en/?from=awesome |
 
 ## 🌾Windows实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
