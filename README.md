@@ -721,6 +721,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| XYUtil | 免费中英双语纯前端在线工具箱，内置 670+ 实用工具，覆盖开发调试（JSON/JWT/正则/SQL/代码格式化）、纯本地零上传 PDF 套件（12 款合并/拆分/压缩/水印/转图）、图片隐私打码与转换、AI Prompt 与 LLM API 成本计算器、金融/单位换算及硬件检测等，100% 浏览器本地运行、免登录无广告干扰。 | https://www.xyutil.com/zh/ |
+
 
 ## 🍎Mac实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
