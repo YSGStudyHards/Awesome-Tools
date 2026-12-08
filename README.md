@@ -783,6 +783,8 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 | FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
 | Xiaoer Omia | 跨平台本地文件查看器（macOS 11+/Win 10/11），不上传文件直开 2D DWG/DXF（切图层/导矢量 PDF）、STEP、SKP、Rhino 等 150+ 格式；普通格式免费看，7 类专业格式共享 5 个文件免费额度，之后 ¥58/$19.90 买断无订阅。 | https://xiaoeromia.com/zh/mac-dwg-viewer-offline |
+| Stenografista | Stenografista 是一款开源免费（MIT）的 macOS 通话录音应用，同时录下麦克风和系统声音，转写、区分说话人和生成摘要都在本机完成，录音不会上传。还自带一个可选的本地 MCP 服务器，方便 AI 助手读取转写和摘要。需要 macOS 14.2 及以上和 Apple 芯片。 | https://github.com/pantafive/stenografista |
+| Fader | Fader 是一款开源免费（MIT）的 macOS 菜单栏音频工具，可以切换输出设备、连接蓝牙耳机，给每个应用单独设置音量、静音和输出设备，还能同时向多个设备播放。不需要安装虚拟音频驱动，也没有遥测。需要 macOS 15 及以上和 Apple 芯片。 | https://github.com/pantafive/fader |
 |  |  |  |
 |  |  |  |
 |  |  |  |
