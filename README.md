@@ -770,6 +770,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
 | StepCast | StepCast 是一款开源免费（MIT 协议）的原生 macOS 菜单栏（Swift/AppKit，同时提供 Windows 客户端及 Chrome/Edge/Firefox 扩展）交互式操作教程与 Bug 复现步骤录制工具。点击操作 15 秒即可自动生成带 1.85× 光学局部放大、点击高亮环、拖拽隐私打码（PII Redaction）和气泡标注的步骤指南，支持本地离线导出单文件 HTML 播放器、Markdown、长图 PNG、PDF 及离线 GIF89a；基础版永久免费，无需账号，提供可选 Pro 白标订阅/买断版。 | https://stepcast.meloza.app |
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
+| Stenografista | Stenografista 是一款开源免费（MIT）的 macOS 通话录音应用，同时录下麦克风和系统声音，转写、区分说话人和生成摘要都在本机完成，录音不会上传。还自带一个可选的本地 MCP 服务器，方便 AI 助手读取转写和摘要。需要 macOS 14.2 及以上和 Apple 芯片。 | https://github.com/pantafive/stenografista |
+| Fader | Fader 是一款开源免费（MIT）的 macOS 菜单栏音频工具，可以切换输出设备、连接蓝牙耳机，给每个应用单独设置音量、静音和输出设备，还能同时向多个设备播放。不需要安装虚拟音频驱动，也没有遥测。需要 macOS 15 及以上和 Apple 芯片。 | https://github.com/pantafive/fader |
 |  |  |  |
 |  |  |  |
 |  |  |  |
