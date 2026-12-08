@@ -605,6 +605,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | QuickRecorder | QuickRecorder 是一款基于 ScreenCapture Kit 的轻量化、多功能、高性能的 macOS 屏幕录制工具。 | https://github.com/lihaoyun6/QuickRecorder |
 | CurlShot | 在线网页截图工具：粘贴网址即可下载整页截图（PNG/JPEG/WebP）或 PDF，支持手机/平板视图、深色模式、屏蔽广告和 Cookie 弹窗，无需安装、无需注册。同时提供截图 API（免费套餐每月 100 张）和 MCP Server。Free online full-page website screenshot tool and screenshot API. | https://curlshot.com/ |
 | AntShot | 网页整页截图扩展（Chrome / Edge）：一键截整页，网页里自己滚动的表格、列表、看板也能整块截下来，可标注，存成 PNG、JPG 或 PDF；截图只在本机处理、不上传，免账号，免费版无水印；Pro 年付 $19、终身 $39。 | https://antshot.com/zh/ |
+| SnapApp | 原生 macOS 14+ 截图与标注工具（Swift/AppKit，支持 Apple Silicon 与 Intel，支持 Homebrew 安装）：快捷键区域截图、Formal/Doodle 箭头标注、文字、高亮与一键复制永久免费；本地处理免账号，可选 Pro 提供模糊、纯黑涂抹打码、离线 Apple Vision OCR 与步骤编号，官网另附 9 款纯浏览器本地截图工具。 | https://snapapp.im/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
