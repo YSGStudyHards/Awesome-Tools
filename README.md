@@ -218,7 +218,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | AmyMind | AmyMind 是一款AI驱动的思维导图工具，支持一键将文本、Markdown、PDF转为思维导图。AI助手帮你完善脑图内容，支持导出PPT、PDF、Word等多种格式。免费在线使用，让思维导图制作更简单。 | https://amymind.com/zh-cn |
 | next-ai-draw-io | next-ai-draw-io 是一个集成了 AI 功能的 Next.js 网页应用，与 draw.io 图表无缝结合。通过自然语言命令和 AI 辅助可视化来创建、修改和增强图表，帮你快速绘制你想要的图表。 | https://github.com/DayuanJiang/next-ai-draw-io |
 | boardmix | boardmix博思白板是一款AI驱动的可视化协作平台，集成AIGC生成、思维导图、流程图及多人实时协作功能。支持AI一键生成PPT、专业脑图及图表，打破团队创作边界，让灵感即刻视觉化落地，全面提升办公协作效率。 | https://boardmix.cn |
-|  |  |  |
+| 帧灵 FrameSprite | 帧灵 FrameSprite 是一款专为 2D 游戏开发者打造的 AI 精灵图（Sprite Sheet）与角色动画生成工具，支持基于单张角色参考图生成多方向、多动作（待机、行走、奔跑、攻击等）透明背景序列帧动画；内置免费浏览器端 Sprite Sheet 切图/打包工具与 Tilemap 地图拼接工具，可导出适配 Unity、Godot 等引擎的素材；新用户注册即送 30 免费积分（无需绑卡）。 | https://cn.framesprite.com/ 、 https://www.framesprite.com/ |
 |  |  |  |
 |  |  |  |
 
