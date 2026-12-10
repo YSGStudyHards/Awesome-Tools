@@ -754,6 +754,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | PowerToolbox | PowerToolbox 是一款由 .NET 开源免费（MIT License）、轻量、界面简洁、多功能 Windows 工具箱，包含摸鱼工具、文件工具、资源工具、个性化工具、系统工具等多个功能。 | https://github.com/Gaoyifei1011/PowerToolbox |
 | TFFileExtractor | TFFileExtractor 是一款 Windows 原生 GUI 工具，用于从 FAT32 格式的 TF/存储卡中恢复隐藏或加密的音频文件。直接读取 FAT 表恢复数据，支持 ID3v2 和 MPEG 帧同步双重检测，开源免费（MIT License）。 | https://github.com/niyongsheng/TFFileExtractor |
 | UtiliVera | Free Windows utilities for images, OCR, scans, duplicates, screenshots and ISOs (offline, no account). 免费 Windows 工具集：图片/OCR/扫描/查重/截图/ISO，离线无需账号。 | https://utilivera.com/ |
+| Pine Shortcut | Text expander for Windows and Mac: type a short trigger like /thanks and it becomes your full reply in any app, with fill-in fields and team folders. Free plan and paid Pro. 文本扩展工具（Windows / Mac）：输入 /thanks 等短缩写，即可在任意应用中展开为完整回复，支持填空字段和团队共享文件夹。提供免费版和付费 Pro 版。 | https://pineshortcut.com/en |
 |  |  |  |
 |  |  |  |
 |  |  |  |
