@@ -381,7 +381,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | SmartGit | SmartGit 是一款跨平台的 Git 客户端工具，提供了直观的图形用户界面和丰富的功能，使得开发者能够更轻松地进行版本控制操作。它支持提交、拉取、分支管理、合并等基本的 Git 功能，同时还提供了诸如交互式合并、快速切换分支等高级功能。SmartGit 还可以与 GitHub、GitLab、Bitbucket 等代码托管平台无缝集成，方便开发者进行远程仓库的操作和团队协作。 | https://www.syntevo.com/smartgit/download/ |
 | GitButler | GitButler 是一款专为开发者、团队管理者及项目协调人员设计的高颜值、现代化 Git 可视化管理工具。它旨在简化 Git 工作流程，通过直观的用户界面和强大的功能，帮助用户更有效地管理代码仓库、追踪变更、审查代码及协作开发。无论是个人项目还是大型企业级应用，GitButler 都能提供一站式解决方案，让 Git 操作变得简单、高效且愉悦。 | https://github.com/gitbutlerapp/gitbutler |
 | Gitnuro | Gitnuro 适用于需要跨平台、开源且易于使用的 Git 客户端的开发者和团队。它支持多种操作系统，包括 Linux、Windows 和 macOS，可以满足不同开发环境下的需求。无论是进行代码版本控制、协作开发还是管理代码仓库，Gitnuro 都是一个理想的选择。 | https://github.com/JetpackDuba/Gitnuro |
-|  |  |  |
+| Gitropolis | Gitropolis 是一个零依赖的 Node.js 命令行工具兼网页应用，可将任意 Git 仓库转换为单个可离线打开的等距视角城市 HTML 文件：文件变成建筑、目录变成街区、提交变成车流与时间轴，高产贡献者还会成为地标。 | https://github.com/Feynman-13/gitropolis |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
