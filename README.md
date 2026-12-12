@@ -645,6 +645,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | cv.cm | cv.cm 是开源（MIT）的浏览器 PDF 工具：合并、拆分、压缩、PDF 与 JPG 互转。文件在当前标签页处理，不上传服务器，无需注册。 | https://cv.cm/en/merge-pdf/ |
 | PDFCore | Free Windows desktop PDF toolkit: PDF to Word, OCR, merge, split, compress and protect (offline, no account). 免费 Windows 桌面 PDF 工具：转 Word、OCR、合并拆分压缩加密，离线无需账号。 | https://pdfcore.com/ |
 | Nyxiontech PDF Tools | Nyxiontech PDF Tools 是一款免费开源（AGPL-3.0）的浏览器端 PDF 与图片工具集，提供合并、拆分、压缩、签名、OCR、去除敏感信息（涂黑）以及 PDF 与 Word、JPG、PNG 互转等 25 种工具。所有处理通过 WebAssembly 在浏览器本地完成，文件不会上传到任何服务器，无需注册；另提供 Windows 桌面版。源码：https://github.com/jurecki007/nyxiontech-tools | https://tools.nyxiontech.com |
+| PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
 |  |  |  |
 |  |  |  |
 
