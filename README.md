@@ -714,7 +714,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | EveryApp | EveryApp 是一个包含 300 多款免费在线工具、应用和小游戏的合集：合并、拆分、压缩和签名 PDF，图片抠图与压缩，二维码生成，各类计算器，记账分账、习惯打卡、番茄钟等日常应用，以及数独、国际象棋等游戏。在浏览器中打开即用，也可安装到 Android、iPhone、Mac、Windows 和 Linux。找不到想要的应用时，可以用自然语言描述，生成自己的专属应用。基础功能免费，另有付费 Pro 套餐（每月 9.99 美元）。 | https://everyapp.pro |
 | Best Latest Apps Tools | 328 款在浏览器中运行的免费在线工具：麦克风/扬声器/摄像头测试、吉他调音器、PDF 工具、图片与视频工具、开发者工具（JSON、正则、Cron、JWT）、APNs 推送工具和各类计算器。无需注册，网站有广告。 | https://bestlatestapps.com/tools/ |
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
-|  |  |  |
+| TikTokVDL | 免费、免登录的浏览器端 TikTok 公开视频 MP4 保存工具：支持桌面链接与移动端短链（`vm`/`vt`/`lite.tiktok.com`），自动从分享文案中提取链接并解析无水印（如来源提供）MP4 及备用下载线路，无需安装浏览器扩展或 App；提供英、阿（RTL）、法、西、葡、日 6 语种界面与多设备保存/排障指南。仅支持公开单个视频，不支持私密视频、图文幻灯片或直播，网站通过广告维持免费运营。 | https://tiktokvdl.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
