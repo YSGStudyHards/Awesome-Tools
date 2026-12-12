@@ -685,6 +685,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Client Close Kit | 面向自由职业者的免费浏览器工具，提供发票、滞纳金、客户资料、工作说明和工时工具。Free browser tools for freelancer invoices, late-fee calculations, client intake, scopes of work and timesheets. | https://darweesh128-cmd.github.io/client-close-kit/ |
 | ShotEasy | 免费在线截图、图片、PDF、二维码、视频工具合集：截图、美化、压缩、转换、查看文档，全部在浏览器本地运行，无需注册，开源（MIT）。 | https://shoteasy.fun/ |
 | FastDo Pro | FastDo Pro 是一个 AI全能多媒体效率工具站、方便快捷、安全私密、本地处理。 | https://fastdo.tools/ |
+| Whisper Web | 免费在线 AI 语音转文字与音视频处理工具箱，支持 100+ 语种浏览器实时识别、SRT 字幕生成、MP4 音频提取与 SRT 转 PDF，无需安装。 | https://whisperweb.art/zh |
 | 专业在线工具集 | 在线工具集是一个综合性在线工具平台。为用户提供简单、高效、安全的在线工具服务。平台涵盖了 AI 智能应用、JSON 数据处理、代码开发辅助、图像编辑处理、数据加密解密、便民查询等多个领域200多个的实用工具。所有工具均经过精心设计，大部分功能直接在浏览器本地运行。 | https://www.tooljson.com/ |
 | Vaultool | Vaultool 是一款免费在线开发者工具箱，提供 30+ 款实用工具，涵盖图片压缩/格式转换/抠图、PDF 合并/拆分/压缩/转换、文本处理、代码格式化、颜色选择器、Base64 编解码、JSON 格式化、哈希生成等。无需注册，所有处理均在浏览器本地完成，数据不上传服务器，安全私密。界面简洁清爽，打开即用，适合开发者在日常工作中快速处理各类格式转换和数据处理任务。 | https://vaultool.com/ |
 | 计算器3000 | 面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI、体脂率等场景，页面提供公式说明、来源依据和更新时间。 | https://jsq3000.com |
