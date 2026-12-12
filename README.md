@@ -147,6 +147,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| Sketch To | Sketch To 是 AI 图像与手绘双向转换网站（sketchto.com）：把照片转成铅笔、炭笔、水墨、彩色铅笔、漫画、水彩等 9 种手绘风格，也能把草图反向生成逼真图像，另附背景移除、图片放大和智能扩图；浏览器打开即用，注册即送试用积分，标准模型 1 积分一次，积分包一次性购买、不强制订阅。 | https://www.sketchto.com |
 |  |  |  |
 |  |  |  |
 |  |  |  |
