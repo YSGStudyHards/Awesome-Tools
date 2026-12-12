@@ -147,6 +147,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
