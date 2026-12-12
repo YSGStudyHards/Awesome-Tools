@@ -714,7 +714,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | EveryApp | EveryApp 是一个包含 300 多款免费在线工具、应用和小游戏的合集：合并、拆分、压缩和签名 PDF，图片抠图与压缩，二维码生成，各类计算器，记账分账、习惯打卡、番茄钟等日常应用，以及数独、国际象棋等游戏。在浏览器中打开即用，也可安装到 Android、iPhone、Mac、Windows 和 Linux。找不到想要的应用时，可以用自然语言描述，生成自己的专属应用。基础功能免费，另有付费 Pro 套餐（每月 9.99 美元）。 | https://everyapp.pro |
 | Best Latest Apps Tools | 328 款在浏览器中运行的免费在线工具：麦克风/扬声器/摄像头测试、吉他调音器、PDF 工具、图片与视频工具、开发者工具（JSON、正则、Cron、JWT）、APNs 推送工具和各类计算器。无需注册，网站有广告。 | https://bestlatestapps.com/tools/ |
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
-|  |  |  |
+| BuyerNova 免费邮箱与域名体检工具箱 | 免费的浏览器端邮箱送达率与域名诊断工具集（无需登录注册）：支持基于 DNS-over-HTTPS 的 MX/SPF/DKIM/DMARC/BIMI 实时健康体检、SPF/DMARC 记录生成器，以及 1 秒冷邮件垃圾风险与 AI 套话检测器，纯前端即时运行。Free no-login browser suite for DoH MX/SPF/DKIM/DMARC/BIMI diagnostics, SPF/DMARC generation, and instant cold email spam-risk & AI-slop checking. | https://buyernova.com/tools |
 |  |  |  |
 |  |  |  |
 |  |  |  |
