@@ -714,6 +714,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | EveryApp | EveryApp 是一个包含 300 多款免费在线工具、应用和小游戏的合集：合并、拆分、压缩和签名 PDF，图片抠图与压缩，二维码生成，各类计算器，记账分账、习惯打卡、番茄钟等日常应用，以及数独、国际象棋等游戏。在浏览器中打开即用，也可安装到 Android、iPhone、Mac、Windows 和 Linux。找不到想要的应用时，可以用自然语言描述，生成自己的专属应用。基础功能免费，另有付费 Pro 套餐（每月 9.99 美元）。 | https://everyapp.pro |
 | Best Latest Apps Tools | 328 款在浏览器中运行的免费在线工具：麦克风/扬声器/摄像头测试、吉他调音器、PDF 工具、图片与视频工具、开发者工具（JSON、正则、Cron、JWT）、APNs 推送工具和各类计算器。无需注册，网站有广告。 | https://bestlatestapps.com/tools/ |
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
+| RealTest 免登录工具库与文件检验器 | 基于固定标准样本实测核验的在线工具选型库与纯前端文件检验器：覆盖 PDF OCR、PDF 转 Word、抠图、图片超分、音视频压缩、矢量化等 53 个已出分专题（534 款公开工具档案、656 份原生导出实测报告），可一键筛选真正免登录且无水印的工具，并提供浏览器本地运行的文件质量检验器（检测 `<svg><image>` 套壳假矢量、PDF 栅格化与透明通道白边，文件不上传服务器），公开数据遵循 CC BY 4.0 免费开放。 | https://realtest.org/zh/free/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -738,13 +739,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MacOSCleaner | MacOSCleaner 是一款免费、源码可用（GPLv3 + Commons Clause，非 OSI 开源）的 macOS 原生清理与卸载工具，仅支持 Apple Silicon（macOS 26+）。可清理缓存、日志、Xcode、Docker、各类包管理器和本地 AI 工具缓存，卸载应用时一并清除残留，查找重复文件、分析磁盘占用、检查启动项签名；3.0.0 新增隐私检查器（TCC 权限、网络连接、浏览器扩展）。删除前逐项确认，默认移到废纸篓；无遥测、无需账号，支持 14 种语言（含简体/繁体中文）。 | https://github.com/AlexTkDev/MacOSCleaner |
 | Wishbar | Wishbar 是一款 macOS 菜单栏应用：用日常英语或你自己的语言写下想要的东西，你自己的 AI（通过 Codex 使用的 ChatGPT，或 Claude）就会在菜单栏里生成一个实时更新的小组件。闭源付费，一次买断，可免费试用 7 天，无需绑卡，需要 macOS 13 或更高版本。 | https://wishbar.app |
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
+| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
-| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 
 ## 🌾Windows实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
@@ -975,6 +976,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | OpenTabs | OpenTabs 是一款免费开源（AGPL-3.0-or-later 协议）的新标签页扩展：把所有窗口里已打开的标签页按网站分组显示，可一键关闭某个网站的全部标签页（含折叠在「+N more」里的）、一键关闭重复标签页、用「Merge windows」把所有标签页合并到当前窗口，并按设定的时间自动关闭闲置的新标签页；标签页上方可选加资讯主题（RSS、Hacker News、arXiv、Reddit）、行情、天气、待办和 ICS 日历。数据都在后台预先获取，新标签页本身约 19 KB。无需账号，扩展不带统计和遥测；Chrome、Edge、Firefox 官方商店均可安装。 | https://chromewebstore.google.com/detail/tab-manager-duplicates-me/affieafbbikffginlnlkpahaefkbpgle |
 | Open Stay Focused | 免费开源的 Chrome 网站限时与专注插件。支持网站分组共享每日额度、实时倒计时、强制专注、干扰隐藏和本地可视化统计；无需账户、无遥测，支持中文和英文。 | https://chromewebstore.google.com/detail/open-stay-focused/pmfcncldogcmehkdmoekagmlgcjcgpem |
 | PixLasso | 批量下载网页图片的 Chrome / Edge 扩展：扫描当前网页或多个标签页上的所有图片，尽量找到原图尺寸，打包成一个 ZIP 下载，可在本地转换为 JPG、PNG 或 WebP，不上传图片。免费版每批 30 个文件，Pro 一次性付费 $9.99。 | https://chromewebstore.google.com/detail/plmojdihjlobobaddaacoojdkikdkppb |
+| RealTest 浏览器伴侣 | 免费无遥测的在线工具实测避坑与平替对比插件（Manifest V3）：在 Google、Bing、DuckDuckGo、百度等搜索结果旁直接显示已测工具的单项任务实测分、免登录无水印状态与服务端耗时（不计算跨功能平均分）；访问工具官网时零网页悬浮窗遮挡，仅在工具栏图标显示分数角标并支持一键筛选免登录无水印平替。URL 匹配纯本地完成，无需注册账号。 | [官网](https://realtest.org/zh/extension/) / [Chrome 商店](https://chromewebstore.google.com/detail/jmhmnokcnenfldifjkicnfdehmeafgkg) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
