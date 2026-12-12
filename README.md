@@ -444,7 +444,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | WebCurl  | WebCurl 是一个开源、极简的网页版 API 调试工具，旨在为开发者提供一个轻量级、无需安装的软件环境来测试和调试 HTTP 请求（一个文件搞定所有API测试需求、替代Postman的轻量级选择、数据本地化，安全无忧）。 | https://github.com/o8oo8o/WebCurl |
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
-|  |  |  |
+| Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
 |  |  |  |
 |  |  |  |
 |  |  |  |
