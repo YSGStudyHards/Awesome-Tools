@@ -147,7 +147,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
-|  |  |  |
+| VideoTranslator.org | VideoTranslator.org 是一款网页端 AI 视频字幕翻译与配音工作台：支持上传最长 120 分钟（最大 2 GB）视频自动抽音转写与 31 种语言翻译，在线双语对照精修并保护人工修改不被重译覆盖，可导出 SRT/VTT/TXT，或渲染硬烧录/软封装字幕及 AI 配音 MP4；另提供独立的字幕文件翻译器（免登录 50 条、免费登录后 500 条）与纯浏览器端格式转换工具。新账号赠送 100 积分（长视频支持前 2 分钟试看），按次永久积分包 2 美元起（支持银行卡与支付宝，任务失败不扣费）。 | [官网](https://videotranslator.org/) / [SRT 字幕翻译](https://videotranslator.org/tools/srt-translator) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
