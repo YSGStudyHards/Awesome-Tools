@@ -244,6 +244,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Browser SOP Builder | 免费开源的纯前端 SOP 编写工具，支持步骤、负责人、检查项以及 Markdown 复制和下载。无需注册，内容不上传服务器。 | https://max-agent-hub.github.io/browser-sop-builder/ |
 | Notebook | Notebook 一款界面简洁，使用方便的笔记App。这款在线记事本可记录文字、图片、音频、视频等内容，并同步到云端，随时记录笔记。 | https://www.zoho.com.cn/notebook |
 | Koru | Koru 是一款免费开源（MPL-2.0 协议）、本地优先的桌面笔记、文档与文件工作区，使用 Rust 原生开发，支持 Windows 和 macOS（Apple Silicon）。无需账号，可导入 Evernote、Notion、OneNote、Google Docs、Markdown 和 TextBundle，支持免费的设备间点对点同步，内置本地 MCP 服务器和终端标签页。 | https://github.com/koruworks/mono |
+| docxbatch | docxbatch 是一款单文件、跨平台的命令行工具，用于批量处理 Word（.docx）和 Excel（.xlsx）文档。支持合并多个 docx、按一级标题拆分、批量查找替换（覆盖正文/表格/页眉页脚，跨格式片段也能替换）、提取纯文本、把每个工作表导出为 UTF-8-BOM CSV；进阶版还支持用 Excel 数据表套打 Word 模板（邮件合并）、合并多个 xlsx 的所有工作表、批量统一字体字号行距。基础命令 MIT 开源免费，进阶命令一次性买断，无需订阅和账号。 | https://github.com/fwqfwqe/docxbatch |
 |  |  |  |
 |  |  |  |
 |  |  |  |
