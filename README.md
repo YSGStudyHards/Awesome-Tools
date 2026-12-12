@@ -222,6 +222,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| Whiteboard AI Tutor | 模型输出 JSON 绘图指令，由播放器呈现白板讲解；支持公开课程回放和模型对比，新内容生成需自备 API Key。 | https://github.com/molly554/whiteboard-ai-tutor |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
