@@ -738,7 +738,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MacOSCleaner | MacOSCleaner 是一款免费、源码可用（GPLv3 + Commons Clause，非 OSI 开源）的 macOS 原生清理与卸载工具，仅支持 Apple Silicon（macOS 26+）。可清理缓存、日志、Xcode、Docker、各类包管理器和本地 AI 工具缓存，卸载应用时一并清除残留，查找重复文件、分析磁盘占用、检查启动项签名；3.0.0 新增隐私检查器（TCC 权限、网络连接、浏览器扩展）。删除前逐项确认，默认移到废纸篓；无遥测、无需账号，支持 14 种语言（含简体/繁体中文）。 | https://github.com/AlexTkDev/MacOSCleaner |
 | Wishbar | Wishbar 是一款 macOS 菜单栏应用：用日常英语或你自己的语言写下想要的东西，你自己的 AI（通过 Codex 使用的 ChatGPT，或 Claude）就会在菜单栏里生成一个实时更新的小组件。闭源付费，一次买断，可免费试用 7 天，无需绑卡，需要 macOS 13 或更高版本。 | https://wishbar.app |
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
-|  |  |  |
+| Plainsay | Plainsay（v0.2.39）是一款开源免费（MIT 协议）的原生 macOS 菜单栏语音输入工具，适用于 Apple Silicon（macOS 14+），安装包约 12 MB 且已通过 Apple 签名与公证（支持 `brew install --cask conrader/plainsay/plainsay`）。按住快捷键即可语音输入，松开后直接插入光标处或复制到剪贴板；本地模式永久免费、免账号且无字数/时长配额，支持 WhisperKit 与 FluidAudio Parakeet 本地离线识别；可选云端模式为 US$4/month or US$40/year, VAT included。 | https://github.com/conrader/plainsay |
 |  |  |  |
 |  |  |  |
 |  |  |  |
