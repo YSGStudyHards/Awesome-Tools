@@ -147,6 +147,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| DepthMapAI | DepthMapAI 是一款浏览器端的 AI 深度图生成器：上传一张照片，用中文或英文指令（例如「把背景压到零平面」「加强浮雕起伏」）调整深度，实时看 2.5D 浮雕预览并用 Near/Far 裁切与 gamma 校准，最后导出 16 位无损灰度 PNG 与 3D 法线图，可直接导入 LightBurn、Vectric Aspire、Carveco 与 Blender 置换修改器，比常见 8 位深度估计少很多阶梯色带，也不用自己画蒙版；面向激光雕刻、CNC 浮雕与亚克力灯箱这类实体成品。免订阅，注册送 8 个免费积分，之后 $9.90 起一次性积分包，积分不过期、失败自动退。不做 3D 建模、不导出 STL，也不吃视频输入。 | [官网](https://depthmapai.com) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
