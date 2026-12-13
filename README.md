@@ -102,6 +102,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | 5dive | 5dive 是一款 MIT 开源的命令行工具，在你自己的 Linux 服务器上运行一支 AI 编码代理团队：每个代理是一个独立的 Linux 用户，以 systemd 服务运行 Claude Code、Codex 等官方代理 CLI，通过共享任务队列互相分派工作，可在 Telegram 或 Discord 上与它们对话。 | https://github.com/5dive-ai/5dive |
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
+| VelCode | VelCode 是基于开源项目 t3code 定制的多模型 AI 编程桌面工作台（支持 macOS Apple Silicon/Intel 与 Windows，并提供 Android 手机端远程协作）：内置 Claude Code、Codex CLI、Gemini CLI 与 Grok 四引擎免配 Key 一键切换，支持 Git 工作树、可视化 Diff 审阅、统一 Skills/MCP 管理、实时 5h/7d 额度看板与多模型协作 Skill。客户端本身免费，需登录 Huanvel 账号使用套餐或按量额度。 | [下载页](https://huanvel.com/download/) / [GitHub Releases](https://github.com/pumpkinn-sn/huanvel-studio-releases) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
