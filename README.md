@@ -147,6 +147,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| ProWebLook | ProWebLook 是面向开发者与 AI Agent 的实时数据验证与 MCP 工具平台：提供手机号验证、WhatsApp 注册与商业账号检测（支持单条与千条异步批量）、邮箱可达性校验、来电归属查询、Cloudflare 边缘 IP 地理定位（每月免费 20,000 次）、DNSBL 黑名单检测、社媒与 Google SERP 抓取及 AI 品牌可见度审计；内置远程 Streamable HTTP MCP Server（19 个工具，支持 Claude/Cursor/VS Code/ChatGPT），注册即赠各验证 API 50 次免费额度。 | [官网](https://proweblook.com) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
