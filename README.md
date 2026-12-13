@@ -148,6 +148,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
 | LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
+| Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
+| Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -165,6 +167,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | onomeo | onomeo 是一个兼容 OpenAI 格式的 AI 接口聚合站，一把 API Key 可调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型（免费模型按次数计，每个账号每 5 小时 30 次），网页端也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）。目前是公测阶段，不保证所有功能都能正常使用，正在大量收集用户反馈，欢迎提。 | https://onomeo.com/zh |
 | UberLLM | UberLLM 是一个兼容 OpenAI / Anthropic 格式的 AI 模型 API 市场，一把 API Key 调用 500+ 文本、图像、视频、音乐模型（Claude、GPT、Gemini、DeepSeek、Kling、Veo 等）；请求由第三方推理商执行，按该推理商的实际价格扣费，平台不另收请求费；预付费充值（5 美元起，银行卡充值另收 5.5% + 0.5 美元），无免费额度。另提供 MCP 服务器（https://api.uberllm.dev/mcp）。 | https://uberllm.dev/ |
 | Atlas Cloud | Atlas Cloud 是一个托管的多模型 API 平台：一把 API Key 即可通过统一接口调用大语言模型、图像生成和视频生成模型；文本模型提供 OpenAI 兼容（`https://api.atlascloud.ai/v1`）与 Anthropic 兼容（`/v1/messages`）端点。 | https://www.atlascloud.ai/ |
+| Atlara | Atlara 是一个本地优先、兼容 OpenAI 格式的 AI API：Atlara 桌面应用在你自己的电脑上运行开源模型，同一套 API（`https://api.atlara.ai/v1`）也在云端提供这些模型；一把 API Key 可调用 DeepSeek、GLM、Qwen 等开源模型以及 Claude、GPT、Gemini，预付费额度。 | https://atlara.ai/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -220,6 +223,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | AmyMind | AmyMind 是一款AI驱动的思维导图工具，支持一键将文本、Markdown、PDF转为思维导图。AI助手帮你完善脑图内容，支持导出PPT、PDF、Word等多种格式。免费在线使用，让思维导图制作更简单。 | https://amymind.com/zh-cn |
 | next-ai-draw-io | next-ai-draw-io 是一个集成了 AI 功能的 Next.js 网页应用，与 draw.io 图表无缝结合。通过自然语言命令和 AI 辅助可视化来创建、修改和增强图表，帮你快速绘制你想要的图表。 | https://github.com/DayuanJiang/next-ai-draw-io |
 | boardmix | boardmix博思白板是一款AI驱动的可视化协作平台，集成AIGC生成、思维导图、流程图及多人实时协作功能。支持AI一键生成PPT、专业脑图及图表，打破团队创作边界，让灵感即刻视觉化落地，全面提升办公协作效率。 | https://boardmix.cn |
+| Mew Design | 对话式 AI 设计与结构化图表工具，采用 Code Design 渲染可编辑排版以减少 AI 生图文字变形，支持上传 PDF/CSV/Markdown 文档（≤25MB）生成科研示意图、图文摘要、组织架构图、赛程对阵图与宣传海报，并通过对话迭代微调（符合资格的新用户可获体验积分，会员解锁高清图与印刷品质 PDF 导出）。 | https://mew.design |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -445,7 +449,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | WebCurl  | WebCurl 是一个开源、极简的网页版 API 调试工具，旨在为开发者提供一个轻量级、无需安装的软件环境来测试和调试 HTTP 请求（一个文件搞定所有API测试需求、替代Postman的轻量级选择、数据本地化，安全无忧）。 | https://github.com/o8oo8o/WebCurl |
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
-|  |  |  |
+| Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -646,6 +650,12 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | cv.cm | cv.cm 是开源（MIT）的浏览器 PDF 工具：合并、拆分、压缩、PDF 与 JPG 互转。文件在当前标签页处理，不上传服务器，无需注册。 | https://cv.cm/en/merge-pdf/ |
 | PDFCore | Free Windows desktop PDF toolkit: PDF to Word, OCR, merge, split, compress and protect (offline, no account). 免费 Windows 桌面 PDF 工具：转 Word、OCR、合并拆分压缩加密，离线无需账号。 | https://pdfcore.com/ |
 | Nyxiontech PDF Tools | Nyxiontech PDF Tools 是一款免费开源（AGPL-3.0）的浏览器端 PDF 与图片工具集，提供合并、拆分、压缩、签名、OCR、去除敏感信息（涂黑）以及 PDF 与 Word、JPG、PNG 互转等 25 种工具。所有处理通过 WebAssembly 在浏览器本地完成，文件不会上传到任何服务器，无需注册；另提供 Windows 桌面版。源码：https://github.com/jurecki007/nyxiontech-tools | https://tools.nyxiontech.com |
+| Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
+| PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
@@ -715,6 +725,11 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | EveryApp | EveryApp 是一个包含 300 多款免费在线工具、应用和小游戏的合集：合并、拆分、压缩和签名 PDF，图片抠图与压缩，二维码生成，各类计算器，记账分账、习惯打卡、番茄钟等日常应用，以及数独、国际象棋等游戏。在浏览器中打开即用，也可安装到 Android、iPhone、Mac、Windows 和 Linux。找不到想要的应用时，可以用自然语言描述，生成自己的专属应用。基础功能免费，另有付费 Pro 套餐（每月 9.99 美元）。 | https://everyapp.pro |
 | Best Latest Apps Tools | 328 款在浏览器中运行的免费在线工具：麦克风/扬声器/摄像头测试、吉他调音器、PDF 工具、图片与视频工具、开发者工具（JSON、正则、Cron、JWT）、APNs 推送工具和各类计算器。无需注册，网站有广告。 | https://bestlatestapps.com/tools/ |
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
+| BuyerNova 免费邮箱与域名体检工具箱 | 免费的浏览器端邮箱送达率与域名诊断工具集（无需登录注册）：支持基于 DNS-over-HTTPS 的 MX/SPF/DKIM/DMARC/BIMI 实时健康体检、SPF/DMARC 记录生成器，以及 1 秒冷邮件垃圾风险与 AI 套话检测器，纯前端即时运行。Free no-login browser suite for DoH MX/SPF/DKIM/DMARC/BIMI diagnostics, SPF/DMARC generation, and instant cold email spam-risk & AI-slop checking. | https://buyernova.com/tools |
+| TikTokVDL | 免费、免登录的浏览器端 TikTok 公开视频 MP4 保存工具：支持桌面链接与移动端短链（`vm`/`vt`/`lite.tiktok.com`），自动从分享文案中提取链接并解析无水印（如来源提供）MP4 及备用下载线路，无需安装浏览器扩展或 App；提供英、阿（RTL）、法、西、葡、日 6 语种界面与多设备保存/排障指南。仅支持公开单个视频，不支持私密视频、图文幻灯片或直播，网站通过广告维持免费运营。 | https://tiktokvdl.com/ |
+| MyDailyToolbox | Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device. | https://mydailytoolbox.blogspot.com/ |
+| AI Tool One | 免费的浏览器端在线工具箱，70+ 款工具：PDF 合并、拆分、压缩、签名与格式转换，图片压缩与格式转换，聊天提示词生成 Excel 表格，JSON/YAML/XML 格式化校验，全部在浏览器本地运行，文件不上传服务器，无需注册；支持 21 种语言（含韩语、日语、西班牙语、葡萄牙语等）。AI Tool One is a free browser toolbox with 70+ tools for PDF, image and document work that run locally in the browser, with no sign-up, available in 21 languages. | https://aitoolone.com |
+| Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -739,13 +754,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MacOSCleaner | MacOSCleaner 是一款免费、源码可用（GPLv3 + Commons Clause，非 OSI 开源）的 macOS 原生清理与卸载工具，仅支持 Apple Silicon（macOS 26+）。可清理缓存、日志、Xcode、Docker、各类包管理器和本地 AI 工具缓存，卸载应用时一并清除残留，查找重复文件、分析磁盘占用、检查启动项签名；3.0.0 新增隐私检查器（TCC 权限、网络连接、浏览器扩展）。删除前逐项确认，默认移到废纸篓；无遥测、无需账号，支持 14 种语言（含简体/繁体中文）。 | https://github.com/AlexTkDev/MacOSCleaner |
 | Wishbar | Wishbar 是一款 macOS 菜单栏应用：用日常英语或你自己的语言写下想要的东西，你自己的 AI（通过 Codex 使用的 ChatGPT，或 Claude）就会在菜单栏里生成一个实时更新的小组件。闭源付费，一次买断，可免费试用 7 天，无需绑卡，需要 macOS 13 或更高版本。 | https://wishbar.app |
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
+| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
-| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 
 ## 🌾Windows实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
