@@ -5,8 +5,10 @@ import { mkdtemp, mkdir, writeFile, readFile, copyFile, symlink, rm, rename } fr
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import MiniSearch from 'minisearch';
+import { searchOptions } from '../shared.mjs';
 
-test('build discovers document additions, renames and deletions without editing sources', async (t) => {
+test('build discovers document changes without publishing the issue template or editing sources', async (t) => {
   const root = await mkdtemp(path.join(tmpdir(), 'awesome-tools-build-'));
   t.after(() => rm(root, { recursive: true, force: true }));
   const site = path.join(root, 'site');
@@ -26,7 +28,8 @@ test('build discovers document additions, renames and deletions without editing 
   await writeFile(path.join(root, 'README.md'), readme);
   await writeFile(path.join(root, 'docs/新 文档.md'), added);
   await writeFile(path.join(root, 'assets/example.svg'), image);
-  git('add', 'README.md', 'docs', 'assets');
+  await writeFile(path.join(root, 'issue_template.md'), '# Issue template\n\nzztemplateonly\n');
+  git('add', 'README.md', 'docs', 'assets', 'issue_template.md');
   git('-c', 'user.name=Docs Test', '-c', 'user.email=docs-test@example.invalid', 'commit', '-qm',
     'Fixture\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>');
   const runBuild = () => execFileSync(process.execPath, [path.join(site, 'build.mjs')], {
@@ -35,6 +38,9 @@ test('build discovers document additions, renames and deletions without editing 
   runBuild();
   const manifest = JSON.parse(await readFile(path.join(site, 'dist/site.json'), 'utf8'));
   assert.deepEqual(manifest.documents.map((doc) => doc.file), ['README.md', 'docs/新 文档.md']);
+  const index = MiniSearch.loadJSON(await readFile(path.join(site, 'dist', manifest.search), 'utf8'), searchOptions);
+  assert.equal(index.search('zztemplateonly').length, 0);
+  await assert.rejects(readFile(path.join(site, 'dist/raw/issue_template.md')), { code: 'ENOENT' });
   const doc = JSON.parse(await readFile(path.join(site, 'dist', manifest.documents[1].asset), 'utf8'));
   assert.match(doc.sections[1].html, /独特搜索词/);
   assert.match(doc.sections[1].html, /src=".\/raw\/assets\/example.svg"/);
