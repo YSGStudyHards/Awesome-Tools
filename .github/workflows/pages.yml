@@ -3,8 +3,6 @@ name: Deploy documentation to GitHub Pages
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -37,13 +35,11 @@ jobs:
       - name: Verify tracked source files are unchanged
         run: git diff --exit-code
       - name: Upload static website
-        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist
 
   deploy:
-    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
