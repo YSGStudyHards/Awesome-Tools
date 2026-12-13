@@ -102,6 +102,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | 5dive | 5dive 是一款 MIT 开源的命令行工具，在你自己的 Linux 服务器上运行一支 AI 编码代理团队：每个代理是一个独立的 Linux 用户，以 systemd 服务运行 Claude Code、Codex 等官方代理 CLI，通过共享任务队列互相分派工作，可在 Telegram 或 Discord 上与它们对话。 | https://github.com/5dive-ai/5dive |
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
+| Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -124,11 +125,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | igly.ai | igly.ai 是一款免费的AI图像编辑平台，提供一键抠图（背景移除）、AI智能修复（Inpainting）、图像超分辨率放大、生成式填充等功能。特别适合电商产品摄影、社交媒体图片处理等场景。[Demo演示](https://www.youtube.com/watch?v=HB2E1WZ12is) | https://igly.ai |
 | Nano Banana Live | Nano Banana Live 是一款免费的在线 AI 图像生成与编辑工具：用自然语言描述即可出图，支持参考图引导、局部重绘和快速迭代，面向社媒配图、概念草稿和轻量创意探索；浏览器即可用，无需安装。 | https://nano-banana.live |
 | Rao Edits | Rao Edits 是一款 AI 图像生成与照片编辑平台，支持通过文本提示创建和编辑图片，适用于创意设计、社交媒体内容和 CapCut 模板等场景。 | https://raoedits.top/ |
+| Modelfy 3D | Modelfy 3D 是一款浏览器在线 AI 图生 3D 模型与照片转 STL 生成平台，支持 TRELLIS 2 / Hunyuan 3D 3.1 等主流 3D 大模型，可一键导出带贴图的 GLB/OBJ/FBX/USDZ 游戏资产与可直接 3D 打印的 STL 文件，并内置完全免费的 128 种格式在线 3D 文件转换器与在线 3D 模型预览器。 | https://modelfy.art/ |
 | nika | nika 是一款用 Rust 编写的开源（AGPL）AI 工作流引擎：用 .nika.yaml 声明式描述工作流 DAG，执行前进行静态检查（schema 校验、权限控制、成本预估），执行后生成防篡改的执行轨迹，便于审计与复现。本地优先，支持 Ollama、llama.cpp、vLLM 等本地模型及离线 mock（零密钥可跑），同时内置 MCP 客户端与服务端，通过 infer/exec/invoke/agent 四个动词把重复的 AI 任务固化为可靠、可审计的工作流。 | https://github.com/supernovae-st/nika |
 | CowAgent | CowAgent (chatgpt-on-wechat) 是基于大模型的超级AI助理，能主动思考和任务规划、访问操作系统和外部资源、创造和执行Skills、通过长期记忆和知识库不断成长，比OpenClaw更轻量和便捷。同时支持微信、飞书、钉钉、企微、QQ、公众号、网页等接入，可选择DeepSeek/OpenAI/Claude/Gemini/ MiniMax/Qwen/GLM/LinkAI，能处理文本、语音、图片和文件，可快速搭建个人AI助理和企业数字员工。 | https://github.com/zhayujie/CowAgent |
 | OpenClaw Monitor | 让 AI 来盯着 AI 干活，这是一个免费开源的监控面板，专门用来观察 OpenClaw 智能体的运行情况。它能实时显示会话状态、Token 使用量和任务执行进度，前端基于 Vue 3 和 ECharts 打造。 | https://github.com/flik2002/openclaw-monitor |
 | AI Dictation | AI Dictation 是一款采用 MIT 许可证的开源语音输入和语音转文字应用，支持 macOS、Windows、iPhone、iPad 和 Android；在受支持的设备上可使用离线语音识别，并可选择云端转录和文本整理。 | [官网](https://aidictation.com) / https://github.com/writingmate/aidictation |
 | Agent QA | Agent QA 是一款采用 FSL-1.1-ALv2 许可证、源代码可用的智能 QA 工具，可通过自然语言编写并运行 Web 和移动端测试，并利用执行记忆适应 UI 变化。在许可范围内软件本身不收费，但用户配置的模型、浏览器或设备服务可能另行收费。 | https://github.com/vostride/agent-qa |
+| CleanTranscript | 免费免登录的 YouTube 字幕与逐字稿提取工具：支持一键去时间戳（实测省 11%–14% ChatGPT/Claude Token）、浏览器本地导出 TXT / Obsidian YAML Markdown / SRT / WebVTT / CSV / Word / PDF 等 7 种格式，配套零追踪 Chrome/Edge 官方扩展、开源 MIT CLI（PyPI/npm）及免费 Remote MCP 服务（https://cleantranscript.com/mcp）。 | [官网](https://cleantranscript.com/) / [繁中版](https://cleantranscript.com/zh-tw/) / [GitHub](https://github.com/zhaolinnan12/youtube-transcript-toolkit) |
 | SummarizeVideoToText | SummarizeVideoToText 是一款在线视频转文字工具，粘贴 YouTube、TikTok、Instagram、X 的视频链接，就能拿到带时间戳的章节摘要和完整字幕稿，字幕每一句都能点回原视频对应的那一秒，方便边读边核对。支持把字幕翻译成中文等多种语言，整理好的内容可以导出 Markdown，或一键存进 Obsidian、Notion。免注册即可试用。 | [官网](https://summarizevideototext.com/zh?utm_source=awesome-tools) / [Chrome 扩展](https://summarizevideototext.com/zh/chrome-extension) |
 | AI Novel Writer | AI Novel Writer 是一款面向长篇小说创作的开源、本地优先桌面工作台，把故事前提、角色、世界观、大纲、章节蓝图、草稿、审稿和修订放在同一个项目流程中。支持 Windows、macOS、Ollama 及用户自行配置的模型服务，所有模型建议均由作者审核后决定是否采用。 | [官网](https://www.orz.md/ai-novel-writer/) / [GitHub](https://github.com/EthanYoQ/AI-Novel-Writer) |
 | InvoiceFlowAI | InvoiceFlowAI 是一款开源桌面发票整理工具，可从邮箱批量收集 PDF、OFD、XML 电子发票，进行 OCR 识别、分类归档并生成 Excel 汇总；识别不确定的内容保留给用户人工核对。提供 Windows 与 macOS 安装包，也支持 DSH 插件工作流。 | [官网](https://www.orz.md/invoice-downloader/) / [GitHub](https://github.com/EthanYoQ/Invoice-Downloader) |
@@ -146,6 +149,11 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| AIHuntList | AIHuntList 是一个免费的 AI 产品发现平台：按分类、标签和用途浏览 AI 工具，编辑会逐条核对每个条目的准确性、分类契合度与定价，并标注核实日期。 | https://aihuntlist.com/ |
+| DepthMapAI | DepthMapAI 是一款浏览器端的 AI 深度图生成器：上传一张照片，用中文或英文指令（例如「把背景压到零平面」「加强浮雕起伏」）调整深度，实时看 2.5D 浮雕预览并用 Near/Far 裁切与 gamma 校准，最后导出 16 位无损灰度 PNG 与 3D 法线图，可直接导入 LightBurn、Vectric Aspire、Carveco 与 Blender 置换修改器，比常见 8 位深度估计少很多阶梯色带，也不用自己画蒙版；面向激光雕刻、CNC 浮雕与亚克力灯箱这类实体成品。免订阅，注册送 8 个免费积分，之后 $9.90 起一次性积分包，积分不过期、失败自动退。不做 3D 建模、不导出 STL，也不吃视频输入。 | [官网](https://depthmapai.com) |
+| LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
+| Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
+| Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -163,6 +171,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | onomeo | onomeo 是一个兼容 OpenAI 格式的 AI 接口聚合站，一把 API Key 可调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型（免费模型按次数计，每个账号每 5 小时 30 次），网页端也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）。目前是公测阶段，不保证所有功能都能正常使用，正在大量收集用户反馈，欢迎提。 | https://onomeo.com/zh |
 | UberLLM | UberLLM 是一个兼容 OpenAI / Anthropic 格式的 AI 模型 API 市场，一把 API Key 调用 500+ 文本、图像、视频、音乐模型（Claude、GPT、Gemini、DeepSeek、Kling、Veo 等）；请求由第三方推理商执行，按该推理商的实际价格扣费，平台不另收请求费；预付费充值（5 美元起，银行卡充值另收 5.5% + 0.5 美元），无免费额度。另提供 MCP 服务器（https://api.uberllm.dev/mcp）。 | https://uberllm.dev/ |
 | Atlas Cloud | Atlas Cloud 是一个托管的多模型 API 平台：一把 API Key 即可通过统一接口调用大语言模型、图像生成和视频生成模型；文本模型提供 OpenAI 兼容（`https://api.atlascloud.ai/v1`）与 Anthropic 兼容（`/v1/messages`）端点。 | https://www.atlascloud.ai/ |
+| Atlara | Atlara 是一个本地优先、兼容 OpenAI 格式的 AI API：Atlara 桌面应用在你自己的电脑上运行开源模型，同一套 API（`https://api.atlara.ai/v1`）也在云端提供这些模型；一把 API Key 可调用 DeepSeek、GLM、Qwen 等开源模型以及 Claude、GPT、Gemini，预付费额度。 | https://atlara.ai/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -218,6 +227,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | AmyMind | AmyMind 是一款AI驱动的思维导图工具，支持一键将文本、Markdown、PDF转为思维导图。AI助手帮你完善脑图内容，支持导出PPT、PDF、Word等多种格式。免费在线使用，让思维导图制作更简单。 | https://amymind.com/zh-cn |
 | next-ai-draw-io | next-ai-draw-io 是一个集成了 AI 功能的 Next.js 网页应用，与 draw.io 图表无缝结合。通过自然语言命令和 AI 辅助可视化来创建、修改和增强图表，帮你快速绘制你想要的图表。 | https://github.com/DayuanJiang/next-ai-draw-io |
 | boardmix | boardmix博思白板是一款AI驱动的可视化协作平台，集成AIGC生成、思维导图、流程图及多人实时协作功能。支持AI一键生成PPT、专业脑图及图表，打破团队创作边界，让灵感即刻视觉化落地，全面提升办公协作效率。 | https://boardmix.cn |
+| Mew Design | 对话式 AI 设计与结构化图表工具，采用 Code Design 渲染可编辑排版以减少 AI 生图文字变形，支持上传 PDF/CSV/Markdown 文档（≤25MB）生成科研示意图、图文摘要、组织架构图、赛程对阵图与宣传海报，并通过对话迭代微调（符合资格的新用户可获体验积分，会员解锁高清图与印刷品质 PDF 导出）。 | https://mew.design |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -380,7 +390,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | SmartGit | SmartGit 是一款跨平台的 Git 客户端工具，提供了直观的图形用户界面和丰富的功能，使得开发者能够更轻松地进行版本控制操作。它支持提交、拉取、分支管理、合并等基本的 Git 功能，同时还提供了诸如交互式合并、快速切换分支等高级功能。SmartGit 还可以与 GitHub、GitLab、Bitbucket 等代码托管平台无缝集成，方便开发者进行远程仓库的操作和团队协作。 | https://www.syntevo.com/smartgit/download/ |
 | GitButler | GitButler 是一款专为开发者、团队管理者及项目协调人员设计的高颜值、现代化 Git 可视化管理工具。它旨在简化 Git 工作流程，通过直观的用户界面和强大的功能，帮助用户更有效地管理代码仓库、追踪变更、审查代码及协作开发。无论是个人项目还是大型企业级应用，GitButler 都能提供一站式解决方案，让 Git 操作变得简单、高效且愉悦。 | https://github.com/gitbutlerapp/gitbutler |
 | Gitnuro | Gitnuro 适用于需要跨平台、开源且易于使用的 Git 客户端的开发者和团队。它支持多种操作系统，包括 Linux、Windows 和 macOS，可以满足不同开发环境下的需求。无论是进行代码版本控制、协作开发还是管理代码仓库，Gitnuro 都是一个理想的选择。 | https://github.com/JetpackDuba/Gitnuro |
-|  |  |  |
+| Gitropolis | Gitropolis 是一个零依赖的 Node.js 命令行工具兼网页应用，可将任意 Git 仓库转换为单个可离线打开的等距视角城市 HTML 文件：文件变成建筑、目录变成街区、提交变成车流与时间轴，高产贡献者还会成为地标。 | https://github.com/Feynman-13/gitropolis |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
@@ -443,7 +453,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | WebCurl  | WebCurl 是一个开源、极简的网页版 API 调试工具，旨在为开发者提供一个轻量级、无需安装的软件环境来测试和调试 HTTP 请求（一个文件搞定所有API测试需求、替代Postman的轻量级选择、数据本地化，安全无忧）。 | https://github.com/o8oo8o/WebCurl |
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
-|  |  |  |
+| Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -644,6 +654,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | cv.cm | cv.cm 是开源（MIT）的浏览器 PDF 工具：合并、拆分、压缩、PDF 与 JPG 互转。文件在当前标签页处理，不上传服务器，无需注册。 | https://cv.cm/en/merge-pdf/ |
 | PDFCore | Free Windows desktop PDF toolkit: PDF to Word, OCR, merge, split, compress and protect (offline, no account). 免费 Windows 桌面 PDF 工具：转 Word、OCR、合并拆分压缩加密，离线无需账号。 | https://pdfcore.com/ |
 | Nyxiontech PDF Tools | Nyxiontech PDF Tools 是一款免费开源（AGPL-3.0）的浏览器端 PDF 与图片工具集，提供合并、拆分、压缩、签名、OCR、去除敏感信息（涂黑）以及 PDF 与 Word、JPG、PNG 互转等 25 种工具。所有处理通过 WebAssembly 在浏览器本地完成，文件不会上传到任何服务器，无需注册；另提供 Windows 桌面版。源码：https://github.com/jurecki007/nyxiontech-tools | https://tools.nyxiontech.com |
+| Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
+| Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
+| PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
@@ -684,6 +701,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Client Close Kit | 面向自由职业者的免费浏览器工具，提供发票、滞纳金、客户资料、工作说明和工时工具。Free browser tools for freelancer invoices, late-fee calculations, client intake, scopes of work and timesheets. | https://darweesh128-cmd.github.io/client-close-kit/ |
 | ShotEasy | 免费在线截图、图片、PDF、二维码、视频工具合集：截图、美化、压缩、转换、查看文档，全部在浏览器本地运行，无需注册，开源（MIT）。 | https://shoteasy.fun/ |
 | FastDo Pro | FastDo Pro 是一个 AI全能多媒体效率工具站、方便快捷、安全私密、本地处理。 | https://fastdo.tools/ |
+| Whisper Web | 免费在线 AI 语音转文字与音视频处理工具箱，支持 100+ 语种浏览器实时识别、SRT 字幕生成、MP4 音频提取与 SRT 转 PDF，无需安装。 | https://whisperweb.art/zh |
 | 专业在线工具集 | 在线工具集是一个综合性在线工具平台。为用户提供简单、高效、安全的在线工具服务。平台涵盖了 AI 智能应用、JSON 数据处理、代码开发辅助、图像编辑处理、数据加密解密、便民查询等多个领域200多个的实用工具。所有工具均经过精心设计，大部分功能直接在浏览器本地运行。 | https://www.tooljson.com/ |
 | Vaultool | Vaultool 是一款免费在线开发者工具箱，提供 30+ 款实用工具，涵盖图片压缩/格式转换/抠图、PDF 合并/拆分/压缩/转换、文本处理、代码格式化、颜色选择器、Base64 编解码、JSON 格式化、哈希生成等。无需注册，所有处理均在浏览器本地完成，数据不上传服务器，安全私密。界面简洁清爽，打开即用，适合开发者在日常工作中快速处理各类格式转换和数据处理任务。 | https://vaultool.com/ |
 | 计算器3000 | 面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI、体脂率等场景，页面提供公式说明、来源依据和更新时间。 | https://jsq3000.com |
@@ -714,6 +732,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Best Latest Apps Tools | 328 款在浏览器中运行的免费在线工具：麦克风/扬声器/摄像头测试、吉他调音器、PDF 工具、图片与视频工具、开发者工具（JSON、正则、Cron、JWT）、APNs 推送工具和各类计算器。无需注册，网站有广告。 | https://bestlatestapps.com/tools/ |
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
 | 字帖库 (Zitieku) | 免费免登录的在线中英文可打印字帖生成器：支持 24 种 A4 模板（汉字田字格/米字格、声调拼音、逐笔累积笔顺、姓名练字、古诗、0–9 数字书写、基础笔画与控笔、英文四线三格/三线格单词与字母笔顺），支持 300 dpi PDF 导出与扫码重印；同时提供开源 AI 练字助手 Skill 与免鉴权 Remote MCP 接口。 | https://www.zitieku.com/ |
+| RemoveDog Metadata Inspector | 免费、无需注册的纯浏览器本地图片元数据检查工具：支持在本地解析 JPEG、PNG、WebP 文件中的 EXIF、GPS、XMP、IPTC、PNG 生成参数块及 C2PA 容器标记（仅容器结构检查，不做密码学签名验证），文件不上传服务器；开源 MIT TypeScript 解析库见 GitHub，配套 CC BY 4.0 开放的 71 平台 AI/C2PA 政策追踪器。 | https://remove.dog/tools/metadata-inspector |
+| BuyerNova 免费邮箱与域名体检工具箱 | 免费的浏览器端邮箱送达率与域名诊断工具集（无需登录注册）：支持基于 DNS-over-HTTPS 的 MX/SPF/DKIM/DMARC/BIMI 实时健康体检、SPF/DMARC 记录生成器，以及 1 秒冷邮件垃圾风险与 AI 套话检测器，纯前端即时运行。Free no-login browser suite for DoH MX/SPF/DKIM/DMARC/BIMI diagnostics, SPF/DMARC generation, and instant cold email spam-risk & AI-slop checking. | https://buyernova.com/tools |
+| TikTokVDL | 免费、免登录的浏览器端 TikTok 公开视频 MP4 保存工具：支持桌面链接与移动端短链（`vm`/`vt`/`lite.tiktok.com`），自动从分享文案中提取链接并解析无水印（如来源提供）MP4 及备用下载线路，无需安装浏览器扩展或 App；提供英、阿（RTL）、法、西、葡、日 6 语种界面与多设备保存/排障指南。仅支持公开单个视频，不支持私密视频、图文幻灯片或直播，网站通过广告维持免费运营。 | https://tiktokvdl.com/ |
+| MyDailyToolbox | Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device. | https://mydailytoolbox.blogspot.com/ |
+| AI Tool One | 免费的浏览器端在线工具箱，70+ 款工具：PDF 合并、拆分、压缩、签名与格式转换，图片压缩与格式转换，聊天提示词生成 Excel 表格，JSON/YAML/XML 格式化校验，全部在浏览器本地运行，文件不上传服务器，无需注册；支持 21 种语言（含韩语、日语、西班牙语、葡萄牙语等）。AI Tool One is a free browser toolbox with 70+ tools for PDF, image and document work that run locally in the browser, with no sign-up, available in 21 languages. | https://aitoolone.com |
+| Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -737,13 +762,13 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MacOSCleaner | MacOSCleaner 是一款免费、源码可用（GPLv3 + Commons Clause，非 OSI 开源）的 macOS 原生清理与卸载工具，仅支持 Apple Silicon（macOS 26+）。可清理缓存、日志、Xcode、Docker、各类包管理器和本地 AI 工具缓存，卸载应用时一并清除残留，查找重复文件、分析磁盘占用、检查启动项签名；3.0.0 新增隐私检查器（TCC 权限、网络连接、浏览器扩展）。删除前逐项确认，默认移到废纸篓；无遥测、无需账号，支持 14 种语言（含简体/繁体中文）。 | https://github.com/AlexTkDev/MacOSCleaner |
 | Wishbar | Wishbar 是一款 macOS 菜单栏应用：用日常英语或你自己的语言写下想要的东西，你自己的 AI（通过 Codex 使用的 ChatGPT，或 Claude）就会在菜单栏里生成一个实时更新的小组件。闭源付费，一次买断，可免费试用 7 天，无需绑卡，需要 macOS 13 或更高版本。 | https://wishbar.app |
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
+| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
-| Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 
 ## 🌾Windows实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
@@ -754,6 +779,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | PowerToolbox | PowerToolbox 是一款由 .NET 开源免费（MIT License）、轻量、界面简洁、多功能 Windows 工具箱，包含摸鱼工具、文件工具、资源工具、个性化工具、系统工具等多个功能。 | https://github.com/Gaoyifei1011/PowerToolbox |
 | TFFileExtractor | TFFileExtractor 是一款 Windows 原生 GUI 工具，用于从 FAT32 格式的 TF/存储卡中恢复隐藏或加密的音频文件。直接读取 FAT 表恢复数据，支持 ID3v2 和 MPEG 帧同步双重检测，开源免费（MIT License）。 | https://github.com/niyongsheng/TFFileExtractor |
 | UtiliVera | Free Windows utilities for images, OCR, scans, duplicates, screenshots and ISOs (offline, no account). 免费 Windows 工具集：图片/OCR/扫描/查重/截图/ISO，离线无需账号。 | https://utilivera.com/ |
+| Pine Shortcut | Text expander for Windows and Mac: type a short trigger like /thanks and it becomes your full reply in any app, with fill-in fields and team folders. Free plan and paid Pro. 文本扩展工具（Windows / Mac）：输入 /thanks 等短缩写，即可在任意应用中展开为完整回复，支持填空字段和团队共享文件夹。提供免费版和付费 Pro 版。 | https://pineshortcut.com/en |
 |  |  |  |
 |  |  |  |
 |  |  |  |
