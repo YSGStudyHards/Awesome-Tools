@@ -152,6 +152,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| Yovid | Yovid AI 视频生成器：在浏览器里做文生视频、图生视频和视频转视频，Seedance、Kling、Veo、Hailuo、Wan 等多个模型共用一份积分；首条视频免注册试用，注册送免费积分，最高 4K（Premium）。 | https://yovid.ai/zh-TW |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
