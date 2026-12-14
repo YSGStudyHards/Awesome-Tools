@@ -155,7 +155,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
 | Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
 | Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
-|  |  |  |
+| SplitImageToLayers | SplitImageToLayers 是一款浏览器端的 AI 图片分层工具：上传一张平面 JPG/PNG/WebP，模型会预测 4 或 6 张对齐的透明 RGBA 图层，按被遮挡的层次重建背景而不是只掏一个洞，滑动杯子、换掉海报上的旧文案、替换背景墙都不会露出锯齿空洞；可导出多图层 8-bit RGBA PSD 与透明 PNG 包，支持 1 积分水印预览，正式出图按一次性积分包购买、无订阅，服务器生成失败自动退还积分。 | https://splitimagetolayers.com |
 |  |  |  |
 |  |  |  |
 |  |  |  |
