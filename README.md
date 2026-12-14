@@ -742,6 +742,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MyDailyToolbox | Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device. | https://mydailytoolbox.blogspot.com/ |
 | AI Tool One | 免费的浏览器端在线工具箱，70+ 款工具：PDF 合并、拆分、压缩、签名与格式转换，图片压缩与格式转换，聊天提示词生成 Excel 表格，JSON/YAML/XML 格式化校验，全部在浏览器本地运行，文件不上传服务器，无需注册；支持 21 种语言（含韩语、日语、西班牙语、葡萄牙语等）。AI Tool One is a free browser toolbox with 70+ tools for PDF, image and document work that run locally in the browser, with no sign-up, available in 21 languages. | https://aitoolone.com |
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
+| SeedTopic | 面向独立开发者与出海团队的自助 Reddit 营销与自动化 API 工具：提供免费实时品牌 Reddit 诊断、发帖前板块版规与风控预检、立即/定时发帖（48h/7天/14天/30天留存质保，删帖自动退分）、多层评论与楼主原号回复、登出态公开核验与主帖 24/48/72h 曝光截图，以及开放 OpenAPI 3.1 Customer REST API（`/api/client/v1`），按需充值积分无订阅费。 | [中文官网](https://seedtopic.com/home) / [API 文档](https://seedtopic.com/api-docs) / [English](https://seedtopic.com/en/home) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
