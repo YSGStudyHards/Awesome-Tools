@@ -229,6 +229,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | next-ai-draw-io | next-ai-draw-io 是一个集成了 AI 功能的 Next.js 网页应用，与 draw.io 图表无缝结合。通过自然语言命令和 AI 辅助可视化来创建、修改和增强图表，帮你快速绘制你想要的图表。 | https://github.com/DayuanJiang/next-ai-draw-io |
 | boardmix | boardmix博思白板是一款AI驱动的可视化协作平台，集成AIGC生成、思维导图、流程图及多人实时协作功能。支持AI一键生成PPT、专业脑图及图表，打破团队创作边界，让灵感即刻视觉化落地，全面提升办公协作效率。 | https://boardmix.cn |
 | Mew Design | 对话式 AI 设计与结构化图表工具，采用 Code Design 渲染可编辑排版以减少 AI 生图文字变形，支持上传 PDF/CSV/Markdown 文档（≤25MB）生成科研示意图、图文摘要、组织架构图、赛程对阵图与宣传海报，并通过对话迭代微调（符合资格的新用户可获体验积分，会员解锁高清图与印刷品质 PDF 导出）。 | https://mew.design |
+| TrueDraft CAD | 开源（GNU AGPL-3.0）免登录浏览器 2D/3D 建筑户型平面图 CAD 工具，支持英制/公制精确画墙、AutoCAD .DXF 导入、草图/PDF 转 CAD、实时 Three.js 3D 剖面漫游、材料工程量清单及标准比例 PDF/DXF/OBJ/3D打印 STL 导出。 | https://www.truedraftcad.com |
 |  |  |  |
 |  |  |  |
 |  |  |  |
