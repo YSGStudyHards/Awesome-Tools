@@ -155,6 +155,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
 | Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
 | Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
+| Autotouch AI | Autotouch AI 是面向 B2B 销售团队的 AI 优先销售触达平台：AI 智能体负责调研目标客户公司、查找并验证工作邮箱与手机号、构建 Research Table 并起草邮件/LinkedIn/电话多渠道外呼序列（每条消息均经人工审批后发出）；同时提供官方托管远程 MCP 服务器（支持 Claude、ChatGPT、Cursor、VS Code）与开源 CLI/SDK。 | [官网](https://www.autotouch.ai) / [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
