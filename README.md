@@ -748,6 +748,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| CleanTimer | 免费免注册的纯浏览器番茄钟、60 格圆环与可视化缩圈计时器，提供全屏课堂模式、网页端 Web Audio 合成棕噪音与本地任务列表，零广告打开即用（可选 Pro 支持云端同步）。 | https://cleantimer.app/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
