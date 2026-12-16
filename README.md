@@ -104,6 +104,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
 |  |  |  |
+| ScanMaster | ScanMaster 是一款免费的在线 PDF 与图片工具箱，内置 238 个工具：合并、拆分、压缩、格式转换、旋转、水印、OCR 等。所有处理都在浏览器本地完成，文件不会上传到服务器，无需注册，也没有水印。 | https://scanmaster.site |
 |  |  |  |
 |  |  |  |
 |  |  |  |
