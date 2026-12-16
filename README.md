@@ -104,7 +104,6 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
 |  |  |  |
-| ScanMaster | ScanMaster 是一款免费的在线 PDF 与图片工具箱，内置 238 个工具：合并、拆分、压缩、格式转换、旋转、水印、OCR 等。所有处理都在浏览器本地完成，文件不会上传到服务器，无需注册，也没有水印。 | https://scanmaster.site |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -660,6 +659,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+| ScanMaster | ScanMaster 是一款免费的在线 PDF 与图片工具箱，内置 238 个工具：合并、拆分、压缩、格式转换、旋转、水印、OCR 等。所有处理都在浏览器本地完成，文件不会上传到服务器，无需注册，也没有水印。 | https://scanmaster.site |
 |  |  |  |
 |  |  |  |
 |  |  |  |
