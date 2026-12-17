@@ -661,6 +661,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+| LocalPDF Studio | 100% 浏览器本地运行的隐私安全 PDF 处理工具（合并、拆分、加注、页码重排），纯前端内存处理，零文件上传服务器，无需注册即可使用。 | https://tryouraitools.com/tools/local-pdf-studio/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -967,6 +968,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Nutilz HEIC to PNG | 免费在线 HEIC 转 PNG 工具，一键将 iPhone 拍摄的 HEIC/HEIF 照片转换为通用的 PNG 格式，无需安装软件、无需注册，浏览器直接处理。 | https://nutilz.com/heic-to-png |
 | Pixpresso | Pixpresso 是一款 macOS 原生的轻量级图片查看与编辑工具，专为那些不值得打开 Photoshop 的日常小活而生：裁剪截图、摆正照片、给同事标注、发送前调整尺寸。打开任意一张图片，侧边栏会自动列出同文件夹内的全部图片缩略图，支持裁剪（可指定 1:1、3:2、4:3、16:9 等比例或精确输入坐标）、缩放、旋转翻转、标注（矩形/椭圆/直线/箭头/自由绘制/文字，带图层与撤销重做）、9 种滤镜预设与亮度对比度饱和度模糊调节、图片文字提取复制，并可导出为 JPG/PNG/WebP。支持 PNG、JPG、WebP、GIF、BMP、TIFF，免费使用。 | https://getapps.cafe/app/pixpresso |
 | TinyImage | TinyImage 是一款免费的本地图片压缩工具（支持 Windows、macOS），可在几乎不损失可见画质的前提下压缩 PNG、JPEG 和 WebP。整个窗口即拖放区，拖入单张图片或整个文件夹便立即开始批量压缩，支持“更小/均衡/最佳”三档压缩强度。不修改原图，压缩结果以自定义后缀另存为副本；保持原始尺寸与格式不变，保留色彩配置文件，并自动清除 EXIF/XMP 等隐私信息；若重新编码后反而变大会自动保留原文件。全部处理在本地完成，无需上传、无需注册。 | https://getapps.cafe/app/tinyimage |
+| PrintRatioKit | 零上传纯浏览器打印比例批量裁切与 300 DPI 导出工具，一键生成多比例墙画与印刷画布成品，所有图像处理均在本地内存完成，保护原图隐私。 | https://tryouraitools.com/tools/printratiokit/ |
+| PhotoCloak | 免费纯浏览器本地图像 EXIF、GPS 定位与相机隐私元数据清除工具，零服务器上传，快速净化需外发共享的图片文件。 | https://tryouraitools.com/tools/photocloak/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
