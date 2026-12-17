@@ -142,6 +142,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | CoverNice | CoverNice 是一款面向亚马逊 KDP 的封面设计工具：描述书籍内容后给出五个可编辑的封面方向，按开本、页数和纸张自动计算书脊宽度，导出 300 dpi 全包平装封面 PDF（含出血与安全区）与 1600×2560 电子书封面；不做内页与 EPUB，只负责封面。另有免注册的 KDP 书脊宽度计算器。 | [官网](https://covernice.com) |
 | ImagineYourBook | ImagineYourBook 是一款面向长篇小说与系列创作的网页端 AI 图书工作室：可按章节规划并起草完整手稿、以作者文风改写已有草稿、用故事圣经保持系列连贯，并支持封面与标题生成，以及 EPUB、Word、Markdown 导出。提供 7 天试用（需绑定卡片），之后为付费计划。 | [官网](https://www.imagineyourbook.com/) |
 | Tera Studio | Tera Studio 是一款网页端 AI 歌声工具：对着手机唱约 1 分钟，大约 20 分钟就能学会你的歌声，之后上传任意一首歌，就能听到用你的声音唱出的完整版本，支持任何语言。2 首完整歌曲免费，无需绑卡。 | [官网](https://terastudio.co/zh-hans/) |
+| Marly Studio | Marly Studio 是一款浏览器端 AI 直播切片工具：粘贴 Twitch、Kick、TikTok 录像链接或上传 MP4/MKV/MOV 文件，AI 自动挑选精彩片段并剪成带字幕的 9:16 竖屏短视频，最高 60fps。每周免费 4 小时、无需注册，免费导出带小水印，付费方案可去水印。 | [官网](https://marly.studio/) |
 | Mint Modeler | Mint Modeler 是一款网页端 AI 3D 模型生成与免费 3D 素材平台：支持通过文本或参考图生成带贴图的 GLB 3D 模型，并提供 8,500+ 可免费商用（CC0 协议）下载的 3D 模型库、免费浏览器端多边形减面工具，以及可供 Claude Code / Cursor / Codex 直接调用的远程 3D MCP 服务器（`https://mcp.mint.gg/mcp`）。免费浏览与下载 CC0 模型无需信用卡。 | [官网](https://mint.gg/free-ai-3d-model-generator) / [免费3D模型库](https://mint.gg/free-3d-models) / [GitHub](https://github.com/mintdotgg/mint-agent-skills) |
 | 证伪AI DisconfirmAI | 证伪AI 是一款网页端的投资研究与阅读工具，思路是在对一个观点有把握之前，先找找可能推翻它的反面证据。每天会从公开信源整理阅读内容，研究页可以看财报和数据，可以设定条件让雷达在出现变化时提示，也可以把自己的投资框架记下来，另外有 AI 100 榜单和行业图谱。公开阅读免费，部分研究功能需要注册免费账号，国内网络可以直接访问。 | [官网](https://disconfirmai.com/zh) |
 | PicYep | PicYep 是一款浏览器端 AI 写真工具：输入文字或上传参考照片，生成逼真头像、全家福、宠物写真和产品图，支持改背景、去物体、扩图和图生视频，免费试用。 | https://picyep.com/zh |
