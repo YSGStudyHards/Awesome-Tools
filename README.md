@@ -890,7 +890,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | james | james 是一个 HTTP 代理和监控工具，使开发者能够查看和拦截浏览器发出的请求。它是流行开发者工具 Charles 的一个开源替代品。 | https://github.com/james-proxy/james |
 | mitmproxy | mitmproxy 是一套工具，提供交互式、支持 SSL/TLS 的拦截代理，用于 HTTP/1、HTTP/2 和 WebSocket。 | https://www.mitmproxy.org/ |
 | Proxie | Proxie 是一款用于 macOS 的 HTTP 调试代理工具。 | https://proxie.app/ |
-|  |  |  |
+| CleanIP.cc | CleanIP.cc 是一个免费、只读的开发者网络路径检查工具：对比浏览器与终端出口、IP 类型、ASN、WebRTC 暴露以及时区与语言环境是否一致，帮助定位本地代理继承或分流差异。 | https://cleanip.cc/ |
 |  |  |  |
 |  |  |  |
 
