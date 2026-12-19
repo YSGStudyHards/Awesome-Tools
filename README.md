@@ -744,6 +744,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MyDailyToolbox | Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device. | https://mydailytoolbox.blogspot.com/ |
 | AI Tool One | 免费的浏览器端在线工具箱，70+ 款工具：PDF 合并、拆分、压缩、签名与格式转换，图片压缩与格式转换，聊天提示词生成 Excel 表格，JSON/YAML/XML 格式化校验，全部在浏览器本地运行，文件不上传服务器，无需注册；支持 21 种语言（含韩语、日语、西班牙语、葡萄牙语等）。AI Tool One is a free browser toolbox with 70+ tools for PDF, image and document work that run locally in the browser, with no sign-up, available in 21 languages. | https://aitoolone.com |
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
+| TableSnap | Local-first Firefox & Microsoft Edge extension to export any webpage HTML table to clean Excel (.xlsx) or CSV in one click. 一个本地优先的 Firefox 与 Microsoft Edge 浏览器扩展，支持一键将网页 HTML 表格导出为整洁的 Excel (.xlsx) 或 CSV 文件。 | [Homepage](https://swarajt2.github.io/tablesnap/) / [GitHub](https://github.com/swarajt2/tablesnap) / [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/afjfbdhdcgolnfhimcklifaihhidoofo) / [Firefox Add-on](https://addons.mozilla.org/addon/tablesnap-local-exporter/) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
