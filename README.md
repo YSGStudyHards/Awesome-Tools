@@ -108,6 +108,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| codex go | 开源（Apache-2.0）安卓本机 Codex CLI 与端侧 Skydive 级后台虚拟屏自动化应用：免 Root、免电脑、免云手机，支持 Android 10–17（ARM64），内置 Shizuku 一键秒启与自愈无线调试双引擎，支持 OpenAI / Anthropic / Gemini / DeepSeek / 本地模型热切换。 | [GitHub](https://github.com/chongyangzhang92-hub/codex-go) / [官网演示](https://solnext.app/demo.html) |
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
