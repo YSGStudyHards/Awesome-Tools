@@ -658,6 +658,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | cv.cm | cv.cm 是开源（MIT）的浏览器 PDF 工具：合并、拆分、压缩、PDF 与 JPG 互转。文件在当前标签页处理，不上传服务器，无需注册。 | https://cv.cm/en/merge-pdf/ |
 | PDFCore | Free Windows desktop PDF toolkit: PDF to Word, OCR, merge, split, compress and protect (offline, no account). 免费 Windows 桌面 PDF 工具：转 Word、OCR、合并拆分压缩加密，离线无需账号。 | https://pdfcore.com/ |
 | Nyxiontech PDF Tools | Nyxiontech PDF Tools 是一款免费开源（AGPL-3.0）的浏览器端 PDF 与图片工具集，提供合并、拆分、压缩、签名、OCR、去除敏感信息（涂黑）以及 PDF 与 Word、JPG、PNG 互转等 25 种工具。所有处理通过 WebAssembly 在浏览器本地完成，文件不会上传到任何服务器，无需注册；另提供 Windows 桌面版。源码：https://github.com/jurecki007/nyxiontech-tools | https://tools.nyxiontech.com |
+| 對號再印 | 在浏览器本地检查双联票 PDF。按裁后叠放顺序核对正联与票根，标出错配、重号和缺号。繁体中文界面，免注册，免费版每份最多 24 格，限可选取的横排文字。 | https://a88132100.github.io/RowReceipt/ticket-proof/ |
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
