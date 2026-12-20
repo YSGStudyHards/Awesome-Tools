@@ -457,6 +457,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
 | Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
+| waba-raw-hmac | 零依赖 Node.js（ESM/CJS）库与 GitHub Action，用于基于原始字节缓冲区的常量时间 Meta WhatsApp X-Hub-Signature-256 Webhook 签名校验，附纯前端 WebCrypto 测试页。 | https://github.com/kinverylong-ai/waba-raw-hmac |
 |  |  |  |
 |  |  |  |
 |  |  |  |
