@@ -634,7 +634,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Harmonoid | 一款播放和管理音乐库的软件，界面美观且富有活力。具备功能播放列表、视觉效果、同步歌词、音高转换、音量提升等等。 | https://github.com/harmonoid/harmonoid |
 | MusicFree | 一个插件化、定制化、无广告的免费音乐播放器，目前只支持 Android 和 Harmony OS。 | https://github.com/maotoumao/MusicFree |
 | TTKMusicPlayer | 音乐播放器模仿酷狗，基于Qt和Qmmp库开发，支持Windows和Linux平台。 | https://github.com/Greedysky/TTKMusicPlayer/tree/master |
-|  |  |  |
+| Jamlo（ジャムロ） | 一款完全本地离线的音乐练琴与扒谱工作台，打开网页免登录即可实现 0.25x-2.0x 变速不变调、±12 半音与 ±50 音分微调、端侧离线 AI 四轨分轨（人声/吉他键盘/贝斯/鼓）以及 A-B 循环加速练习，音频零上传，提供 Web / macOS / Windows / Android 端。 | https://jamlo.app/zh/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
