@@ -144,6 +144,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Tera Studio | Tera Studio 是一款网页端 AI 歌声工具：对着手机唱约 1 分钟，大约 20 分钟就能学会你的歌声，之后上传任意一首歌，就能听到用你的声音唱出的完整版本，支持任何语言。2 首完整歌曲免费，无需绑卡。 | [官网](https://terastudio.co/zh-hans/) |
 | Marly Studio | Marly Studio 是一款浏览器端 AI 直播切片工具：粘贴 Twitch、Kick、TikTok 录像链接或上传 MP4/MKV/MOV 文件，AI 自动挑选精彩片段并剪成带字幕的 9:16 竖屏短视频，最高 60fps。每周免费 4 小时、无需注册，免费导出带小水印，付费方案可去水印。 | [官网](https://marly.studio/) |
 | Mint Modeler | Mint Modeler 是一款网页端 AI 3D 模型生成与免费 3D 素材平台：支持通过文本或参考图生成带贴图的 GLB 3D 模型，并提供 8,500+ 可免费商用（CC0 协议）下载的 3D 模型库、免费浏览器端多边形减面工具，以及可供 Claude Code / Cursor / Codex 直接调用的远程 3D MCP 服务器（`https://mcp.mint.gg/mcp`）。免费浏览与下载 CC0 模型无需信用卡。 | [官网](https://mint.gg/free-ai-3d-model-generator) / [免费3D模型库](https://mint.gg/free-3d-models) / [GitHub](https://github.com/mintdotgg/mint-agent-skills) |
+| Seele AI | 用文字或参考图生成 3D 游戏角色和道具，可设置目标面数、编辑材质，并导出 GLB、OBJ 等格式。 | [官网](https://www.seeles.ai/3d-generator) |
 | 证伪AI DisconfirmAI | 证伪AI 是一款网页端的投资研究与阅读工具，思路是在对一个观点有把握之前，先找找可能推翻它的反面证据。每天会从公开信源整理阅读内容，研究页可以看财报和数据，可以设定条件让雷达在出现变化时提示，也可以把自己的投资框架记下来，另外有 AI 100 榜单和行业图谱。公开阅读免费，部分研究功能需要注册免费账号，国内网络可以直接访问。 | [官网](https://disconfirmai.com/zh) |
 | PicYep | PicYep 是一款浏览器端 AI 写真工具：输入文字或上传参考照片，生成逼真头像、全家福、宠物写真和产品图，支持改背景、去物体、扩图和图生视频，免费试用。 | https://picyep.com/zh |
 | EmoteLoop | EmoteLoop 是一款面向 Twitch 主播的 AI 动态表情（emote）生成器：写一句话描述画面、或上传一张自拍生成本人卡通形象，约 20 秒得到一个 512px、透明背景、可无限循环的 GIF，符合 Twitch 动态 emote 单文件上传的规格；还能导出任意一帧的透明静态 PNG，打包 Twitch 112/56/28px 与 Discord/Slack 128px 尺寸，并按真实聊天尺寸在深色/浅色/棋盘格背景上预览。生成失败自动退回 credits，新账号赠送一次文字生成额度。 | https://emoteloop.com/ |
