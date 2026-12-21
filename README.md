@@ -70,6 +70,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 - [🌝Chrome实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#chrome%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
 - [⭐Visual Studio实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#visual-studio%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
 - [🌟Visual Studio Code实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#visual-studio-code%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
+- [SynDesk](https://syndesk.app/) - 跨平台局域网软件 KVM，支持 Windows、macOS 与 Linux 之间共享一套键盘、鼠标、剪贴板以及麦克风与系统音频。
 
 ## 💥AI辅助编程工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
