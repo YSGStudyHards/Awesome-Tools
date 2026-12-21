@@ -479,6 +479,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | HexHub | HexHub 是一款专为程序员和运维人员设计的一站式开发运维工具，它将数据库管理（Redis、MySQL、ClickHouse、MariaDB、PostgreSQL、SQLite）、SSH、SFTP、Docker 面板管理功能等核心功能无缝集成于统一、高效的桌面 GUI 平台（支持多平台 Windows、Mac、Linux）。它旨在提供一个高效、便捷的开发和运维环境，帮助用户更轻松地管理和操作各种开发和运维任务。 | https://www.hexhub.cn/#download |
 | WindTerm | 一款专业的跨平台 SSH/Sftp/Shell/Telnet/Tmux/串口终端。 | https://github.com/kingToolbox/WindTerm |
 | Nexus Shell | Nexus Shell 是一款面向 Apple Silicon 的原生 macOS SSH 客户端，集成多标签终端、双栏 SFTP、SSH 密钥管理、服务器监控与 Docker 管理，并提供可选的本地 AI Agent 桥接能力。 | https://nexusshell.app/ |
+| MyXterm | MyXterm 是一款免费开源（Apache-2.0）的跨平台 SSH 客户端与连接管理器，支持 macOS、Windows、Linux，集成 SSH/SFTP、RDP、VNC 标签页、串口、隧道，可导入 MobaXterm/PuTTY 会话，无需账号、无遥测。 | https://github.com/adramelech/MyXterm |
 |  |  |  |
 |  |  |  |
 |  |  |  |
