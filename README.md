@@ -157,7 +157,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
 | Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
-|  |  |  |
+| Make AI Song | Make AI Song 是一款网页端 AI 歌曲生成工具：输入自己的歌词或一段故事，即可生成带人声的原创歌曲，可选择曲风、情绪、人声和乐器等。提供有限的免费创作额度（每次最长 60 秒），单曲 MP3 可一次性购买下载，无需订阅。Make AI Song is a web-based AI song generator that turns your own lyrics or a story into an original song with vocals, with options for genre, mood, voice and instrumentation. It offers a limited free creation allowance (up to 60 seconds per generation). | [官网](https://makeaisong.ai) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
