@@ -188,6 +188,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 
 ## 🌌AI短剧生成工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
+- [MakeAIVideo](https://makeaivideo.ai) - 在线AI视频生成工具，支持将脚本、提示词和图片快速生成短视频与营销视频。
 | :-------------------------------------------: | :----------------------------------------------------------: | :-------------------------------: |
 | MoneyPrinterTurbo | MoneyPrinterTurbo 是一个开源并且只需提供一个视频 主题 或 关键词 ，就可以全自动生成视频文案、视频素材、视频字幕、视频背景音乐，然后合成一个高清的短视频。 | https://github.com/harry0703/MoneyPrinterTurbo |
 | CreateFaceless | CreateFaceless 是一款 AI 不出镜 YouTube Shorts 一键生成工具，可自动完成脚本、画面、配音、字幕、封面、YouTube 元数据和 MP4 成片，无需剪辑经验。 | https://createfaceless.com/en |
