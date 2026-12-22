@@ -159,6 +159,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
 | NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
+| Cue by Sophon | 支持 macOS（公证签名）与 Windows（EV 签名）的桌面端 AI 语音听写与无机器人会议纪要工具，集成端侧 Gemma 4 文本润色（入选 Google DeepMind Gemmaverse 案例），支持在 IDE、终端及受支持桌面软件中按住说话输入，提供免费档。 | [官网](https://heycue.io/) / [安全校验](https://heycue.io/security) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -664,6 +665,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+| Cue Office | 轻量级本地桌面办公与 PDF 工具套件（macOS / Windows），原生支持 Word（.docx）、Excel（.xlsx）、PPT（.pptx）及 PDF 浏览与可选 Cue AI 侧栏。免费下载及查看受支持文档；编辑、导出、AI 与高级 PDF 功能按官方条款属 Premium 档位。 | [官网](https://cueoffice.ai/) / [条款](https://cueoffice.ai/terms) |
+| PDF AI: Podcast, Notes & Visual Digest | 移动端（iOS / Android）PDF 阅读与知识整理工具，支持将长篇 PDF 文档自动转化为音频播客、结构化学习笔记与可视化思维导图，支持 27 种语言。 | [官网](https://sophoninc.com/pdf-ai) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
