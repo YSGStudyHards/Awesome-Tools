@@ -521,6 +521,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Worktile | Worktile是新一代简单好用的团队协同工具，解决中小团队的效率、沟通、共享和记录问题，让你的团队随时随地一起工作。 | https://worktile.com/ |
 | 禅道 | 禅道是第一款国产的开源、功能丰富、界面美观项目管理软件。它集产品管理、项目管理、质量管理、文档管理、 组织管理和事务管理于一体，是一款专业的研发项目管理软件，完整地覆盖了项目管理的核心流程。 | https://gitee.com/wwccss/zentaopms |
 | DooTask | DooTask 是一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时IM，文件管理等工具，同时消息功能使用非对称加密技术让你的沟通更安全。 | https://gitee.com/aipaw/dootask |
+| Dutify Cloud | Dutify Cloud 是一款在线项目管理工具：同一批任务可切换列表、看板、表格、日历、甘特图、仪表盘、表单和白板等视图，支持原生 Sprint、自定义字段和自动化（“当这个变化时，做那个”）。Claude、ChatGPT、Cursor 等 AI 智能体可通过 MCP 服务器和限定权限的 API Key 处理同一批任务。每个套餐都包含 Codexum 知识库和 Roadmarq 需求反馈看板；免费版最多 5 名成员。 | https://dutify.cloud/?utm_source=github&utm_medium=referral&utm_campaign=awesome-tools-ysg |
 |  |  |  |
 |  |  |  |
 |  |  |  |
