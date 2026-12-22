@@ -459,7 +459,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
 | Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
-|  |  |  |
+| Chat Stream Lab（流式回复离线实验） | 免费的中英双语 HTML 调试练习。下载后用浏览器打开，逐条查看模拟 SSE 事件，对比普通回复的 `message.content` 与流式回复的 `delta.content`，排查 HTTP 200 却没有文字的问题。无需注册、密钥或联网。 | https://github.com/AIWAMO/wamo-api-quickstart/releases/tag/stream-lab-v1.0.0 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
