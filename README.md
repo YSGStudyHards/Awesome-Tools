@@ -774,7 +774,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
 | StepCast | StepCast 是一款开源免费（MIT 协议）的原生 macOS 菜单栏（Swift/AppKit，同时提供 Windows 客户端及 Chrome/Edge/Firefox 扩展）交互式操作教程与 Bug 复现步骤录制工具。点击操作 15 秒即可自动生成带 1.85× 光学局部放大、点击高亮环、拖拽隐私打码（PII Redaction）和气泡标注的步骤指南，支持本地离线导出单文件 HTML 播放器、Markdown、长图 PNG、PDF 及离线 GIF89a；基础版永久免费，无需账号，提供可选 Pro 白标订阅/买断版。 | https://stepcast.meloza.app |
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
-|  |  |  |
+| shepetal | shepetal 是一款 Mac 听写应用：按住一个键说话，文字就会输入到光标所在位置，适用于任意应用；还能做会议记录。语音识别在 Mac 本地运行，完成设置后可离线使用，支持 100 种语言。需要搭载 Apple 芯片的 Mac 和 macOS 14.4 或更高版本。闭源，无需绑卡即可免费试用 30 天，之后 €24 一次买断或 €2/月。 | https://shepetal.app/?ref=awesome-tools |
 |  |  |  |
 |  |  |  |
 |  |  |  |
