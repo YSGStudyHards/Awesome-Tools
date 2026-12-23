@@ -144,6 +144,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Tera Studio | Tera Studio 是一款网页端 AI 歌声工具：对着手机唱约 1 分钟，大约 20 分钟就能学会你的歌声，之后上传任意一首歌，就能听到用你的声音唱出的完整版本，支持任何语言。2 首完整歌曲免费，无需绑卡。 | [官网](https://terastudio.co/zh-hans/) |
 | Marly Studio | Marly Studio 是一款浏览器端 AI 直播切片工具：粘贴 Twitch、Kick、TikTok 录像链接或上传 MP4/MKV/MOV 文件，AI 自动挑选精彩片段并剪成带字幕的 9:16 竖屏短视频，最高 60fps。每周免费 4 小时、无需注册，免费导出带小水印，付费方案可去水印。 | [官网](https://marly.studio/) |
 | Mint Modeler | Mint Modeler 是一款网页端 AI 3D 模型生成与免费 3D 素材平台：支持通过文本或参考图生成带贴图的 GLB 3D 模型，并提供 8,500+ 可免费商用（CC0 协议）下载的 3D 模型库、免费浏览器端多边形减面工具，以及可供 Claude Code / Cursor / Codex 直接调用的远程 3D MCP 服务器（`https://mcp.mint.gg/mcp`）。免费浏览与下载 CC0 模型无需信用卡。 | [官网](https://mint.gg/free-ai-3d-model-generator) / [免费3D模型库](https://mint.gg/free-3d-models) / [GitHub](https://github.com/mintdotgg/mint-agent-skills) |
+| Seele AI | 用文字或参考图生成 3D 游戏角色和道具，可设置目标面数、编辑材质，并导出 GLB、OBJ 等格式。 | [官网](https://www.seeles.ai/3d-generator) |
 | 证伪AI DisconfirmAI | 证伪AI 是一款网页端的投资研究与阅读工具，思路是在对一个观点有把握之前，先找找可能推翻它的反面证据。每天会从公开信源整理阅读内容，研究页可以看财报和数据，可以设定条件让雷达在出现变化时提示，也可以把自己的投资框架记下来，另外有 AI 100 榜单和行业图谱。公开阅读免费，部分研究功能需要注册免费账号，国内网络可以直接访问。 | [官网](https://disconfirmai.com/zh) |
 | PicYep | PicYep 是一款浏览器端 AI 写真工具：输入文字或上传参考照片，生成逼真头像、全家福、宠物写真和产品图，支持改背景、去物体、扩图和图生视频，免费试用。 | https://picyep.com/zh |
 | EmoteLoop | EmoteLoop 是一款面向 Twitch 主播的 AI 动态表情（emote）生成器：写一句话描述画面、或上传一张自拍生成本人卡通形象，约 20 秒得到一个 512px、透明背景、可无限循环的 GIF，符合 Twitch 动态 emote 单文件上传的规格；还能导出任意一帧的透明静态 PNG，打包 Twitch 112/56/28px 与 Discord/Slack 128px 尺寸，并按真实聊天尺寸在深色/浅色/棋盘格背景上预览。生成失败自动退回 credits，新账号赠送一次文字生成额度。 | https://emoteloop.com/ |
@@ -157,6 +158,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Sekans | Sekans 是一款免费的 Windows 视频编辑器，专为直播回放、播客、网课和游戏实况等长录像设计：自动剪掉静音、过长停顿和“嗯、那个”等口头禅，并把每一刀连同原因列成清单，配有“试听”和“还原”按钮可随时检查或撤销；还能生成可编辑字幕、推荐章节和标题，并保留常规多轨时间线。免费版导出无水印、无需注册，支持 Windows 10/11。 | [官网](https://sekansmedia.com/en/) |
 | Taskade | Taskade 是一款 AI 工作空间，提供多种项目视图（列表、看板、日历、表格、思维导图）、自定义 AI Agent 和自动化（100+ 集成）。Taskade Genesis 可用一条提示词生成在线托管的应用。Business 及以上套餐可接入自己的 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）、Alibaba Qwen（通义千问）等服务商的 API Key。 | [官网](https://www.taskade.com) / [BYOK 指南](https://www.taskade.com/learn/account/byok) |
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
+| NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -619,6 +621,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | QuickRecorder | QuickRecorder 是一款基于 ScreenCapture Kit 的轻量化、多功能、高性能的 macOS 屏幕录制工具。 | https://github.com/lihaoyun6/QuickRecorder |
 | CurlShot | 在线网页截图工具：粘贴网址即可下载整页截图（PNG/JPEG/WebP）或 PDF，支持手机/平板视图、深色模式、屏蔽广告和 Cookie 弹窗，无需安装、无需注册。同时提供截图 API（免费套餐每月 100 张）和 MCP Server。Free online full-page website screenshot tool and screenshot API. | https://curlshot.com/ |
 | AntShot | 网页整页截图扩展（Chrome / Edge）：一键截整页，网页里自己滚动的表格、列表、看板也能整块截下来，可标注，存成 PNG、JPG 或 PDF；截图只在本机处理、不上传，免账号，免费版无水印；Pro 年付 $19、终身 $39。 | https://antshot.com/zh/ |
+| CineShot Studio | MIT 开源核心的 Windows 与浏览器端 Screen Studio 替代方案：支持阻尼弹簧平滑自动缩放、拖入任意 OBS/系统录屏 MP4 一键本地「智能变焦」、320 档时间轴音频波形、48kHz AAC 音画同步及浏览器原生 WebCodecs H.264 MP4 / GIF 零上传导出（中英双语免登录免费 720p，专业买断版 $19 含 4K 无水印与独立 Windows EXE）。 | [在线工作台](https://jungal.live/studio/?lang=zh) / [GitHub](https://github.com/ylty1516/cineshot-studio) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -675,6 +678,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | :-------------------------------------------: | :----------------------------------------------------------: | :-------------------------------: |
 | STranslate | 一款由WPF开源的、免费的（MIT License）、即开即用、即用即走的翻译、OCR工具。 | https://github.com/ZGGSONG/STranslate |
 | Umi-OCR | 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 | https://github.com/hiroi-sora/Umi-OCR |
+| ReadHandwriting | 面向 10–100 页手写稿、连笔信件与扫描 PDF 的批量手写识别转 Word（.docx）网页工具：本地分页与去重，难辨字标注 `[unclear]` 便于原图复核，边缘图片 24 小时删除（免登录每日 1 页免费预览，100 页 $9.90 买断免订阅）。 | https://readhandwriting.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -744,8 +748,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | MyDailyToolbox | Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device. | https://mydailytoolbox.blogspot.com/ |
 | AI Tool One | 免费的浏览器端在线工具箱，70+ 款工具：PDF 合并、拆分、压缩、签名与格式转换，图片压缩与格式转换，聊天提示词生成 Excel 表格，JSON/YAML/XML 格式化校验，全部在浏览器本地运行，文件不上传服务器，无需注册；支持 21 种语言（含韩语、日语、西班牙语、葡萄牙语等）。AI Tool One is a free browser toolbox with 70+ tools for PDF, image and document work that run locally in the browser, with no sign-up, available in 21 languages. | https://aitoolone.com |
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
+| Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Kunavo API 错误诊断器 | 免费、免注册的 AI API 错误检查工具，在浏览器本地分析 JSON、SDK 错误文本、curl 响应或 SSE 事件，区分认证、额度、限流与流错误；不调用模型，不上传所粘贴的错误内容，无法判断的情况保持未确定。 | https://kunavo.com/zh/tools/api-error-diagnoser |
-|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
