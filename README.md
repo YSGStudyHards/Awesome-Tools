@@ -152,6 +152,9 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| AI Origin Check | 免费纯浏览器端 C2PA Content Credentials、EXIF/IPTC/XMP 图片元数据与隐藏 Unicode 字符检测工具，无需登录，所有检查均在本地浏览器完成，文件不会上传至服务器，并附 SynthID 与数字溯源说明文档。 | [官网](https://www.aiorigincheck.com/) / [C2PA检测](https://www.aiorigincheck.com/c2pa-checker) |
+| Stlify AI | 浏览器端单图转可 3D 打印 STL/OBJ/GLB 模型平台（无需订阅，按次付费），同时提供免登录在线 3D STL 预览器、免费可打印 STL 模型库以及支持 Claude/ChatGPT 的远程 3D 打印 MCP 服务器。 | [官网](https://stlify.ai/) / [在线STL预览](https://stlify.ai/stl-viewer) / [GitHub](https://github.com/stlify/free-stl-models) |
+| FanCam AI | 单张照片生成 10 秒体育场观众席镜头（Fan Cam）AI 短视频工具，支持足球、篮球、美式橄榄球、棒球与宠物场景，覆盖 Web、iOS 与 Android，按积分包付费、无需订阅。 | [官网](https://fancamai.app/) |
 | AIHuntList | AIHuntList 是一个免费的 AI 产品发现平台：按分类、标签和用途浏览 AI 工具，编辑会逐条核对每个条目的准确性、分类契合度与定价，并标注核实日期。 | https://aihuntlist.com/ |
 | DepthMapAI | DepthMapAI 是一款浏览器端的 AI 深度图生成器：上传一张照片，用中文或英文指令（例如「把背景压到零平面」「加强浮雕起伏」）调整深度，实时看 2.5D 浮雕预览并用 Near/Far 裁切与 gamma 校准，最后导出 16 位无损灰度 PNG 与 3D 法线图，可直接导入 LightBurn、Vectric Aspire、Carveco 与 Blender 置换修改器，比常见 8 位深度估计少很多阶梯色带，也不用自己画蒙版；面向激光雕刻、CNC 浮雕与亚克力灯箱这类实体成品。免订阅，注册送 8 个免费积分，之后 $9.90 起一次性积分包，积分不过期、失败自动退。不做 3D 建模、不导出 STL，也不吃视频输入。 | [官网](https://depthmapai.com) |
 | LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
