@@ -1012,6 +1012,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | OpenTabs | OpenTabs 是一款免费开源（AGPL-3.0-or-later 协议）的新标签页扩展：把所有窗口里已打开的标签页按网站分组显示，可一键关闭某个网站的全部标签页（含折叠在「+N more」里的）、一键关闭重复标签页、用「Merge windows」把所有标签页合并到当前窗口，并按设定的时间自动关闭闲置的新标签页；标签页上方可选加资讯主题（RSS、Hacker News、arXiv、Reddit）、行情、天气、待办和 ICS 日历。数据都在后台预先获取，新标签页本身约 19 KB。无需账号，扩展不带统计和遥测；Chrome、Edge、Firefox 官方商店均可安装。 | https://chromewebstore.google.com/detail/tab-manager-duplicates-me/affieafbbikffginlnlkpahaefkbpgle |
 | Open Stay Focused | 免费开源的 Chrome 网站限时与专注插件。支持网站分组共享每日额度、实时倒计时、强制专注、干扰隐藏和本地可视化统计；无需账户、无遥测，支持中文和英文。 | https://chromewebstore.google.com/detail/open-stay-focused/pmfcncldogcmehkdmoekagmlgcjcgpem |
 | PixLasso | 批量下载网页图片的 Chrome / Edge 扩展：扫描当前网页或多个标签页上的所有图片，尽量找到原图尺寸，打包成一个 ZIP 下载，可在本地转换为 JPG、PNG 或 WebP，不上传图片。免费版每批 30 个文件，Pro 一次性付费 $9.99。 | https://chromewebstore.google.com/detail/plmojdihjlobobaddaacoojdkikdkppb |
+| Stackboard | Stackboard 是一款免费开源（MIT 协议）的新标签页书签扩展：把书签整理成「空间」和「栈」，一页就能看全。数据就是 Chrome 原生书签，随 Google 账号同步，卸载后书签也还在。可一键把当前窗口的所有标签页存成一个栈，之后再作为标签页组重新打开；支持从 Chrome 书签栏和 Arc 浏览器导入（Arc 停止服务前可直接读取它的侧边栏文件）；内置搜索和多套配色主题。无需账号，扩展不带统计和遥测，Chrome、Edge、Brave 均可安装。另有可选的付费 Pro（自动归档闲置标签页、每日快照等），书签看板本身一直免费。 | [Chrome 商店](https://chromewebstore.google.com/detail/bgcedhchngcopaefchpkbhioagknnpma) / [GitHub](https://github.com/swole/stackboard) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
