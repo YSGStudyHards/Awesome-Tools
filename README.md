@@ -751,6 +751,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
+| RunLumi Web Apps | 免费的浏览器端纯本地在线工具箱（500+ 款工具，涵盖 11 大分类）：PDF 合并/拆分/加页码/页面提取与尺寸调整、图片压缩与格式转换、音视频与字幕时间轴调整、JSON 转 CSV、Markdown 转干净 HTML、CSS 阴影生成、计时器与常用换算等；全部在浏览器本地运行，文件不上传服务器，无需注册登录，支持简体中文、繁体中文与英文等多语言界面。Free browser-based web toolbox (500+ tools across 11 categories) for PDF, image, audio/subtitle, developer/data, CSS, and everyday utilities — runs locally in your browser with no sign-up and no file uploads. | https://runlumi.app/webapps/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
