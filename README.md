@@ -671,6 +671,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| PaperAloud | PaperAloud 是一款离线优先的浏览器学术 PDF 朗读工具，基于本地 WebGPU/WASM 运行 Kokoro-82M 神经网络语音，自动重排双栏论文并智能跳过页眉、引用编号与参考文献，文件全程不上传服务器、无需注册（免费读 3 篇，买断无订阅）；另提供 MIT 开源学术文本清洗库。 | [在线使用](https://paperaloud.xiaomidi.fun/) / [GitHub](https://github.com/LiuZhiXiong/academic-pdf-citation-stripper) |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
