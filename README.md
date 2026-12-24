@@ -774,6 +774,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
 | StepCast | StepCast 是一款开源免费（MIT 协议）的原生 macOS 菜单栏（Swift/AppKit，同时提供 Windows 客户端及 Chrome/Edge/Firefox 扩展）交互式操作教程与 Bug 复现步骤录制工具。点击操作 15 秒即可自动生成带 1.85× 光学局部放大、点击高亮环、拖拽隐私打码（PII Redaction）和气泡标注的步骤指南，支持本地离线导出单文件 HTML 播放器、Markdown、长图 PNG、PDF 及离线 GIF89a；基础版永久免费，无需账号，提供可选 Pro 白标订阅/买断版。 | https://stepcast.meloza.app |
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
+| Snap Privacy Trio | Snap Privacy Trio 是面向 Apple Silicon（macOS 14+）的 3 款原生 Swift 6 + SwiftUI 离线隐私小工具合集（总 DMG 安装包仅 3.6 MB，支持直链下载与 Homebrew Cask），开启严格 App Sandbox 且不含任何网络权限（可通过 `codesign -d --entitlements -` 核验）：包含精准目标 KB/MB 压缩 PDF 的 SnapPDF（PDFKit）、本地 Apple Vision 自动识别打码 API Key/手机号/IP/JWT/人脸并剥离 EXIF/GPS 的 SnapBlur，以及基于 VideoToolbox 硬件精准压录屏至 Discord/GitHub PR/Email/Slack 体积上限的 SnapCut（零 FFmpeg 依赖）。闭源二进制免费使用（Cask 与打包脚本采用 MIT 协议），Ad-hoc 本地签名，无需账号、无遥测。 | https://github.com/Shah-Limon/macos-snap-privacy-trio |
 |  |  |  |
 |  |  |  |
 |  |  |  |
