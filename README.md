@@ -507,6 +507,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | QuickDesk | QuickDesk 是首款 AI 原生远程桌面软件，开源免费，内置 MCP (Model Context Protocol) Server，让任何 AI Agent 都能看到和操控远程电脑。它扩展了 AI 计算机使用的范围，从只能操作本机扩展到可以操作世界上任何一台远程设备。 | https://gitee.com/Barryda/QuickDesk |
 | 节点小宝 | 节点小宝是一款免费的内网穿透与异地组网工具，基于自研P2P技术实现设备直连，无需公网IP，不限速。支持NAS远程访问、远程桌面、SSH、Docker管理、文件共享等场景。 | https://iepose.com/jdxb/pc/ |
 | 兰桥远控（LanBridge） | 原生支持 Windows 10+（x64）与 macOS 14+（Apple 芯片）被控端的跨平台远程桌面与可控 AI 排障工具。在被控电脑安装桌面端并保持在线后，另一台电脑、平板或手机打开现代浏览器即可通过原生 WebRTC 免装直控（复杂网络自动切换中继，支持单文件最高 1 GiB 传输、远程传声、远端交互截图批注、Windows 重启后登录前连接，以及先只读检查、经用户明确点击批准才执行的小兰 AI 排障助手；浏览器仅作控制端，暂不支持 Linux 或 Intel 老款 Mac 被控）。提供长期免费版（无开屏弹窗广告、无疑似商用踢线，公网最高 1080p/30FPS、原生客户端局域网可选 4K/30FPS、1 条进程退出告警、540p 挂机省流与每月滚动 48 万/2.4 万免费 AI 额度）；可选 VIP 解锁公网最高 4K（30FPS）、局域网 1080p 可选 45/60FPS、零连接 2K 高清瞄一眼、不占并发的 2×2 四机监控墙、本地只读 OCR 邮件告警与 Windows 1080p 无显示器虚拟桌面。 | [国内官网](https://lanbridge.com.cn/) / [网页远控](https://lanbridge.com.cn/web-remote.html) / [国际版](https://lanbridge.cc/) |
+| GG远程 | GG远程是一款低延迟跨平台远程桌面与远程控制软件，支持 macOS（Apple 芯片）、Windows、Android 和 iOS/iPadOS。提供远程终端三栏工作区、远程文件在线编辑与文件传输，支持多屏会话与隐私黑屏，也提供 Linux 无头主机部署指南，适用于手机玩电脑游戏、远程办公和远程编程开发。 | https://www.ggremote.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
