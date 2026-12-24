@@ -1,0 +1,20 @@
+{
+  "name": "awesome-tools-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "preview": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "github-slugger": "2.0.0",
+    "markdown-it": "15.0.3",
+    "minisearch": "7.2.0",
+    "sanitize-html": "2.18.2"
+  }
+}
