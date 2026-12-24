@@ -460,7 +460,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
 | Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
-|  |  |  |
+| Batch Proof | 在本地按 custom_id 将 OpenAI Batch API 的 JSONL 结果和错误对应到原始请求。即使结果乱序，也能定位缺失或重复的回执，导出不含请求 ID 和正文的行号索引。支持浏览器和 Python 命令行。 | https://github.com/shizhen-yi/batch-proof |
 |  |  |  |
 |  |  |  |
 |  |  |  |
