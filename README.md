@@ -752,6 +752,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
+| Trusty Calculator | 免费在线计算器。例如，输入原图尺寸和目标宽度即可等比换算高度，也可以按普通输入、缓存读写和输出的单价分项估算大模型 API 费用。页面附计算公式和示例。 | https://trustycalculator.com/zh-cn |
 |  |  |  |
 |  |  |  |
 |  |  |  |
