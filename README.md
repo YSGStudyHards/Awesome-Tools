@@ -160,6 +160,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
 | NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
+| ProWebLook | ProWebLook 是面向开发者与 AI Agent 的实时数据验证与 MCP 工具平台：提供手机号验证、WhatsApp 注册与商业账号检测（支持单条与千条异步批量）、邮箱可达性校验、来电归属查询、Cloudflare 边缘 IP 地理定位（每月免费 20,000 次）、DNSBL 黑名单检测、社媒与 Google SERP 抓取及 AI 品牌可见度审计；内置远程 Streamable HTTP MCP Server（19 个工具，支持 Claude/Cursor/VS Code/ChatGPT），注册即赠各验证 API 50 次免费额度。 | [官网](https://proweblook.com) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
