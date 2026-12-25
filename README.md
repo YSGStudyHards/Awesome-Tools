@@ -751,8 +751,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
+| NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 | TradeProfit Studio | 免费的浏览器本地跨境电商与物流工具箱（支持中文/英文、无需注册、数据不上传服务器）：涵盖美国/欧盟/英国/澳洲进口到岸成本与关税测算、集装箱装箱与 NMFC 零担货运分级计算、电商平台毛利与盈亏平衡 ROAS 计算、商业发票与装箱单打印，以及配套 MIT 开源 2026 斑马热敏标签 ZPL II / GS1-128 / 亚马逊 FBA 条码规范数据集与校验脚本（GitHub: WooodHead/zpl-gs1-fba-thermal-label-specs-2026-dataset）。核心计算与预览免费，提供一次性买断 Pro 导出包。Free browser-local cross-border trade & logistics workbench (landed cost, tariffs, NMFC freight class, container loading, export docs, and MIT-licensed ZPL II / GS1-128 / Amazon FBA thermal label dataset). | https://tradeprofit.windseed.app/ |
-|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
