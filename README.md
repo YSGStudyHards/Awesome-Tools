@@ -895,6 +895,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | james | james 是一个 HTTP 代理和监控工具，使开发者能够查看和拦截浏览器发出的请求。它是流行开发者工具 Charles 的一个开源替代品。 | https://github.com/james-proxy/james |
 | mitmproxy | mitmproxy 是一套工具，提供交互式、支持 SSL/TLS 的拦截代理，用于 HTTP/1、HTTP/2 和 WebSocket。 | https://www.mitmproxy.org/ |
 | Proxie | Proxie 是一款用于 macOS 的 HTTP 调试代理工具。 | https://proxie.app/ |
+| Proxy Workbench | 免费 VPN 和免费代理二合一：自动寻找服务器，在你的设备上逐个检测，只留下现在能用的。 | https://github.com/DavidVoitenko/proxy-workbench |
 |  |  |  |
 |  |  |  |
 |  |  |  |
