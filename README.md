@@ -665,6 +665,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
+| SignLane | SignLane 是一款在浏览器本地运行的 PDF 工具，支持自动识别并填写 AcroForm 表单、自由文本/勾选/日期标注、手绘或打字签名，以及把涂黑区域以 150/200/300 DPI 栅格化的永久涂黑；还提供 PDF 合并、拆分和压缩。文件不上传服务器、无需注册，免费版不限次数（150/200 DPI 涂黑、1 个已存签名），另有 $9 一次买断的 Pro 版（批量队列、300 DPI 涂黑、无限保存签名）；界面支持英文、韩文、日文、西班牙文、德文。 | https://signlane.runlocaltools.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
