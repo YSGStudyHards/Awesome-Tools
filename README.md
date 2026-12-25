@@ -742,6 +742,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Apple Store 实时库存监控 | Real-time iPhone Duo stock checker for Apple Store pickup with 5-second distributed polling across retail flagships and free instant restock alerts (no card required). 面向 Apple Store 线下自提的实时库存查询与补货提醒在线工具，支持 5 秒级分布式轮询门店库存与免费到货通知。 | https://restockcheck.com/ |
 | DeedArc Bridging Finance Calculator | 免费的英国房产过桥融资计算器，可估算借款成本和资金缺口，无需注册。 Free UK property bridging finance calculator for estimating borrowing costs and funding gaps, with no signup. | https://deedarc.com/quote/ |
 | AutoCat Dev Tools | 26 款免费浏览器端开发者与日常工具：JSON 格式化/校验、正则测试、JWT 解码、Base64/URL 编解码、Cron 表达式解析、CSV⇄JSON、SQL 格式化、密码/二维码/时间戳/UUID、图片压缩、字数统计、Diff、Markdown 预览、UTM 构建器、颜色转换，以及日期/单位/百分比/贷款/时区/BMI/番茄钟/复利/小费共 9 个计算器。每个工具都是单个 HTML 文件，全部在你的标签页里运行：不上传文件、无需注册、无使用次数限制，断网也能用（不依赖字体和 CDN）。 | https://autocatsol.com/dev/ |
+| Kunavo API 错误诊断器 | 免费、免注册的 AI API 错误检查工具，在浏览器本地分析 JSON、SDK 错误文本、curl 响应或 SSE 事件，区分认证、额度、限流与流错误；不调用模型，不上传所粘贴的错误内容，无法判断的情况保持未确定。 | https://kunavo.com/zh/tools/api-error-diagnoser |
 | 字帖库 (Zitieku) | 免费免登录的在线中英文可打印字帖生成器：支持 24 种 A4 模板（汉字田字格/米字格、声调拼音、逐笔累积笔顺、姓名练字、古诗、0–9 数字书写、基础笔画与控笔、英文四线三格/三线格单词与字母笔顺），支持 300 dpi PDF 导出与扫码重印；同时提供开源 AI 练字助手 Skill 与免鉴权 Remote MCP 接口。 | https://www.zitieku.com/ |
 | RemoveDog Metadata Inspector | 免费、无需注册的纯浏览器本地图片元数据检查工具：支持在本地解析 JPEG、PNG、WebP 文件中的 EXIF、GPS、XMP、IPTC、PNG 生成参数块及 C2PA 容器标记（仅容器结构检查，不做密码学签名验证），文件不上传服务器；开源 MIT TypeScript 解析库见 GitHub，配套 CC BY 4.0 开放的 71 平台 AI/C2PA 政策追踪器。 | https://remove.dog/tools/metadata-inspector |
 | BuyerNova 免费邮箱与域名体检工具箱 | 免费的浏览器端邮箱送达率与域名诊断工具集（无需登录注册）：支持基于 DNS-over-HTTPS 的 MX/SPF/DKIM/DMARC/BIMI 实时健康体检、SPF/DMARC 记录生成器，以及 1 秒冷邮件垃圾风险与 AI 套话检测器，纯前端即时运行。Free no-login browser suite for DoH MX/SPF/DKIM/DMARC/BIMI diagnostics, SPF/DMARC generation, and instant cold email spam-risk & AI-slop checking. | https://buyernova.com/tools |
@@ -751,8 +752,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
-| Kunavo API 错误诊断器 | 免费、免注册的 AI API 错误检查工具，在浏览器本地分析 JSON、SDK 错误文本、curl 响应或 SSE 事件，区分认证、额度、限流与流错误；不调用模型，不上传所粘贴的错误内容，无法判断的情况保持未确定。 | https://kunavo.com/zh/tools/api-error-diagnoser |
-|  |  |  |
+| NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 |  |  |  |
 |  |  |  |
 |  |  |  |
