@@ -751,7 +751,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Offline Pro Tools | 100% 纯浏览器本地离线运行的免费实用工具合集（零上传、无外链 CDN、无追踪），涵盖 Shopify 29 列多图 CSV 清洗器、NotebookLM 转 Anki 闪卡与 LaTeX 数学公式修复、AgentShield 本地 AI 配置文件（`.claude/settings.json`、`.mcp.json`、`.env` 等）只读安全审计，无需注册打开即用。 | https://aa8601213213.github.io/offline-pro-tools/ |
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
-|  |  |  |
+| Ceshousu 测手速 | 免费免注册的浏览器端外设检测、反应力测评与开源网页游戏合集：支持 CPS 点击速度（1/5/10/30/60 秒及抖动/蝴蝶/拖拽点击）、鼠标双击与回报率（Polling Rate）检测、键盘全键无冲检测、视觉与听觉反应测试、瞄准训练，以及多款免安装中文开源放置与文字成长游戏，纯浏览器本地运行。 | https://ceshousu.com/tools/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
