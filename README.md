@@ -162,6 +162,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
 | OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
 | WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
+| OmniDoc（至译） | 面向科研、办公与 AI 开发者的跨格式文档翻译与解析工作台：支持 PDF、Word、PPT、Excel、EPUB、LaTeX 等 200+ 语种版式保留翻译（完整保留表格、公式与双栏排版），提供双语对照阅读、扫描件 OCR 与 Markdown/JSON 结构化提取；配套基于纯 Rust PDF 引擎的免费离线桌面编辑器、Python（PyPI）/ Rust（crates.io）SDK 及 44 个工具的 MCP 服务（可接入 Claude、Cursor 等智能体）。在线翻译提供免费额度与积分套餐，桌面离线编辑免费。 | [官网](https://omnidoc.top/) / [文档与 MCP](https://docs.omnidoc.top/en/) / [GitHub](https://github.com/omnidocai/omnidoc) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
