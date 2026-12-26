@@ -160,7 +160,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
 | NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
-|  |  |  |
+| PureKit | PureKit 是一款面向播客、剪辑师、记者与科研访谈的网页端音视频转写工具：桌面浏览器通过纯 JS `File.slice()` 稀疏解析 ISO-BMFF 与 Web Worker 本地拆轨，支持 4 GB+ MP4/MOV/MKV/WebM 零原视频上传抽音转写，导出带单文件说话人标注的 SRT/DOCX/TXT；自选美国或欧盟临时存储，默认 48 小时硬删除且零 AI 训练。免登录可试转任意 2 分钟片段，付费采用一次性买断小时包（`$9.99/20h` 起，3 年有效、无月费自动续费）。**局限**：仅限文件转写（无会议机器人），非 HIPAA/SOC 2 认证。 | [官网](https://purekittools.com/) / [公开基准仓](https://github.com/purekit-studio/purekit-benchmarks-and-privacy) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
