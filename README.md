@@ -682,6 +682,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | STranslate | 一款由WPF开源的、免费的（MIT License）、即开即用、即用即走的翻译、OCR工具。 | https://github.com/ZGGSONG/STranslate |
 | Umi-OCR | 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 | https://github.com/hiroi-sora/Umi-OCR |
 | ReadHandwriting | 面向 10–100 页手写稿、连笔信件与扫描 PDF 的批量手写识别转 Word（.docx）网页工具：本地分页与去重，难辨字标注 `[unclear]` 便于原图复核，边缘图片 24 小时删除（免登录每日 1 页免费预览，100 页 $9.90 买断免订阅）。 | https://readhandwriting.com/ |
+| ReadAnyDoc | 一款开源（Apache-2.0）的文档解析工具，可将 PDF、扫描件、照片和 Office 文件转为 Markdown 与表格，或按自定义字段抽取数据，并为每个值标注页码和位置。提供 Python 库、MCP 服务和 HTTP API；默认用 Claude 读取页面（需自备 API key），也支持本地视觉模型。 | https://github.com/arpitpatel25/ReadAnyDoc |
 |  |  |  |
 |  |  |  |
 |  |  |  |
