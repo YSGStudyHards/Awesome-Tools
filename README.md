@@ -167,6 +167,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| BookTemplatesPro | BookTemplatesPro 是一款面向独立作者与 KDP 自出版创作者的专业 LaTeX 图书排版模板与 AI 辅助排版工具：提供媲美 HarperCollins、Penguin 等主流出版社水准的图书模板，并搭配一键 AI 提示词自动拆分与排版原始手稿，无需折腾 InDesign 或 Word，60 秒即可生成出版级成书排版。 | https://www.booktemplatespro.com/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
