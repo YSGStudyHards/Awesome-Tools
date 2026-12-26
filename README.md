@@ -180,6 +180,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | UberLLM | UberLLM 是一个兼容 OpenAI / Anthropic 格式的 AI 模型 API 市场，一把 API Key 调用 500+ 文本、图像、视频、音乐模型（Claude、GPT、Gemini、DeepSeek、Kling、Veo 等）；请求由第三方推理商执行，按该推理商的实际价格扣费，平台不另收请求费；预付费充值（5 美元起，银行卡充值另收 5.5% + 0.5 美元），无免费额度。另提供 MCP 服务器（https://api.uberllm.dev/mcp）。 | https://uberllm.dev/ |
 | Atlas Cloud | Atlas Cloud 是一个托管的多模型 API 平台：一把 API Key 即可通过统一接口调用大语言模型、图像生成和视频生成模型；文本模型提供 OpenAI 兼容（`https://api.atlascloud.ai/v1`）与 Anthropic 兼容（`/v1/messages`）端点。 | https://www.atlascloud.ai/ |
 | Atlara | Atlara 是一个本地优先、兼容 OpenAI 格式的 AI API：Atlara 桌面应用在你自己的电脑上运行开源模型，同一套 API（`https://api.atlara.ai/v1`）也在云端提供这些模型；一把 API Key 可调用 DeepSeek、GLM、Qwen 等开源模型以及 Claude、GPT、Gemini，预付费额度。 | https://atlara.ai/ |
+| QCode | QCode 是一个面向 Claude Code、Codex CLI 等 AI 编程工具的独立 API 服务：一个 Key 同时支持 Anthropic Messages 协议与 OpenAI 协议（Chat Completions / Responses），可接入 Claude、GPT、GLM、Kimi、DeepSeek、Qwen 等模型，只需替换 Base URL 和 Key；提供全球、亚洲、北美/欧洲三个接入域名。个人套餐体验版 ¥63/月，按量包 ¥26 起（7 天有效）。 | https://qcode.cc |
 |  |  |  |
 |  |  |  |
 |  |  |  |
