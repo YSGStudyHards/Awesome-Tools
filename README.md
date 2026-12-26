@@ -754,7 +754,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
-|  |  |  |
+| THE EYE Free Tools | 11 款免费、免注册的浏览器端本地文档与学术效率工具箱：PDF 合并与拆分、PDF 提取文本与 DOI、DOCX 与图片（JPG/PNG/WebP）转 PDF、Crossref/OpenAlex 论文 DOI 核验与撤稿检测、BibTeX/RIS 转 APA/MLA/IEEE 格式转换、学术字数与可读性分析、5 页 PPTX 大纲生成、音视频转 WAV；文档类工具在浏览器本地运行不上传服务器，零注册即用。Free, no-signup browser suite of 11 client-side PDF, BibTeX, DOI verification, and document tools where files stay on your device. | https://app.anagumai.com/free-tools |
 |  |  |  |
 |  |  |  |
 
