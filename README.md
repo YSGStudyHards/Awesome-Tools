@@ -70,6 +70,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 - [🌝Chrome实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#chrome%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
 - [⭐Visual Studio实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#visual-studio%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
 - [🌟Visual Studio Code实用插件](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#visual-studio-code%E5%AE%9E%E7%94%A8%E6%8F%92%E4%BB%B6)
+| Snap Privacy Trio | Snap Privacy Trio 是面向 Apple Silicon（macOS 14+）的 3 款原生 Swift 6 + SwiftUI 离线隐私小工具合集（总 DMG 安装包仅 3.6 MB，支持直链下载与 Homebrew Cask），开启严格 App Sandbox 且不含任何网络权限（可通过 `codesign -d --entitlements -` 核验）：包含精准目标 KB/MB 压缩 PDF 的 SnapPDF（PDFKit）、本地 Apple Vision 自动识别打码 API Key/手机号/IP/JWT/人脸并剥离 EXIF/GPS 的 SnapBlur，以及基于 VideoToolbox 硬件精准压录屏至 Discord/GitHub PR/Email/Slack 体积上限的 SnapCut（零 FFmpeg 依赖）。闭源二进制免费使用（Cask 与打包脚本采用 MIT 协议），Ad-hoc 本地签名，无需账号、无遥测。 | https://github.com/amaduesCS/macos-snap-privacy-trio |
 
 ## 💥AI辅助编程工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
