@@ -624,6 +624,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | QuickRecorder | QuickRecorder 是一款基于 ScreenCapture Kit 的轻量化、多功能、高性能的 macOS 屏幕录制工具。 | https://github.com/lihaoyun6/QuickRecorder |
 | CurlShot | 在线网页截图工具：粘贴网址即可下载整页截图（PNG/JPEG/WebP）或 PDF，支持手机/平板视图、深色模式、屏蔽广告和 Cookie 弹窗，无需安装、无需注册。同时提供截图 API（免费套餐每月 100 张）和 MCP Server。Free online full-page website screenshot tool and screenshot API. | https://curlshot.com/ |
 | AntShot | 网页整页截图扩展（Chrome / Edge）：一键截整页，网页里自己滚动的表格、列表、看板也能整块截下来，可标注，存成 PNG、JPG 或 PDF；截图只在本机处理、不上传，免账号，免费版无水印；Pro 年付 $19、终身 $39。 | https://antshot.com/zh/ |
+| Screentell | Screentell 是一款浏览器端的屏幕录制与剪辑工具：在 Mac 或 Windows 的浏览器里直接录制屏幕、摄像头和麦克风，不用安装客户端；录制完可以加聚焦缩放、3D 转场、贴纸与标注，支持裁剪、变速和多轨剪辑，导出标准格式的 HD 视频；录制文件保存在本地，可自己指定备份文件夹。 | https://screentell.com/ |
 | CineShot Studio | MIT 开源核心的 Windows 与浏览器端 Screen Studio 替代方案：支持阻尼弹簧平滑自动缩放、拖入任意 OBS/系统录屏 MP4 一键本地「智能变焦」、320 档时间轴音频波形、48kHz AAC 音画同步及浏览器原生 WebCodecs H.264 MP4 / GIF 零上传导出（中英双语免登录免费 720p，专业买断版 $19 含 4K 无水印与独立 Windows EXE）。 | [在线工作台](https://jungal.live/studio/?lang=zh) / [GitHub](https://github.com/ylty1516/cineshot-studio) |
 |  |  |  |
 |  |  |  |
