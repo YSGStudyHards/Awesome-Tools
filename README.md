@@ -161,6 +161,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
 | OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
+| WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -775,7 +777,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Taskstick | Taskstick 是一款 macOS 原生待办清单应用：直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [x]` 写回原文件，不用另开一个待办应用，也不用迁移数据。macOS 13 及以上，Apple 芯片与 Intel 通用，由 Apple 签名与公证；闭源，本地功能永久免费，无需注册账号。 | https://taskstick.com/ |
 | StepCast | StepCast 是一款开源免费（MIT 协议）的原生 macOS 菜单栏（Swift/AppKit，同时提供 Windows 客户端及 Chrome/Edge/Firefox 扩展）交互式操作教程与 Bug 复现步骤录制工具。点击操作 15 秒即可自动生成带 1.85× 光学局部放大、点击高亮环、拖拽隐私打码（PII Redaction）和气泡标注的步骤指南，支持本地离线导出单文件 HTML 播放器、Markdown、长图 PNG、PDF 及离线 GIF89a；基础版永久免费，无需账号，提供可选 Pro 白标订阅/买断版。 | https://stepcast.meloza.app |
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
-|  |  |  |
+| FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
 |  |  |  |
 |  |  |  |
 |  |  |  |
