@@ -752,7 +752,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
-|  |  |  |
+| Tweenslop Maker | 免费免登录无水印的纯浏览器动图与节拍制作工具，内置 16 套 2D 关键帧模板、本地 5-bit RGB LUT 循环 GIF 编码、MP4/WebM 导出以及 16-Step Web Audio 鼓机与免版权 WAV 循环库，全部在本地浏览器运行。Free no-login, watermark-free browser tool for looping GIFs, 2D meme clips, and 16-step Web Audio drum loops running locally in Canvas and Web Audio. | https://tweenslopmaker.com/ |
 |  |  |  |
 |  |  |  |
 
