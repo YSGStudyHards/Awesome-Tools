@@ -794,6 +794,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | TFFileExtractor | TFFileExtractor 是一款 Windows 原生 GUI 工具，用于从 FAT32 格式的 TF/存储卡中恢复隐藏或加密的音频文件。直接读取 FAT 表恢复数据，支持 ID3v2 和 MPEG 帧同步双重检测，开源免费（MIT License）。 | https://github.com/niyongsheng/TFFileExtractor |
 | UtiliVera | Free Windows utilities for images, OCR, scans, duplicates, screenshots and ISOs (offline, no account). 免费 Windows 工具集：图片/OCR/扫描/查重/截图/ISO，离线无需账号。 | https://utilivera.com/ |
 | Pine Shortcut | Text expander for Windows and Mac: type a short trigger like /thanks and it becomes your full reply in any app, with fill-in fields and team folders. Free plan and paid Pro. 文本扩展工具（Windows / Mac）：输入 /thanks 等短缩写，即可在任意应用中展开为完整回复，支持填空字段和团队共享文件夹。提供免费版和付费 Pro 版。 | https://pineshortcut.com/en |
+| Chroma Audio Free VST3 Plugins | Free native 64-bit Windows VST3/VST2 studio audio plugins (ChromaWidener stereo widener and ChromaTransientShaper transient shaper) with no signup, no dongle, and offline use, plus a free browser WebAudio A/B deck and Chroma Pocket beat maker. 免费 Windows 原生 64 位 VST3/VST2 音频插件（立体声扩展器与瞬态塑形器），无需注册与加密狗，支持离线使用，附带浏览器 WebAudio 试听与编曲工具。 | https://haidood.github.io/chroma-release/free-vst-plugins/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
