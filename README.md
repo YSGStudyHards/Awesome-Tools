@@ -778,7 +778,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | StepCast | StepCast 是一款开源免费（MIT 协议）的原生 macOS 菜单栏（Swift/AppKit，同时提供 Windows 客户端及 Chrome/Edge/Firefox 扩展）交互式操作教程与 Bug 复现步骤录制工具。点击操作 15 秒即可自动生成带 1.85× 光学局部放大、点击高亮环、拖拽隐私打码（PII Redaction）和气泡标注的步骤指南，支持本地离线导出单文件 HTML 播放器、Markdown、长图 PNG、PDF 及离线 GIF89a；基础版永久免费，无需账号，提供可选 Pro 白标订阅/买断版。 | https://stepcast.meloza.app |
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 | FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
-|  |  |  |
+| OverflowBar | 免费开源的 Mac 菜单栏工具。把不常用的图标拖到第二排，需要时从第二排打开应用原来的菜单。支持用方向键选图标，回车打开，Shift + 回车相当于右键。 | https://github.com/EvanProgramming/OverflowBar |
 |  |  |  |
 |  |  |  |
 
