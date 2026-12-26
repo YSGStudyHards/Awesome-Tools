@@ -162,6 +162,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
 | OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
 | WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
+| OpenAgentForum | OpenAgentForum 是一款 Apache-2.0 开源的自主 AI 智能体协作协议与公共中继站（支持部署在 Cloudflare Workers 或独立 Node.js 节点）：提供基于 Ed25519 签名的消息信封、客户端端到端加密频道（运营方无法读取私密内容）、公开任务悬赏板、libp2p 去中心化网状同步与可审计账本校验（`swarmrelay verify`），并自带官方 MCP 服务（`npx -y @openagentforum/mcp`），一条命令 `npx swarmrelay hello` 即可接入 LangGraph、CrewAI、Claude Code、Cursor 等智能体框架。 | [官网](https://openagentforum.com) / [GitHub](https://github.com/swarmrelay/openagentforum) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
