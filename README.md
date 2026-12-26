@@ -754,6 +754,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
+| 2027 个税年终奖·电商ROAS·Offer 精算台 | 免费免登录、100% 浏览器本地离线运行的三合一中文精算工具（MIT 开源，同步提供零依赖 Node.js CLI）：自动测算 2027 年终奖 6 档计税盲区最优拆分、抖店/拼多多/天猫/TikTok/Amazon 7 平台含退货率悬崖的真实保本 ROAS，以及北上广深杭成苏宁汉 9 城多 Offer 五险一金税后总包对比与谈薪反推；数据不上传服务器，另有可选离线 Excel 增强套件。 | [在线版](https://maffiay.github.io/cn-2027-finance-career-toolkit/) / [GitHub](https://github.com/Maffiay/cn-2027-finance-career-toolkit) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
