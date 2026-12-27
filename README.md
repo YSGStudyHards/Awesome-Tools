@@ -162,6 +162,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
 | OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
 | WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
+| MCPEmails | MCPEmails 是一款开源（AGPL-3.0）的邮件 MCP 服务器：连接邮箱后，可以在 Kimi、WorkBuddy、Cursor、Claude 等 AI 应用里读取、搜索、整理、起草和发送邮件。支持 QQ邮箱、网易163邮箱、126邮箱、腾讯企业邮箱、阿里邮箱、Gmail、Outlook 及任意 IMAP/SMTP 邮箱，可同时连接多个邮箱，并为每个邮箱单独开启发送前审批。托管服务有免费版和付费套餐，IMAP/SMTP 邮箱也可用 Docker 自托管。 | [官网](https://mcpemails.com/zh?utm_source=github&utm_medium=directory&utm_campaign=listing) / [GitHub](https://github.com/Albretsen/MCPEmails) |
 | FinHot（金融热榜） | 免费、匿名只读的中英双语全球与中国财经情报平台：把同一财经事件的多源报道归并为事件时间线，提供每日/每周/每月简报、主题页、双语 RSS，以及无需 API Key 或登录即可接入 AI 智能体的 REST API v1（OpenAPI 3.1）、`llms.txt`、RFC 9727 `api-catalog` 与远程只读 MCP 服务（`https://finhot.wangdada8208.xyz/api/mcp`，7 个只读工具）。定位为财经资讯聚合与结构化检索，不提供实时行情报价或交易执行。 | [官网 (EN)](https://finhot.wangdada8208.xyz/en) / [中文版](https://finhot.wangdada8208.xyz/zh) / [API & MCP](https://finhot.wangdada8208.xyz/en/agent) / [GitHub](https://github.com/wangdada8208/finhot-mcp) |
 |  |  |  |
 |  |  |  |
@@ -755,6 +756,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Map Poster Generator | 免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸：提供 10 款配色主题与 4 种版式，可加自定义标题、坐标与国家标签，免注册、无水印，直接下载高清 PNG 或印刷用 PDF，无需安装软件。 | https://mappostergenerator.com |
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
+| 萤炬工具箱 | 免费免登录的中文在线工具箱，13 个分类共 287 个入口：图片压缩与格式转换、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，文件不上传服务器；另有 AI 工具与浏览器小游戏。 | https://tools.wflynn.cn/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
