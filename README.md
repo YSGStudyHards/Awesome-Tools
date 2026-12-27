@@ -163,6 +163,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
 | WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
 | MCPEmails | MCPEmails 是一款开源（AGPL-3.0）的邮件 MCP 服务器：连接邮箱后，可以在 Kimi、WorkBuddy、Cursor、Claude 等 AI 应用里读取、搜索、整理、起草和发送邮件。支持 QQ邮箱、网易163邮箱、126邮箱、腾讯企业邮箱、阿里邮箱、Gmail、Outlook 及任意 IMAP/SMTP 邮箱，可同时连接多个邮箱，并为每个邮箱单独开启发送前审批。托管服务有免费版和付费套餐，IMAP/SMTP 邮箱也可用 Docker 自托管。 | [官网](https://mcpemails.com/zh?utm_source=github&utm_medium=directory&utm_campaign=listing) / [GitHub](https://github.com/Albretsen/MCPEmails) |
+| AnyMotion | 浏览器端 AI 视频剪辑工具，面向口播、YouTube 教程、播客和 9:16 短视频：支持自动去除静音/语气词/重拍片段、拍摄时口述剪辑指令（Spoken Instructions）与自然语言对话剪辑、30+ 语言逐词与双语字幕、人物后置标题（AI 抠像）和原声配音；每日免费 50 积分即可无水印导出高清 MP4，另提供免登录浏览器本地粗剪工具。 | https://anymotion.im/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
