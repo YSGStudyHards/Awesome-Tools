@@ -756,6 +756,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 | 萤炬工具箱 | 免费免登录的中文在线工具箱，13 个分类共 287 个入口：图片压缩与格式转换、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，文件不上传服务器；另有 AI 工具与浏览器小游戏。 | https://tools.wflynn.cn/ |
+| iLoveDevTool | 免费在线开发者工具集：Python（浏览器端 Pyodide）、PHP、Java、C++、Go 代码在线运行，JSON/XML 转换器（转 Excel、CSV、YAML、PHP、Python 等）、XML 校验（XSD/DTD）、代码格式化、文本对比、正则测试、时间戳转换；支持 8 种语言界面，免注册免费使用。 | https://www.ilovedevtool.com/zh-CN |
 |  |  |  |
 |  |  |  |
 |  |  |  |
