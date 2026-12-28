@@ -761,6 +761,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| Ceshousu 测手速 | 免费免注册的浏览器端外设检测、反应力测评与开源网页游戏合集：支持 CPS 点击速度（1/5/10/30/60 秒及抖动/蝴蝶/拖拽点击）、鼠标双击与回报率（Polling Rate）检测、键盘全键无冲检测、视觉与听觉反应测试、瞄准训练，以及多款免安装中文开源放置与文字成长游戏，纯浏览器本地运行。 | https://ceshousu.com/tools/ |
 
 ## 🍎Mac实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
