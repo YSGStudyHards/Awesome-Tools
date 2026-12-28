@@ -641,7 +641,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Harmonoid | 一款播放和管理音乐库的软件，界面美观且富有活力。具备功能播放列表、视觉效果、同步歌词、音高转换、音量提升等等。 | https://github.com/harmonoid/harmonoid |
 | MusicFree | 一个插件化、定制化、无广告的免费音乐播放器，目前只支持 Android 和 Harmony OS。 | https://github.com/maotoumao/MusicFree |
 | TTKMusicPlayer | 音乐播放器模仿酷狗，基于Qt和Qmmp库开发，支持Windows和Linux平台。 | https://github.com/Greedysky/TTKMusicPlayer/tree/master |
-|  |  |  |
+| Petunia | Petunia 是一款免费开源（GPL-3.0 协议）的非官方 YouTube Music macOS 客户端，使用 Swift 与 SwiftUI 编写。支持随歌曲逐字点亮的同步歌词和最高 4K 的视频，窗口颜色会随正在播放的内容变化，可用媒体键控制。不屏蔽广告，不收集统计数据，界面为英文，需要 macOS 26 或更高版本和 Apple 芯片。 | https://github.com/TuguiDragos/Petunia |
 |  |  |  |
 |  |  |  |
 |  |  |  |
