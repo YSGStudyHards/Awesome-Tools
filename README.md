@@ -103,6 +103,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
+| Mudroom | Mudroom 是一款开源（MIT 协议）的编码代理沙箱：在 Linux 微型虚拟机（Apple Silicon Mac，macOS 26）或 Docker/Podman 容器（Linux、Windows、Intel Mac，仅命令行）里，基于项目的写时复制副本运行 Claude Code、Codex、Gemini CLI、Aider、opencode 等编码代理，真实项目目录不会被挂载。出站流量只能经过白名单代理，并逐条记录连接；使用虚拟机时，VM 内的防火墙还会挡住 Mac 上的其他端口。代理完成后像审阅 Pull Request 一样查看 diff，可以应用全部、部分文件或部分代码块，之后也能撤销。 | https://github.com/Kernel-Hunter/mudroom |
 |  |  |  |
 |  |  |  |
 |  |  |  |
