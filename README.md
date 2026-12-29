@@ -756,6 +756,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 | 萤炬工具箱 | 免费免登录的中文在线工具箱，13 个分类共 287 个入口：图片压缩与格式转换、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，文件不上传服务器；另有 AI 工具与浏览器小游戏。 | https://tools.wflynn.cn/ |
+| 标检通（BidCheck）免费本机标书自查 | 面向国内政采与工程投标人的免费浏览器本机防废标自查工具（免注册，文件只在自己电脑浏览器内解析、绝不上传服务器，支持断网使用）：拖入 .docx / .xlsx / .pdf 即可按精确到分算术核对人民币大小写与分项报价表、扫描旧模板采购人/编号残留与空白占位，并排查 Word 隐藏修订与作者信息；支持 3 大行业脱敏样张 1 秒试跑，另配套 MIT 开源离线核对脚本包（深度双文件 6 模块体检按次付费，自查工作台与开源脚本均永久免费）。 | [在线使用](https://bid.newidea.top/free-check) / [GitHub](https://github.com/ijuaner/bid-rejection-checklist-kit) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
