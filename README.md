@@ -668,7 +668,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
-|  |  |  |
+| ChatProofPDF | 纯浏览器离线将 WhatsApp .txt/.zip 聊天导出转为带 Bates 页码与 SHA-256 校验封面的 PDF/CSV（免费 25 条样张，完整导出一次性付费；PDF 侧重拉丁字符，CSV 支持 UTF-8）。 | https://chatproofpdf.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -756,6 +756,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 | 萤炬工具箱 | 免费免登录的中文在线工具箱，13 个分类共 287 个入口：图片压缩与格式转换、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，文件不上传服务器；另有 AI 工具与浏览器小游戏。 | https://tools.wflynn.cn/ |
+| XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
 | TradeProfit Studio | 免费的浏览器本地跨境电商与物流工具箱（支持中文/英文、无需注册、数据不上传服务器）：涵盖美国/欧盟/英国/澳洲进口到岸成本与关税测算、集装箱装箱与 NMFC 零担货运分级计算、电商平台毛利与盈亏平衡 ROAS 计算、商业发票与装箱单打印，以及配套 MIT 开源 2026 斑马热敏标签 ZPL II / GS1-128 / 亚马逊 FBA 条码规范数据集与校验脚本（GitHub: WooodHead/zpl-gs1-fba-thermal-label-specs-2026-dataset）。核心计算与预览免费，提供一次性买断 Pro 导出包。Free browser-local cross-border trade & logistics workbench (landed cost, tariffs, NMFC freight class, container loading, export docs, and MIT-licensed ZPL II / GS1-128 / Amazon FBA thermal label dataset). | https://tradeprofit.windseed.app/ |
 |  |  |  |
 |  |  |  |
