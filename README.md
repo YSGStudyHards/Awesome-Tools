@@ -761,6 +761,8 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
 |  |  |  |
 |  |  |  |
+| Local ID Watermark（证件防盗水印与A4合成） | 100% 浏览器本地离线单文件工具（零上传、可断网使用）：支持身份证/营业执照平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，MIT 开源免费。 | https://dandelion-promise520.github.io/local-id-watermark/ |
+| 2027 年会大屏离线抽奖网页 | 免安装无广告的纯前端单文件大屏抽奖工具：支持 Excel/WPS 名单粘贴自动去重、浏览器加密随机公示、现场弃奖补抽、3 套舞台主题、CSV 导出与一键导出含公司 Logo 与名单的定制离线单文件 HTML，MIT 开源免费。 | https://dandelion-promise520.github.io/2027-annual-lottery-web/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
