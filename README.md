@@ -168,6 +168,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| YouTube Transcript Scraper (Apify) | 面向开发者的非官方 YouTube 字幕抓取 API，也可作为托管 MCP 工具供 AI 智能体调用：输入视频、Shorts 或频道链接，返回带时间戳的 JSON 字幕，便于接入自有应用与 RAG。需 Apify 账号，按视频计费，免费计划每月 $5 额度约可处理 1,800 个视频。 | https://apify.com/johnvc/youtubetranscripts |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
