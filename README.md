@@ -103,6 +103,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
+| LumioAgentSpec | LumioAgentSpec 是一款 MIT 开源的跨 AI Agent 规格驱动开发框架与 Claude Code / Agent Plugins 插件（Node >= 20，零运行时依赖），将项目规则、架构决策、计划与任务进度版本化存放在仓库 `.spec/` 目录中，在 Claude Code、Codex CLI、Cursor、GitHub Copilot、Kiro 等工具间切换不丢上下文；Claude Code 下内置规则注入钩子、提交前门禁、`/lumio:init` 与 `/lumio:lint` 命令及只读对抗审查 `reviewer` 子代理。 | https://github.com/LumioGames/LumioAgentSpec |
 |  |  |  |
 |  |  |  |
 |  |  |  |
