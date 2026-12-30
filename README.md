@@ -92,6 +92,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | OpenAI Codex | OpenAI Codex 是一个 AI 编程代理（AI Coding Agent），目标不是帮你补全代码"，而是直接参与并完成整个开发任务——写代码、修 Bug、跑测试、提 Pull Request。简单来说，你提需求，Codex 负责实现。 | https://openai.com/zh-Hans-CN/codex |
 | codex-profiles | codex-profiles 是一个无依赖的 Bash 工具，可通过独立的 CODEX_HOME 切换命名的 Codex CLI 配置，并在 macOS 上启动具有独立本地状态的 ChatGPT 桌面窗口；不会复制或读取认证令牌。 | https://github.com/Ducksss/codex-profiles |
 | Huiyu-Pi | Huiyu-Pi 是一款本地优先的 AI 编程助手，提供纯浏览器 Web UI。核心优势：~80 tokens 系统提示（接近零上下文）、~0.3s 首字响应、成本降低 90%+。支持 Claude、GPT、DeepSeek、Gemini 等多种 LLM 一键切换。内置文件浏览器、Monaco 代码编辑器、xterm 终端、Git 集成。一行命令启动（npx pi-forge），完全本地部署，MIT 开源免费。 | https://github.com/huiyu9144/Huiyu-Pi |
+| ward | ward 是一款只读、零网络请求的 Rust 命令行工具（MIT 开源，支持 macOS Apple Silicon），用于审计本地 Claude Code 与 Codex 会话日志中的敏感文件访问、密钥泄露（自动脱敏 `[masked]`）、破坏性命令和外部网络调用。 | https://github.com/whereisdw/ward |
 | Tura | Tura 是一款本地开源 AI 编码代理，支持自定义模型供应商，提供 CLI、TUI 和跨平台桌面界面；项目还公开长时程任务中逐轮的工具调用、令牌用量、补丁及验证结果。 | https://github.com/Tura-AI/tura |
 | DSH Studio | DSH Studio 是一款 MIT 开源的跨平台桌面工具，可一键安装、启动和监控 DeepSeek Harness，并提供运行状态检查及进程树清理，支持 Windows、macOS 与 Linux。 | https://github.com/Moresyl/dsh-studio |
 | OrcaReplay | OrcaReplay 是开源的 AI 编程 agent 调试器。在进程和 socket 层记录整场会话——模型请求、shell 命令的退出码、每轮的文件变更、MCP 调用都落在同一条时间线上；之后可断网离线逐字节重放，或从任一检查点分叉到另一个模型对比决策。支持 Claude Code、Cursor、Codex、opencode、Qwen Code 等。Apache-2.0 开源，本地运行。 | https://github.com/Continuum-AI-Corp/OrcaReplay |
