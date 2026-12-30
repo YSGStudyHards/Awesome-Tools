@@ -608,6 +608,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | 1Panel | 1Panel是新一代的 Linux 服务器运维管理面板，旨在通过现代化的 Web 界面帮助用户轻松管理 Linux 服务器。该项目是开源的，支持多种语言和国际化，包括英语、中文（繁体）和日语。 | https://github.com/1Panel-dev/1Panel |
 | 宝塔Linux面板 | 宝塔Linux面板是提升运维效率的服务器管理软件，支持一键LAMP/LNMP/集群/监控/网站/FTP/数据库/JAVA等100多项服务器管理功能。 | https://www.bt.cn/new/product_linux.html |
 | WDCP | WDCP是一款可通过WEB方式轻松管理Linux服务器的程序，可一键快速部署lnamp,lamp,lnmp,tomcat,nodejs等WEB应用环境，支持N+A组合模式，支持多PHP版本共存和切换等。可轻松创建与发布网站，管理mysql数据库和用户，创建与管理FTP服务。 可查看系统资源，IP设置，进程管理，服务管理，安全设置，端口设置等系统功能。 | https://wdcp.net/download.html |
+| Mothlight | 单文件、零依赖的 Node.js 服务器观测工具，默认只读并绑定 localhost，支持通过本地 Web 界面查看实时日志、监听端口、进程、系统资源占用以及只读浏览 SQLite 数据库（MIT 开源）。 | https://github.com/k1yr5/mothlight |
 |  |  |  |
 |  |  |  |
 |  |  |  |
