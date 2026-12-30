@@ -218,6 +218,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | WebStorm | WebStorm是一款由JetBrains公司开发的集成开发环境（IDE），专为Web应用程序开发而设计。它以其强大的功能、智能的代码辅助以及高效的开发体验，赢得了广大JavaScript开发者的青睐，被誉为“Web前端开发神器”、“最强大的HTML5编辑器”以及“最智能的JavaScript IDE”。 | https://www.jetbrains.com/webstorm/ |
 | Lapce | Lapce 是一个用 Rust 编写的开源代码编辑器。通过利用原生 GUI 和 GPU 渲染，以及 Rust 提供的性能，Lapce 是目前最快的代码编辑器之一。  | https://github.com/lapce/lapce |
 | Cate | Cate 是一款开源的无限画布桌面 IDE，基于 Electron + React + TypeScript 构建。代码编辑器（Monaco）、终端（xterm.js）、内嵌浏览器、文档预览和 AI Agent（Claude Code）面板可以自由分布在可缩放的空间画布上，代替传统的窗口和标签页堆叠。面板支持浮动、停靠为标签页/分屏，或分离为独立系统窗口，布局按项目文件夹自动保存。MIT 协议，支持 macOS、Windows、Linux。 | https://github.com/0-AI-UG/cate |
+| Clew | 开源的集成理解环境（IUE），用来阅读、探索和理解 AI 生成与人写的代码，支持 macOS 和 Linux。 | https://github.com/RutaTang/Clew |
 |  |  |  |
 |  |  |  |
 
