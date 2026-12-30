@@ -168,6 +168,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| AgentPulse Office MCP | 零依赖本地 Office 文档 MCP 服务器（Node.js >=18，无需 Python/Docker/Office）：让 Claude Desktop、Cursor、Windsurf、VS Code Copilot 直接在本地生成原生可编辑 PowerPoint (.pptx)、防丢前导零与长单号的多表 Excel (.xlsx)、原生 OMML 数学公式 Word (.docx)、OpenAPI 接口文档、SQL/Prisma/DBML 数据库字典与 JSON Schema/TS/Zod 字段规格书，数据 100% 本地编译零上传。含免费每日额度与六合一离线工具套件。 | [GitHub](https://github.com/lang-d/agentpulse-office-mcp) / [六合一离线工具](https://lang-d.github.io/agentpulse-suite/) |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
