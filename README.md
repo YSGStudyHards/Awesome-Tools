@@ -1117,6 +1117,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Icon Fonts | icon fonts是一款提供VS Code图标、字体缩写的的插件。虽然看上去很不起眼，但是对于前端开发，这款工具可以说能够极大的提高开发效率。通过一些缩写，能够快速补全icon fonts相关的代码片段，这样能够减少80%以上的手动输入内容。icon fonts支持html、css、less、sass、scss、stylus、jsx、blade、vue。 | https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts |
 | Gitlink | gitlink是一款辅助和增强VS Code GitHub使用的插件。 | https://marketplace.visualstudio.com/items?itemName=qezhu.gitlink |
 | GraphQL | GraphQL扩展包括自动完成功能它会在您键入时建议在查询中使用的字段和参数，从而更容易编写有效的 GraphQL 代码。此功能可为您节省时间并降低出现语法错误的可能性。它安装了一个内置的 linter，可以检查您的代码是否有错误并提出修复建议。使用此扩展可防止 GraphQL 错误并提高效率。 | https://marketplace.visualstudio.com/items?itemName=mquandalle.graphql |
+| PasteShield | 把代码、日志或 `.env` 发给 AI 之前，先在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符；AI 回复后再一键还原成真实值。核心免费开源（MIT），自定义规则等 Pro 功能需付费。按规则识别，格式特殊的密钥可能漏掉。 | https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer |
 |  |  |  |
 |  |  |  |
 |  |  |  |
