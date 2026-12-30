@@ -676,6 +676,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| StayLocalKit | StayLocalKit 是一个 100% 在浏览器本地运行的免费办公与媒体文件工具站（基于 pdf-lib、pdf.js、jSquash WASM、FFmpeg.wasm 与 Web Audio），涵盖 PDF 合并/拆分/涂黑/签章/OCR/表单填写/CSV与Office转PDF、图片压缩与去EXIF等 50+ 工具；文件不上传服务器、无需注册、页面附实时网络请求自证面板，断网可用。 | https://staylocalkit.com |
 
 ## 🥠实用OCR工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
