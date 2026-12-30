@@ -722,6 +722,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| AcreageKit | 免费免登录的英文土地面积与围栏计算工具箱：输入实测尺寸即可即时换算英亩、平方英尺、公顷与周长，支持英尺/码/米/英里/公里混算、四边不等地块精确对角线/单角几何计算、不规则多地块合并及围栏立柱/混凝土/成本估算，纯浏览器本地运行无广告无追踪。 | [官网](https://acreagekit.com/) / [四边地块](https://acreagekit.com/acreage-calculator-four-sides) / [围栏计算](https://acreagekit.com/fence-calculator) / [开源公式库](https://github.com/zhaolinnan12/land-area-formulas) |
+
 
 ## 🍎Mac实用工具箱
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
