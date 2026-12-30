@@ -759,6 +759,8 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | 标检通（BidCheck）免费本机标书自查 | 面向国内政采与工程投标人的免费浏览器本机防废标自查工具（免注册，文件只在自己电脑浏览器内解析、绝不上传服务器，支持断网使用）：拖入 .docx / .xlsx / .pdf 即可按精确到分算术核对人民币大小写与分项报价表、扫描旧模板采购人/编号残留与空白占位，并排查 Word 隐藏修订与作者信息；支持 3 大行业脱敏样张 1 秒试跑，另配套 MIT 开源离线核对脚本包（深度双文件 6 模块体检按次付费，自查工作台与开源脚本均永久免费）。 | [在线使用](https://bid.newidea.top/free-check) / [GitHub](https://github.com/ijuaner/bid-rejection-checklist-kit) |
 | 旅行地球 | 免费的网页工具：写一句「上海-巴黎-罗马」，或选一批带拍摄地点的旅行照片，去过的城市就在 3D 地球上亮起来，走过的路线画成弧线，可生成竖版路线视频。照片只在本机读取，不上传，免注册。 | https://esim.feivora.com/globe/?ref=ysg-tools |
 | XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
+| TradeProfit Studio | 免费的浏览器本地跨境电商与物流工具箱（支持中文/英文、无需注册、数据不上传服务器）：涵盖美国/欧盟/英国/澳洲进口到岸成本与关税测算、集装箱装箱与 NMFC 零担货运分级计算、电商平台毛利与盈亏平衡 ROAS 计算、商业发票与装箱单打印，以及配套 MIT 开源 2026 斑马热敏标签 ZPL II / GS1-128 / 亚马逊 FBA 条码规范数据集与校验脚本（GitHub: WooodHead/zpl-gs1-fba-thermal-label-specs-2026-dataset）。核心计算与预览免费，提供一次性买断 Pro 导出包。Free browser-local cross-border trade & logistics workbench (landed cost, tariffs, NMFC freight class, container loading, export docs, and MIT-licensed ZPL II / GS1-128 / Amazon FBA thermal label dataset). | https://tradeprofit.windseed.app/ |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 
