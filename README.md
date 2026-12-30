@@ -463,6 +463,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Yaak | Yaak 是一个开源免费（MIT license）、快速、注重隐私的 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC——使用 Tauri、Rust 和 React 构建。 | https://github.com/mountain-loop/yaak |
 | Cortex | Cortex 是开源 API 工具，可从 OpenAPI、AsyncAPI、GraphQL、gRPC 和 OpenRPC 规范生成交互式文档、类型化 SDK 与 MCP server。 | https://github.com/cortex-docs/cortex |
 | Batch Return Check | 在本地检查 OpenAI Batch API 的 JSONL 请求文件，定位缺失或重复的 custom_id，并检查请求方法、路径前缀和请求体类型。支持 Python 命令行和 GitHub Actions。 | https://github.com/vova12345678910/batch-return-check |
+| Agent Parts 搜索 API 请求生成器 | 输入同一个搜索词，对照 Exa、Tavily 和 Brave 的请求参数和结果字段，生成 cURL、Python 或 Node.js 示例。预览无需登录或填写密钥，实际调用需使用服务商密钥，可能产生费用。 | https://agentparts.dev/data/web-search-requests/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
