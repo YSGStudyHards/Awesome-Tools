@@ -103,13 +103,12 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
+| ai-pricing-mcp | MIT 开源零依赖只读 MCP 服务，支持 17 款大模型 API 费用悬崖（>272K）、Prompt 缓存盈亏临界点测算与 28 种高频 AI/CLI 报错诊断（支持本地 stdio 与免鉴权远程 HTTP） | [ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
-| [ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) | MIT 开源零依赖只读 MCP 服务，支持 17 款大模型 API 成本悬崖（>272K）、缓存盈亏点与 28 种报错诊断（支持本地 stdio 与远程 HTTP） |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
