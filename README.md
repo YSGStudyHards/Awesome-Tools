@@ -109,6 +109,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| [ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) | MIT 开源零依赖只读 MCP 服务，支持 17 款大模型 API 成本悬崖（>272K）、缓存盈亏点与 28 种报错诊断（支持本地 stdio 与远程 HTTP） |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
