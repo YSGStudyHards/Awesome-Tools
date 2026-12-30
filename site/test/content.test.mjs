@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import MiniSearch from 'minisearch';
 import { parseDocument, renderDocument, rewriteUrl, searchEntries } from '../content.mjs';
-import { route, searchOptions } from '../shared.mjs';
+import { categoryGroupFor, route, searchOptions } from '../shared.mjs';
 
 const repository = 'YSGStudyHards/Awesome-Tools';
 const fixture = `# Tools
@@ -102,5 +102,8 @@ test('all existing source bytes remain unchanged and every populated table row i
   assert.equal(entries.length, sourceNames.length);
   assert.deepEqual(entries.map((entry) => entry.title), sourceNames);
   assert.ok(entries.some((entry) => entry.title === 'GitHub Copilot'));
+  for (const section of result.sections.filter((section) => section.count)) {
+    assert.notEqual(categoryGroupFor(section.title).id, 'other', `Uncategorized section: ${section.title}`);
+  }
   assert.deepEqual(await readFile(file), before);
 });
