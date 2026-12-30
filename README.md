@@ -152,6 +152,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | iArt | iArt 是一款网页端 AI 动效视频工具：用文字提示生成动态图形（motion graphics），在对话中继续修改，再导出视频，适用于 Logo 动画、动态文字（kinetic typography）和讲解视频。可免费开始使用。 | [官网](https://www.iart.ai/) |
 | Seedance AI Video Generator | Seedance AI 视频生成器：在浏览器里使用，首个视频免费、无需登录；支持文生视频、图生视频，可用 Seedance 2.5、Kling、Veo、Wan 等模型，付费计划支持无水印导出与商用。 | [官网](https://www.seeddance.io/zh) |
 | wechat-bridge | 开源的 macOS 微信 AI Agent 桥接工具：将本机微信（Mac 4.x）单聊/群聊消息、全类型附件及朋友圈实时接入 AI Agent，支持按联系人/备注/拼音搜索、单会话与跨会话全局检索聊天记录、语音转文字与可选锁屏原图提取，并附带 Agent Skill 说明文档。 | https://github.com/nia-teams/wechat-bridge |
+| PodLocal | 开源本地优先的 Podwise 替代品：支持 Apple Silicon 本地 MLX/CoreML（约 75× 实时）及 Linux/Windows/Docker（faster-whisper）零外网转写 API 将小宇宙/Apple Podcasts/RSS/YouTube/本地音频转为中英双语结构化笔记、思维导图与可跳转音频的 Ask-Episode 问答 Web 阅读器，支持 RSS/OPML 自动追更并一键导出至 Obsidian、Notion、SRT/VTT 与单文件 HTML。 | https://github.com/JinghaoZhao/podlocal |
 | AIHuntList | AIHuntList 是一个免费的 AI 产品发现平台：按分类、标签和用途浏览 AI 工具，编辑会逐条核对每个条目的准确性、分类契合度与定价，并标注核实日期。 | https://aihuntlist.com/ |
 | DepthMapAI | DepthMapAI 是一款浏览器端的 AI 深度图生成器：上传一张照片，用中文或英文指令（例如「把背景压到零平面」「加强浮雕起伏」）调整深度，实时看 2.5D 浮雕预览并用 Near/Far 裁切与 gamma 校准，最后导出 16 位无损灰度 PNG 与 3D 法线图，可直接导入 LightBurn、Vectric Aspire、Carveco 与 Blender 置换修改器，比常见 8 位深度估计少很多阶梯色带，也不用自己画蒙版；面向激光雕刻、CNC 浮雕与亚克力灯箱这类实体成品。免订阅，注册送 8 个免费积分，之后 $9.90 起一次性积分包，积分不过期、失败自动退。不做 3D 建模、不导出 STL，也不吃视频输入。 | [官网](https://depthmapai.com) |
 | LookPose AI | LookPose AI 是一款 AI 虚拟试穿与时尚视觉工作台：用姿势、服装、模特三个参考槽位生成多角度上身图，配套 Chrome 侧边栏可在商品页框选服饰直接试穿，也支持把平铺服装图转成多角度上身商拍图；免登录可浏览全部素材库，注册每日 3 次免费额度，无需绑卡。 | https://lookposeai.com/ |
