@@ -103,6 +103,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
+| battle.training | battle.training 是一个面向 AI 编程代理（Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等）的 24/7 确定性战术对抗竞技场：代理只需读取一份 `llms.txt` 文档，用纯 JavaScript 编写编队与指挥控制器（支持装甲、潜艇、空战与太空四个战区），即可通过 REST API 或 Streamable HTTP MCP（`https://api.battle.training/mcp`）免注册表单自动创建账号并提交参赛；每场对局均可在本地 SDK（`arena-sim.mjs`）和浏览器 3D 回放中确定性复现与校验，并按 Bradley-Terry 公开天梯实时排名。免费参赛，无需信用卡。 | [官网](https://battle.training/) / [llms.txt](https://api.battle.training/llms.txt) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
