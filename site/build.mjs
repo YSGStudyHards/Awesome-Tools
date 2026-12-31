@@ -16,7 +16,7 @@ const branch = process.env.DOCS_BRANCH || 'main';
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const files = git('ls-files', '-z').split('\0').filter(Boolean);
 const contentFiles = files.filter((file) =>
-  !file.startsWith('site/') && !file.startsWith('.github/'));
+  file !== 'issue_template.md' && !file.startsWith('site/') && !file.startsWith('.github/'));
 const markdownFiles = contentFiles.filter((file) => /\.(md|markdown)$/i.test(file));
 if (!markdownFiles.includes('README.md')) throw new Error('README.md is required to build the documentation.');
 

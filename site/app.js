@@ -1,5 +1,5 @@
 import MiniSearch from 'minisearch';
-import { route, searchOptions } from './shared.mjs';
+import { categoryGroupFor, categoryGroups, route, searchOptions } from './shared.mjs';
 
 const $ = (selector) => document.querySelector(selector);
 const escape = (text) => String(text).replace(/[&<>"']/g, (char) =>
@@ -185,20 +185,20 @@ function home() {
       </div>
     </section>
     <section class="stats" aria-label="工具库统计"><div><strong>${tools}<span>+</span></strong><span>实用工具与资源</span></div><div><strong>${categories.length}</strong><span>工具分类</span></div><div><strong>${manifest.documents.length}</strong><span>原始文档</span></div><div class="sync-stat"><span class="sync-icon">↻</span><div><strong>持续生长</strong><span>随仓库更新自动同步</span></div></div></section>
-    <section id="categories" class="category-section"><div class="section-heading"><div><div class="eyebrow">EXPLORE THE COLLECTION</div><h2>你的下一个效率利器</h2><p>按分类探索，找到恰到好处的工具。</p></div><span class="count-label">${categories.length} 个分类，任你探索</span></div>
-      <div class="category-toolbar"><div class="filter-tabs" aria-label="分类筛选"><button class="selected" data-filter="all" aria-pressed="true">全部分类</button><button data-filter="ai" aria-pressed="false">AI 与智能</button><button data-filter="dev" aria-pressed="false">开发工具</button><button data-filter="office" aria-pressed="false">效率办公</button></div><button class="inline-search" id="home-search">⌕ 搜索所有工具 <span>↗</span></button></div>
-      <div class="category-grid">${categories.map((category, i) => `<a class="category-card" data-title="${escape(category.title)}" href="${escape(route(category.doc, category.id))}"><div class="card-top"><span class="category-icon tone-${i % 5}">${escape(emoji(category.title))}</span><span class="card-count">${category.count} 款工具</span></div><h3>${escape(cleanTitle(category.title))}</h3><p>${escape(category.preview.join(' · '))}</p><div class="card-bottom"><span>浏览分类</span><span aria-hidden="true">↗</span></div></a>`).join('')}</div>
+    <section id="categories" class="category-section"><div class="section-heading"><div><div class="eyebrow">EXPLORE THE COLLECTION</div><h2>你的下一个效率利器</h2><p>按使用场景筛选，快速找到合适的工具分类。</p></div><span class="count-label">${categories.length} 个分类，任你探索</span></div>
+      <div class="category-toolbar"><div class="filter-tabs" aria-label="按使用场景筛选"><button class="selected" data-filter="all" aria-pressed="true">全部分类 <small>${categories.length}</small></button>${categoryGroups.filter((group) => group.id !== 'other').map((group) => {
+        const count = categories.filter((category) => categoryGroupFor(category.title).id === group.id).length;
+        return count ? `<button data-filter="${group.id}" aria-pressed="false">${escape(group.label)} <small>${count}</small></button>` : '';
+      }).join('')}</div><button class="inline-search" id="home-search">⌕ 搜索所有工具 <span>↗</span></button></div>
+      <div class="category-grid">${categories.map((category, i) => {
+        const group = categoryGroupFor(category.title);
+        return `<a class="category-card" data-group="${group.id}" href="${escape(route(category.doc, category.id))}"><div class="card-top"><span class="category-icon tone-${i % 5}">${escape(emoji(category.title))}</span><span class="card-count">${category.count} 款工具</span></div><h3>${escape(cleanTitle(category.title))}</h3><p>${escape(category.preview.join(' · '))}</p><div class="card-bottom"><span class="category-group-label">${escape(group.label)}</span><span>浏览分类 <b aria-hidden="true">↗</b></span></div></a>`;
+      }).join('')}</div>
       <p class="filter-empty" hidden>这个分组暂时没有分类，请浏览全部分类。</p>
     </section>
     <section class="source-banner"><div class="source-symbol" aria-hidden="true">⌘</div><div><h2>一份文档，始终保持同步。</h2><p>所有内容直接来自仓库。分类、工具与搜索索引随每次更新自动生成。</p></div><a class="secondary-button" href="${escape(route('README.md'))}">查看原始内容 <span>→</span></a></section>
     ${footer()}</div>`;
   $('#home-search').addEventListener('click', () => openSearch());
-  const matchers = {
-    all: /./,
-    ai: /AI|模型/i,
-    dev: /IDE|代码|开发|Git|数据库|Redis|API|SSH|调试|压测|Nginx|Linux|Docker|网络|内网|Kafka|建站|堡垒/i,
-    office: /文档|知识库|Markdown|文本|项目|文件|原型|截图|录屏|音乐|PDF|OCR|邮件|工具箱|桌面|抢票|报表|图像/i,
-  };
   document.querySelectorAll('[data-filter]').forEach((button) => button.addEventListener('click', () => {
     document.querySelectorAll('[data-filter]').forEach((tab) => {
       tab.classList.toggle('selected', tab === button);
@@ -206,7 +206,7 @@ function home() {
     });
     let count = 0;
     document.querySelectorAll('.category-card').forEach((card) => {
-      card.hidden = !matchers[button.dataset.filter].test(card.dataset.title);
+      card.hidden = button.dataset.filter !== 'all' && card.dataset.group !== button.dataset.filter;
       if (!card.hidden) count++;
     });
     $('.filter-empty').hidden = count !== 0;
