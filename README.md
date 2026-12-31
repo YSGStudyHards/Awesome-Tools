@@ -316,7 +316,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | :-------------------------------------------: | :----------------------------------------------------------: | :-------------------------------: |
 | ServBay | ServBay 是一个为 Web 开发者精心打造的本地开发环境集成平台。它集成了您日常开发所需的各种工具和组件，例如多种编程语言（PHP, Node.js, Python, Go, Java, .NET, Ruby, Rust 等）、常用的 SQL数据库（MySQL, MariaDB, PostgreSQL, MongoDB 等）、NoSQL数据库（Redis, Memcached 等）、高性能 Web 服务器（Caddy, Nginx, Apache 等）、DNS 服务、邮件服务、SSL 证书服务以及AI/LLM（Ollama 等）。 | https://www.servbay.com/download |
 | FlyEnv | FlyEnv 是一款一体化全栈环境管理工具。帮助开发者快速设置本地开发环境。它通过 极速多版本切换、全栈技术支持 和 无缝跨平台体验，简化开发流程。无论你是使用 PHP、NodeJS、Java、Go 还是 Python，FlyEnv 都能通过一条命令集成所有必要工具，消除配置烦恼，让你专注于真正重要的事情——创造，而非调试。 | https://www.flyenv.com/zh/download.html |
-|  |  |  |
+| Maraca | Maraca 是开源（Apache-2.0）的 Rattle 与 AnTT 零 Bazel 包管理器、工具链管理器、形式化证明审计器及 16 工具 MCP 服务器（Rust 编写），支持一键安装预编译工具链、沙盒验证源包注册表（maraca.dev）与合约变异测试，便于人类开发者与 AI 编程智能体直接验证代码证明。 | [GitHub](https://github.com/apenugon/maraca) / [官网](https://maraca.dev) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
