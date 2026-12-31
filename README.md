@@ -783,7 +783,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 | FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
 | Xiaoer Omia | 跨平台本地文件查看器（macOS 11+/Win 10/11），不上传文件直开 2D DWG/DXF（切图层/导矢量 PDF）、STEP、SKP、Rhino 等 150+ 格式；普通格式免费看，7 类专业格式共享 5 个文件免费额度，之后 ¥58/$19.90 买断无订阅。 | https://xiaoeromia.com/zh/mac-dwg-viewer-offline |
-|  |  |  |
+| Ember | Ember 是一款免费开源（MIT 协议）的原生 macOS 菜单栏工具（Swift）：哪个应用让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光。不需要任何权限，不联网。需要 Apple 芯片和 macOS 14+，尚未经过 Apple 公证。 | https://github.com/Yvsleyen00941/Ember |
 |  |  |  |
 |  |  |  |
 
@@ -799,7 +799,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | TFFileExtractor | TFFileExtractor 是一款 Windows 原生 GUI 工具，用于从 FAT32 格式的 TF/存储卡中恢复隐藏或加密的音频文件。直接读取 FAT 表恢复数据，支持 ID3v2 和 MPEG 帧同步双重检测，开源免费（MIT License）。 | https://github.com/niyongsheng/TFFileExtractor |
 | UtiliVera | Free Windows utilities for images, OCR, scans, duplicates, screenshots and ISOs (offline, no account). 免费 Windows 工具集：图片/OCR/扫描/查重/截图/ISO，离线无需账号。 | https://utilivera.com/ |
 | Pine Shortcut | Text expander for Windows and Mac: type a short trigger like /thanks and it becomes your full reply in any app, with fill-in fields and team folders. Free plan and paid Pro. 文本扩展工具（Windows / Mac）：输入 /thanks 等短缩写，即可在任意应用中展开为完整回复，支持填空字段和团队共享文件夹。提供免费版和付费 Pro 版。 | https://pineshortcut.com/en |
-|  |  |  |
+| Ember | Ember 是一款免费开源（MIT 协议）的原生 Windows 托盘工具（C#/WPF，约 250 KB 的单个 exe）：哪个程序让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光。不需要管理员权限，不联网。支持 Windows 10/11，尚未签名。 | https://github.com/Yvsleyen00941/Ember |
 |  |  |  |
 |  |  |  |
 |  |  |  |
