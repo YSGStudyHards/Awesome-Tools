@@ -783,6 +783,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 | FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
 | Xiaoer Omia | 跨平台本地文件查看器（macOS 11+/Win 10/11），不上传文件直开 2D DWG/DXF（切图层/导矢量 PDF）、STEP、SKP、Rhino 等 150+ 格式；普通格式免费看，7 类专业格式共享 5 个文件免费额度，之后 ¥58/$19.90 买断无订阅。 | https://xiaoeromia.com/zh/mac-dwg-viewer-offline |
+| Spark for Mac | 面向 Apple Silicon macOS 14+ 的原生 Swift 本地视觉素材库与参考管理工具：支持原地监听 Finder 文件夹，离线按颜色（含十六进制色值）、截图文字（OCR）及画面语义检索图片与视频，支持一键同步 Pinterest 画板、Instagram 收藏、X 书签、Cosmos 与 Are.na，并内置本地 MCP 服务供 Claude/Cursor 检索素材。提供 30 天免费试用，买断 $29（支持 2 台 Mac，无订阅）。 | https://sparkformac.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
