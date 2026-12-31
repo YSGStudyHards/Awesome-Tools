@@ -759,6 +759,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | 标检通（BidCheck）免费本机标书自查 | 面向国内政采与工程投标人的免费浏览器本机防废标自查工具（免注册，文件只在自己电脑浏览器内解析、绝不上传服务器，支持断网使用）：拖入 .docx / .xlsx / .pdf 即可按精确到分算术核对人民币大小写与分项报价表、扫描旧模板采购人/编号残留与空白占位，并排查 Word 隐藏修订与作者信息；支持 3 大行业脱敏样张 1 秒试跑，另配套 MIT 开源离线核对脚本包（深度双文件 6 模块体检按次付费，自查工作台与开源脚本均永久免费）。 | [在线使用](https://bid.newidea.top/free-check) / [GitHub](https://github.com/ijuaner/bid-rejection-checklist-kit) |
 | 旅行地球 | 免费的网页工具：写一句「上海-巴黎-罗马」，或选一批带拍摄地点的旅行照片，去过的城市就在 3D 地球上亮起来，走过的路线画成弧线，可生成竖版路线视频。照片只在本机读取，不上传，免注册。 | https://esim.feivora.com/globe/?ref=ysg-tools |
 | XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
+| Sumlator | 免费免登录的全球网站技术栈与安全情报搜索引擎（覆盖 660 万+ 活跃网站、1,939 万+ 排名域名与 1.26 亿域名反链图谱）：支持源码/HTTP 响应头/脚本全文检索、DNS/TLS/SPF/DMARC 安全评分、反向 IP/ASN 关联查询，提供免鉴权公共 JSON API、20 工具远程 MCP 服务与 20 套 CC BY 4.0 开源数据集。Free, no-login web infrastructure search engine, security header/DMARC grader, public CORS JSON API, and 20-tool remote MCP server. | https://sumlator.com/ |
 |  |  |  |
 |  |  |  |
 
