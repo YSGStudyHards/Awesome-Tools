@@ -170,6 +170,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| 智省雷达 (ZhiSheng Radar) | 智省雷达是一款面向 AI 用户与开发者的订阅及 API 成本比价工具：汇总全球官方低价区实时汇率折算、提供年度会员账单省钱体检器，并实时拆解主流 LLM API 中转站的充值倍率与分组倍率；内置纯浏览器本地 0 上传 `/v1/models` 延迟与模型数自测器，免登录可直接使用。 | https://aivipradar.com/ |
 
 ## ⛳AI模型管理工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
