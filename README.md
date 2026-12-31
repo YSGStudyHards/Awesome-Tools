@@ -170,6 +170,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+- [PulseAgent](https://pulseagent.io/audit)：免费 10 秒网站 AI 搜索可见度（GEO/AEO）与 Agent 就绪度体检，支持免费版 7×24 B2B 销售智能体。
 
 ## ⛳AI模型管理工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
