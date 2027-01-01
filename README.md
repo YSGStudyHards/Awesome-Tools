@@ -275,6 +275,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | :-------------------------------------------: | :----------------------------------------------------------: | :-------------------------------: |
 | MarkText | MarkText是一个基于MIT License完全开源免费的Markdown编辑器，支持Windows、macOS和Linux系统平台。它具有实时预览功能，支持数学表达式、代码高亮，并能够输出HTML和PDF文件。此外，MarkText还支持直接从剪贴板粘贴图像，让编辑过程更加简洁和优雅。无论您是写作、笔记还是进行技术文档撰写，MarkText都是一个功能强大且易于使用的工具。 | https://github.com/marktext/marktext |
 | Typora | Typora是一款好用极简收费的跨平台Markdown编辑器，软件使用这款软件能够帮助用户轻松将文本转换到HTML，软件从底层向上设计，软件支持markdown的标准语法，同时这款软件还支持动态预览功能，一键预览，让一切都变得如此干净、纯粹。 | https://www.typora.net/ |
+| Leafspan | 原生本地优先的 macOS/iOS Markdown 笔记与 PDF 研读工作台，所有文档、PDF 与思维导图均以纯文件保存在本地文件夹（无云端账号、无专有数据库锁定），支持将 PDF 高亮拖入 Markdown 并保留精确页码双向跳转、实时预览与思维导图联动；基础版免费，提供可选 Pro 升级。 | https://moretea-lab.tech/leafspan/ |
 | WeChat Markdown Editor | WeChat Markdown Editor是一款开源（WTFPL license）且高度简洁的微信 Markdown 编辑器，编辑器支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性。Markdown 文档自动即时渲染为微信图文，让你不再为微信内容排版而发愁！ | https://github.com/doocs/md |
 | Markdown Nice | Markdown Nice是一款 Markdown 微信编辑器，拥有良好的兼容性、海量主题样式、免费的图床、强大的技术团队，提供文章一键排版，同时支持知乎、掘金、微信订阅号等多个平台。 | https://github.com/mdnice/markdown-nice |
 | MilkUp | MilkUp是一个桌面端 Markdown 编辑器，MilkUp提供了一个简单易用的界面，用于编辑 Markdown 文档。它的设计目标是为用户提供高效的 Markdown 操作体验，同时支持多种渲染和编辑功能。 | https://github.com/Auto-Plugin/milkup |
