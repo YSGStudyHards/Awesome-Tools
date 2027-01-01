@@ -111,6 +111,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
+| ChronoVM | 面向 AI 编程智能体与并行 Agent Swarm 的极速 Linux KVM 微虚拟机云沙箱（裸金属 AMD EPYC Zen 5，~115 ms 启动、Merkle CoW 快照分叉、原生 Streamable HTTP MCP 16 工具），支持免浏览器 24h 免费试用 API Key（$0.25 额度）与空闲 $0 计费。Fast Linux KVM microVM sandbox cloud for AI coding agents & parallel swarms (sub-120 ms boot, CoW checkpoint/fork, Streamable HTTP MCP, zero-browser free trial). | https://chronovm.com |
 
 ## 🤖AI实用效率工具
 |                工具名称                |                           工具详细介绍                           |           工具开源、下载地址            |
