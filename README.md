@@ -8,7 +8,7 @@
 - **✍欢迎`PR`或`Issues`投稿：** [https://github.com/YSGStudyHards/Awesome-Tools/issues](https://github.com/YSGStudyHards/Awesome-Tools/issues)
 
 ## 🛠Awesome Tools
-Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器，以下工具、软件排名不分先后（A Curated Collection of High-Efficiency and Practical Tools and Software Resources for Programmers to Boost Office Productivity）。
+Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工具、效率神器、实用软件及优质在线资源，持续收录那些让人相见恨晚的好工具！🚀 A curated collection of awesome AI tools, developer tools, productivity apps, and useful online resources. Continuously updated!
 
 - [Awesome Tools，高效率工具详细介绍👉](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxMTUzNzM5Ng==&action=getalbum&album_id=2983928075727978497&scene=126&sessionid=1447077696#wechat_redirect)
 
@@ -160,7 +160,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | A7s Analytics (A7s.ai) | A7s Analytics (A7s.ai) 是一款面向 AI 时代的轻量免 Cookie 网站与 AI 流量分析平台：采集脚本小于 2 KB（MIT 开源），自动识别人类访客、AI 爬虫与 AI 对话引用来源，支持实时看板、转化漏斗、Ask AI 数据简报及托管 Remote MCP 服务（`https://a7s.ai/mcp`，支持 OAuth 2.1 PKCE 与 API Key 接入 Claude Code、Cursor、Codex 等编程智能体，配套开源 Agent Skills）。永久免费套餐无需绑卡，含 5 个站点、每月 10 万次人类 PV、30 天原始数据留存与 100 次 MCP/API 查询（AI 爬虫与自定义事件不计费，各享每月 100 万次公平上限）；Indie（$9/月起）及 Pro 付费套餐提供 Stripe、Creem、Waffo、Dodo Payments 支付收入归因与更长留存。 | [官网](https://a7s.ai/zh/) / [MCP 文档](https://a7s.ai/docs/mcp) / [GitHub](https://github.com/A7s-AI/a7s) |
 | NoAITell | 100% 浏览器本地运行的中英文 AI 写作痕迹体检与清理工具：支持零宽/隐形 Unicode 水印 X 光透视清理、ChatGPT 格式与破折号智能对比（Side-by-Side Diff）、批量文档扫描导出，以及免登录远程 MCP 服务（`https://noaitell.com/api/mcp`），文件不上传服务器、免注册即用。 | [官网](https://noaitell.com/zh/) / [MCP 文档](https://noaitell.com/mcp/) |
 | Typeback | Typeback 是一款免费的 iPhone AI 回复键盘（iOS 16.4+）：在任意聊天中分享聊天截图或开启 Live 模式，它会用你自己的语气、按聊天所用的语言给出三条回复建议，你可以修改后自己发送，它从不替你发送消息。App 和键盘支持简体中文等 16 种语言，无需注册账号，无广告。 | [官网](https://typeback.app/) / [App Store](https://apps.apple.com/app/id6823229930?ct=dir-gh-awesome-tools) |
-| OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 运行（需先安装并登录），完成首次设置后也可选用 Codex。支持 macOS、Windows 和 Linux，目前为 Alpha 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
+| OmegaStar | 开源桌面应用，用来搭建自己的 AI 智能体：像招人一样描述你需要什么样的帮手，再通过对话教它做事。教过的内容会保存为 Skills，例行工作可定时执行。智能体通过你自己的 Claude Code 或 Codex 运行（需先安装并登录）。支持 macOS、Windows 和 Linux，目前为 Beta 版，仅有英文界面。桌面应用免费，另有可选的手机应用（需付费订阅）。 | [GitHub](https://github.com/itsfutsy/OmegaStar) |
 | WAR ROOM | WAR ROOM 是一款面向独立创始人和小团队的 AI 公司操作系统（付费、闭源）：你担任 CEO 下达指令，AI VP 把任务分派给工程、营销、研究、销售、财务等 AI 部门；支出、发布和法律相关操作须经你批准。Solo $199/月（AI VP + 任选 3 个核心部门），Command $799/月，Enterprise $2,499/月。本条目由 AI 撰写。 | [官网](https://getwarroom.vercel.app/?utm_source=awesome-tools-ysg&utm_medium=awesome-list&utm_campaign=batch7) |
 | MCPEmails | MCPEmails 是一款开源（AGPL-3.0）的邮件 MCP 服务器：连接邮箱后，可以在 Kimi、WorkBuddy、Cursor、Claude 等 AI 应用里读取、搜索、整理、起草和发送邮件。支持 QQ邮箱、网易163邮箱、126邮箱、腾讯企业邮箱、阿里邮箱、Gmail、Outlook 及任意 IMAP/SMTP 邮箱，可同时连接多个邮箱，并为每个邮箱单独开启发送前审批。托管服务有免费版和付费套餐，IMAP/SMTP 邮箱也可用 Docker 自托管。 | [官网](https://mcpemails.com/zh?utm_source=github&utm_medium=directory&utm_campaign=listing) / [GitHub](https://github.com/Albretsen/MCPEmails) |
 |  |  |  |
@@ -668,7 +668,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Invoice2Sheet Local | Invoice2Sheet Local 是一款 MIT 开源的纯浏览器本地 PDF 发票转 Excel/CSV 提取工具（内置 FlateDecode 压缩流解析），直接在当前标签页提取税号、币种与金额明细，零文件上传、无需注册。 | [在线使用](https://juanwar89.github.io/invoice2sheet-local/) / [GitHub](https://github.com/Juanwar89/invoice2sheet-local) |
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
-|  |  |  |
+| ChatProofPDF | 纯浏览器离线将 WhatsApp .txt/.zip 聊天导出转为带 Bates 页码与 SHA-256 校验封面的 PDF/CSV（免费 25 条样张，完整导出一次性付费；PDF 侧重拉丁字符，CSV 支持 UTF-8）。 | https://chatproofpdf.com/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -756,7 +756,9 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Zetrenoid | 免费、免注册的浏览器端数据文件工具集（13 款）：CSV 清洗、校验、合并、拆分与查看，Excel 重复行删除、工作表拆分、Excel 转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看，以及 .env 文件对比；所有文件都在浏览器本地处理，不上传服务器。Free, no-signup browser tools for CSV, Excel, JSONL, Parquet and SQLite files — files never leave your device. | https://zetrenoid.com/ |
 | NeverUpload | 免费 AI 工具，文件从不上传：音视频转换和剪切、语音转文字和字幕、PDF 和图片打码、去除照片元数据，都在浏览器本地处理，单个文件无需注册。 | https://neverupload.ai/zh |
 | 萤炬工具箱 | 免费免登录的中文在线工具箱，13 个分类共 287 个入口：图片压缩与格式转换、PDF 合并拆分、音视频剪辑、文本与 JSON 处理、加密与开发者工具，多数在浏览器本地计算，文件不上传服务器；另有 AI 工具与浏览器小游戏。 | https://tools.wflynn.cn/ |
-|  |  |  |
+| 标检通（BidCheck）免费本机标书自查 | 面向国内政采与工程投标人的免费浏览器本机防废标自查工具（免注册，文件只在自己电脑浏览器内解析、绝不上传服务器，支持断网使用）：拖入 .docx / .xlsx / .pdf 即可按精确到分算术核对人民币大小写与分项报价表、扫描旧模板采购人/编号残留与空白占位，并排查 Word 隐藏修订与作者信息；支持 3 大行业脱敏样张 1 秒试跑，另配套 MIT 开源离线核对脚本包（深度双文件 6 模块体检按次付费，自查工作台与开源脚本均永久免费）。 | [在线使用](https://bid.newidea.top/free-check) / [GitHub](https://github.com/ijuaner/bid-rejection-checklist-kit) |
+| 旅行地球 | 免费的网页工具：写一句「上海-巴黎-罗马」，或选一批带拍摄地点的旅行照片，去过的城市就在 3D 地球上亮起来，走过的路线画成弧线，可生成竖版路线视频。照片只在本机读取，不上传，免注册。 | https://esim.feivora.com/globe/?ref=ysg-tools |
+| XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
 |  |  |  |
 |  |  |  |
 
@@ -781,6 +783,7 @@ Awesome Tools，程序员常用高效实用工具、软件资源精选，办公�
 | Slashtype | Slashtype 是一款原生 macOS 菜单栏文本扩展工具（Swift），将常用文本片段保存在云端，在任意 Mac 应用中输入 `/keyword` 即可展开为完整文本，支持 `{clipboard}`、`{cursor}`、`{date}` 占位符，可导入 Raycast、Alfred、Espanso、TextExpander 与 macOS 文本替换。单台 Mac 免费 20 条片段，支持最多 5 台 Mac 同步。 | https://slashtype.co |
 | FileMint | 原生 macOS 文件工具。用 FileDraw 从多个文件夹收集素材，排好顺序后一次拖入邮件或文档，也可在 Finder 右键菜单中用模板新建文件。个人及非商业用途免费，商用需另行授权。 | https://github.com/FileMintApp/FileMint |
 | Selkie | Selkie 是一款免费开源（MIT 协议）的原生 macOS 小工具（Swift）：按住右 ⌘，在触控板右边缘滑动调节音量、左边缘调节亮度，顶部还有播放、截图等四个按钮。默认不需要任何权限，不联网。需要 macOS 26+，尚未经过 Apple 公证。 | https://github.com/Yvsleyen00941/Selkie |
+| Xiaoer Omia | 跨平台本地文件查看器（macOS 11+/Win 10/11），不上传文件直开 2D DWG/DXF（切图层/导矢量 PDF）、STEP、SKP、Rhino 等 150+ 格式；普通格式免费看，7 类专业格式共享 5 个文件免费额度，之后 ¥58/$19.90 买断无订阅。 | https://xiaoeromia.com/zh/mac-dwg-viewer-offline |
 |  |  |  |
 |  |  |  |
 |  |  |  |
