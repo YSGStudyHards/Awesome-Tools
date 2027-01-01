@@ -6,6 +6,7 @@
 
 - **🚀Gitee加速访问：** https://gitee.com/ysgdaydayup/Awesome-Tools
 - **✍欢迎`PR`或`Issues`投稿：** [https://github.com/YSGStudyHards/Awesome-Tools/issues](https://github.com/YSGStudyHards/Awesome-Tools/issues)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier).
 
 ## 🛠Awesome Tools
 Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工具、效率神器、实用软件及优质在线资源，持续收录那些让人相见恨晚的好工具！🚀 A curated collection of awesome AI tools, developer tools, productivity apps, and useful online resources. Continuously updated!
