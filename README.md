@@ -669,6 +669,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Eddocu | Eddocu 是一款跨平台离线优先的文档编辑器（支持 macOS、Windows、Linux、Android、iOS 及浏览器），一站式编辑 PDF、Word（DOCX）、PowerPoint（PPTX）、Apple Pages/Keynote 与 LaTeX 文件；浏览器端提供 310+ 本地运行的免费 PDF 合并、拆分、压缩、格式转换、签名、OCR 与涂黑工具（无需上传文件），桌面与移动端离线编辑永久免费无广告，支持简体中文等 40 种语言。 | https://eddocu.com/zh/ |
 | PDF Smart Kit | PDF Smart Kit 是一个免费的在线 PDF 工具集，提供 36 种常用工具（合并、拆分、压缩、编辑、转换、OCR、水印、加密等），所有文件均在浏览器本地处理，不会上传到服务器，无需注册，也没有每日使用限制。 | https://pdfsmartkit.org/ |
 | ChatProofPDF | 纯浏览器离线将 WhatsApp .txt/.zip 聊天导出转为带 Bates 页码与 SHA-256 校验封面的 PDF/CSV（免费 25 条样张，完整导出一次性付费；PDF 侧重拉丁字符，CSV 支持 UTF-8）。 | https://chatproofpdf.com/ |
+| Easy Seal | Easy Seal 是一款 MIT 开源的纯浏览器本地电子印章制作与 PDF 盖章工具（离线 PWA），支持圆形/椭圆/方章/骑缝章、高清 PNG/SVG/1:1 mm DXF 导出、拍照扣章与批量盖章打包，文件全部在本地处理零上传，同时提供 Remote/Stdio MCP Server 及开源 iOS/iPadOS/Mac 原生版（GPL-3.0）。 | [在线使用](https://seal.oncebench.com/) / [GitHub](https://github.com/youyinian288/easy-seal-opensource) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
