@@ -308,6 +308,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 |  |  |  |
 |  |  |  |
 |  |  |  |
+| MD File Viewer | 免费免登录的浏览器本地 Markdown 阅读与导出工具，支持直接打开本地 .md 文件、粘贴文本或读取公开 Raw URL，完整渲染 GFM 表格、代码高亮、KaTeX 数学公式和 Mermaid 图表，并支持本地导出 PDF、Word、HTML 和 PNG，文件不上传服务器。 | https://markdownfileviewer.com/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
