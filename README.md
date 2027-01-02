@@ -525,6 +525,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | Worktile | Worktile是新一代简单好用的团队协同工具，解决中小团队的效率、沟通、共享和记录问题，让你的团队随时随地一起工作。 | https://worktile.com/ |
 | 禅道 | 禅道是第一款国产的开源、功能丰富、界面美观项目管理软件。它集产品管理、项目管理、质量管理、文档管理、 组织管理和事务管理于一体，是一款专业的研发项目管理软件，完整地覆盖了项目管理的核心流程。 | https://gitee.com/wwccss/zentaopms |
 | DooTask | DooTask 是一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时IM，文件管理等工具，同时消息功能使用非对称加密技术让你的沟通更安全。 | https://gitee.com/aipaw/dootask |
+| prdmanager | 代码变得廉价，但决定做什么、为什么做仍然很难。prdmanager 串起从商业论证到提交的链路，让 AI 编码 Agent 带着原因去实现，团队实时看到谁在做什么。开源、自托管（Beta）。 | https://github.com/centurionhq/prdmanager |
 |  |  |  |
 |  |  |  |
 |  |  |  |
