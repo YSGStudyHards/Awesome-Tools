@@ -199,7 +199,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | OpenShorts | OpenShorts 是一款 MIT 开源的 AI 长视频转竖屏短视频工具：使用 faster-whisper 转写字幕，由大模型挑选精彩片段，跟踪人脸重新构图为 9:16，并添加动态字幕和分屏布局。基于 FastAPI + React，可用 Docker 自托管（支持通过 Ollama 等 OpenAI 兼容接口使用本地大模型），同时提供 REST API、MCP 服务器和命令行工具。 | https://github.com/mutonby/openshorts |
 | pitchboom.io | pitchboom.io 是一款网页端 AI 动态图形（motion design）视频广告工具：粘贴产品网址或用两行文字描述产品，选择目标（销售、注册、应用安装、发布、品牌认知、讲解、再营销）、平台、画幅和时长（6–120 秒），自动撰写脚本，生成可编辑、确认后才渲染的分镜，添加配音（34 种语言）和自动生成的背景音乐，输出 1080p MP4（Pro 和 Premium 支持 4K），16:9、9:16、1:1、4:5、3:4 各画幅分别重新排版而非裁剪。付费订阅，每月 30 欧元起（不含增值税），无免费版和试用。 | https://pitchboom.io |
 | OpenMontage Drama Studio | 开源（AGPL-3.0）、可 Docker Compose 自部署的 AI 短剧工坊：输入一句话灵感，依次生成剧本、角色、场景、道具、分镜出片、配音、剪辑 7 个步骤，每步都可修改重跑；适用于短剧、爆款短视频和电商带货广告片。视频镜头调用火山方舟 Seedance（付费 API）。 | https://github.com/charliewwdev/OpenMontage |
-|  |  |  |
+| YWave 一帧漫剧工坊 | 开源（MIT）、零第三方依赖的 AI 短剧与漫剧批量分镜套件（含免安装网页分镜工作台、11 工具 Node.js MCP Server、断点续跑批量 CLI 与 Claude Code Agent Skill）：支持按镜拆分、12 小时池健康度选路、两段式预算预估，以及一键导出剪映专业版 5.x/6.x（CapCut）与达芬奇/PR `.fcpxml`/`.edl` 时间线工程。本地套件与网页工具免费开源；云端调用 Seedance 2.6、HappyWan 45s、可灵 4.5 等模型为按量付费 API（无月卡、积分永不过期、失败自动退分；长镜头按次池为异步批量队列，单次约 4–12 分钟，不适合秒级实时预览）。 | [GitHub](https://github.com/yuanweizhang94-crypto/ywave-studio-kit) / [官网](https://video.imzyw.com/) |
 |  |  |  |
 |  |  |  |
 |  |  |  |
