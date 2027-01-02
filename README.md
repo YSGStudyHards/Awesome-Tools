@@ -761,6 +761,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | XPilot | 面向 X（Twitter）内容研究与写作的网页工具集，提供 7 个实时榜单（24 小时飙升、曝光、低粉爆款、短时上升、海外热榜、热门长文、涨粉博主）、跨榜筛选与长帖分段创作台，以及 X 高级搜索生成器、280 加权字数计算器、24 套开头钩子工作台、公开账号可见性排查和 43 款 X 工具目录，另配 Chrome 侧栏插件。 | https://xpilot.one/ |
 |  |  |  |
 |  |  |  |
+| BatchBG | 基于 WebAssembly 的浏览器本地批量去背景工具，支持一次拖入整个文件夹排队抠图并打包导出 ZIP，免登录且图片不上传服务器。 | https://batchbg.com/ |
 
 [🔝返回目录](https://github.com/YSGStudyHards/Awesome-Tools/tree/main?tab=readme-ov-file#%E7%9B%AE%E5%BD%95%E5%AF%BC%E8%88%AA%E5%96%84%E7%94%A8ctrlf)
 
