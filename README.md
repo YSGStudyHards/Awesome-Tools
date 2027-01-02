@@ -103,7 +103,7 @@ Awesome Tools，程序员的宝藏工具箱！精选 AI 工具、编程开发工
 | workkit | workkit 是一款 Claude Code 插件，把 GitHub Issues 变成开发流水线：每个 issue 按标签依次经过收集、规格、构建、QA、发布；主会话作为"经理"，把已确认规格的 issue 交给 worker 子代理写代码和测试，再由 verifier 子代理在看不到实现过程的情况下审查；hooks 保证完整测试套件在本次提交的代码上通过之前不允许提交。含 9 个 `/workkit:*` Skills，通过 `claude plugin marketplace add ITW-Creative-Works/workkit` 安装。 | https://github.com/ITW-Creative-Works/workkit |
 | Orchestrator | Orchestrator 是一款 Apache-2.0 开源的桌面应用（macOS、Windows、Linux），用于同时运行和监督多个 AI 编码代理：由一个编排代理拆分任务，交给 Claude Code、Codex、Cursor、OpenCode 等 35+ 种编码代理并行执行，每个任务都有独立的 git worktree 和分支；CI 失败、代码审查意见和合并冲突会自动交回负责该 PR 的代理处理。另有 iPhone 和 Android 应用，可随时查看进度。 | https://github.com/OrchestratorInc/agent-orchestrator |
 | Kliv | Kliv 是一款 AI 应用构建平台：用自然语言描述想要的 Web 应用，即可生成并托管完整应用，内置数据库、登录、文件存储、邮件和 Stripe 支付。提供免费套餐，支持中文界面。 | https://kliv.dev/zh |
-|  |  |  |
+| OfferWoo | OfferWoo 是一款面向 macOS 15+（Apple Silicon）的原生实时 AI 面试助手（同时提供网页版兜底，网页版无系统级防共享），macOS 客户端支持系统级屏幕共享排除，不用于锁屏监考 OA；可结合个人简历与目标职位描述在技术与行为面试中提供实时答题思路与代码/系统设计参考。提供 30 分钟 / 14 天免费试用，付费采用一次性购买、永不过期的时长包（$39.99 / 120 分钟起），官网网页结账未使用支持 7 天全额退款。 | https://offerwoo.com/zh/ |
 |  |  |  |
 |  |  |  |
 |  |  |  |
